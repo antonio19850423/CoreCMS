@@ -374,15 +374,30 @@ namespace Velora.Application.Services
 
         public async Task<HashSet<string>> GetAllowedMenuResourceIdsAsync()
         {
-            var roles = _currentUserService.GetRoles();
-            if (roles == null || !roles.Any())
-                return new HashSet<string>();
-            // 🔹 گرفتن map همه RolePermissionها
-            var rolePermissionMap = await _rolePermissionService.GetRolePermissionMapAsync();
-            // 🔹 فیلتر بر اساس Roleهای کاربر
-            var allowedResourceCodes = rolePermissionMap.Where(rp => roles.Contains(rp.RoleId.ToString())).SelectMany(rp => rp.ResourceCodes).Distinct().ToHashSet();
-            // ⚠️ اینجا اگر ResourceId داری بهتره مستقیم Id برگردونی
-            // ولی چون الان Code داری، در ResourceService مچ می‌کنیم
+            var roleCodes = _currentUserService.GetRoleCodes();
+
+            if (roleCodes == null || !roleCodes.Any())
+                return new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            var userRoleCodes = roleCodes
+                .Where(x => !string.IsNullOrWhiteSpace(x))
+                .Select(x => x.Trim())
+                .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+            // دریافت مجوزهای نقش‌ها
+            var rolePermissionMap =
+                await _rolePermissionService.GetRolePermissionMapAsync();
+
+            // استخراج منابع مجاز بر اساس کد نقش
+            var allowedResourceCodes = rolePermissionMap
+                .Where(rp =>
+                    !string.IsNullOrWhiteSpace(rp.RoleCode) &&
+                    userRoleCodes.Contains(rp.RoleCode.Trim()))
+                .SelectMany(rp => rp.ResourceCodes ?? Enumerable.Empty<string>())
+                .Where(x => !string.IsNullOrWhiteSpace(x))
+                .Select(x => x.Trim())
+                .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
             return allowedResourceCodes;
         }
     }

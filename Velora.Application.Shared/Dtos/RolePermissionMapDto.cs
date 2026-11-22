@@ -10,6 +10,7 @@ namespace Velora.Application.Shared.Dtos
     {
         public Guid RoleId { get; set; }
         public string RoleName { get; set; } = default!;
+        public string RoleCode { get; set; } = default!;
         public List<string> ResourceCodes { get; set; } = new();
     }
 

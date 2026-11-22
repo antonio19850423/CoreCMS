@@ -41,11 +41,11 @@
       "Code": "BASIC_INFO",
       "Name": "Basic Info",
       "DisplayName": {
-        "en": "Basic Info",
+        "en": "Basic Information",
         "fa": "اطلاعات پایه"
       },
       "Order": 2,
-      "Roles": [ "DEV" ],
+      "Roles": [ "DEV", "ADMIN" ],
       "Children": [
         {
           "Type": "MENU",
@@ -64,7 +64,7 @@
               "Code": "ROLE_MANAGEMENT_PAGE",
               "Name": "Role Management Page",
               "DisplayName": {
-                "en": "Role Management Page",
+                "en": "Role Management",
                 "fa": "مدیریت نقش‌ها"
               },
               "Order": 1
@@ -77,8 +77,8 @@
           "Name": "ResourceType Management",
           "Route": "basic-info/resourcetype-management",
           "DisplayName": {
-            "en": "ResourceType Management",
-            "fa": "مدیریت نوع منابع"
+            "en": "Resource Types",
+            "fa": "مدیریت انواع منابع"
           },
           "Order": 2,
           "Roles": [ "DEV" ],
@@ -88,8 +88,8 @@
               "Code": "RESOURCETYPE_MANAGEMENT_PAGE",
               "Name": "ResourceType Management Page",
               "DisplayName": {
-                "en": "ResourceType Management Page",
-                "fa": "مدیریت نوع منابع"
+                "en": "Resource Types",
+                "fa": "مدیریت انواع منابع"
               },
               "Order": 1
             }
@@ -101,19 +101,19 @@
           "Name": "Section Group Item Management",
           "Route": "basic-info/sectiongroupitem-management",
           "DisplayName": {
-            "en": "Template Management",
-            "fa": "مدیریت گروه‌بندی بخش‌ها"
+            "en": "Section Grouping",
+            "fa": "گروه‌بندی بخش‌ها"
           },
-          "Order": 5,
-          "Roles": [ "DEV" ],
+          "Order": 3,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "SECTIONGROUPITEM_MANAGEMENT_PAGE",
               "Name": "Section Group Item Management Page",
               "DisplayName": {
-                "en": "Section Group Item Page",
-                "fa": "مدیریت گروه‌بندی بخش‌ها"
+                "en": "Section Grouping",
+                "fa": "گروه‌بندی بخش‌ها"
               },
               "Order": 1
             }
@@ -125,18 +125,18 @@
           "Name": "Page Site Menu",
           "Route": "basic-info/sitemenu-management",
           "DisplayName": {
-            "en": "Site Menu",
+            "en": "Website Menus",
             "fa": "منوهای سایت"
           },
-          "Order": 6,
-          "Roles": [ "DEV" ],
+          "Order": 4,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "SITEMENU_MANAGEMENT_PAGE",
               "Name": "Page Site Menu",
               "DisplayName": {
-                "en": "Site Menu",
+                "en": "Website Menus",
                 "fa": "منوهای سایت"
               },
               "Order": 1
@@ -149,19 +149,19 @@
           "Name": "Content Category Menu",
           "Route": "basic-info/contentcategory-management",
           "DisplayName": {
-            "en": "Content Category",
-            "fa": "دسته بندی اخبار/مقاله"
+            "en": "Content Categories",
+            "fa": "دسته‌بندی محتوا"
           },
-          "Order": 6,
-          "Roles": [ "DEV" ],
+          "Order": 5,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "CONTENTCATEGORY_MANAGEMENT_PAGE",
               "Name": "Content Category Menu",
               "DisplayName": {
-                "en": "Content Category",
-                "fa": "دسته بندی اخبار/مقاله"
+                "en": "Content Categories",
+                "fa": "دسته‌بندی محتوا"
               },
               "Order": 1
             }
@@ -173,19 +173,19 @@
           "Name": "Tag Menu",
           "Route": "basic-info/tag-management",
           "DisplayName": {
-            "en": "Tag",
-            "fa": "مدیریت تگ‌ها"
+            "en": "Tags",
+            "fa": "مدیریت برچسب‌ها"
           },
           "Order": 6,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "TAG_MANAGEMENT_PAGE",
               "Name": "Tag Menu",
               "DisplayName": {
-                "en": "Tag",
-                "fa": "مدیریت تگ‌ها"
+                "en": "Tags",
+                "fa": "مدیریت برچسب‌ها"
               },
               "Order": 1
             }
@@ -197,19 +197,19 @@
           "Name": "Product Tag Menu",
           "Route": "basic-info/producttag-management",
           "DisplayName": {
-            "en": "Product Tag",
-            "fa": "مدیریت تگ‌های محصول"
+            "en": "Product Tags",
+            "fa": "برچسب‌های محصولات"
           },
           "Order": 7,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTTAG_MANAGEMENT_PAGE",
               "Name": "Product Tag Page",
               "DisplayName": {
-                "en": "Product Tag",
-                "fa": "مدیریت تگ‌های محصول"
+                "en": "Product Tags",
+                "fa": "برچسب‌های محصولات"
               },
               "Order": 1
             }
@@ -221,19 +221,19 @@
           "Name": "Product Category Menu",
           "Route": "basic-info/productcategory-management",
           "DisplayName": {
-            "en": "Product Category",
-            "fa": "مدیریت دسته بندی محصولات"
+            "en": "Product Categories",
+            "fa": "دسته‌بندی محصولات"
           },
           "Order": 8,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTCATEGORY_MANAGEMENT_PAGE",
               "Name": "Product Category Page",
               "DisplayName": {
-                "en": "Product Category",
-                "fa": "مدیریت دسته بندی محصولات"
+                "en": "Product Categories",
+                "fa": "دسته‌بندی محصولات"
               },
               "Order": 1
             }
@@ -245,19 +245,19 @@
           "Name": "Product Brand Menu",
           "Route": "basic-info/productbrand-management",
           "DisplayName": {
-            "en": "Product Brand",
-            "fa": "مدیریت برند محصولات"
+            "en": "Product Brands",
+            "fa": "برندهای محصولات"
           },
           "Order": 9,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTBRAND_MANAGEMENT_PAGE",
               "Name": "Product Brand Page",
               "DisplayName": {
-                "en": "Product Brand",
-                "fa": "مدیریت برند محصولات"
+                "en": "Product Brands",
+                "fa": "برندهای محصولات"
               },
               "Order": 1
             }
@@ -269,19 +269,19 @@
           "Name": "Product Attribute Menu",
           "Route": "basic-info/productattribute-management",
           "DisplayName": {
-            "en": "Product Attribute",
-            "fa": "مدیریت ویژگی های محصولات"
+            "en": "Product Attributes",
+            "fa": "ویژگی‌های محصولات"
           },
           "Order": 10,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTATTRIBUTE_MANAGEMENT_PAGE",
               "Name": "Product Attribute Page",
               "DisplayName": {
-                "en": "Product Attribute",
-                "fa": "مدیریت ویژگی های محصولات"
+                "en": "Product Attributes",
+                "fa": "ویژگی‌های محصولات"
               },
               "Order": 1
             }
@@ -293,19 +293,19 @@
           "Name": "Category Attribute Menu",
           "Route": "basic-info/categoryattribute-management",
           "DisplayName": {
-            "en": "Category Attribute",
-            "fa": "مدیریت ویژگی دسته‌بندی"
+            "en": "Category Attributes",
+            "fa": "ویژگی‌های دسته‌بندی"
           },
           "Order": 11,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "CATEGORYATTRIBUTE_MANAGEMENT_PAGE",
               "Name": "Category Attribute Page",
               "DisplayName": {
-                "en": "Category Attribute",
-                "fa": "مدیریت ویژگی دسته‌بندی"
+                "en": "Category Attributes",
+                "fa": "ویژگی‌های دسته‌بندی"
               },
               "Order": 1
             }
@@ -317,19 +317,19 @@
           "Name": "Product Type Menu",
           "Route": "basic-info/producttype-management",
           "DisplayName": {
-            "en": "Product Type",
-            "fa": "مدیریت نوع محصولات"
+            "en": "Product Types",
+            "fa": "انواع محصولات"
           },
           "Order": 12,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTTYPE_MANAGEMENT_PAGE",
               "Name": "Product Type Page",
               "DisplayName": {
-                "en": "Product Type",
-                "fa": "مدیریت نوع محصولات"
+                "en": "Product Types",
+                "fa": "انواع محصولات"
               },
               "Order": 1
             }
@@ -341,21 +341,94 @@
           "Name": "Inventory Transaction Reason Menu",
           "Route": "basic-info/inventorytransactionreason-management",
           "DisplayName": {
-            "en": "Inventory Transaction Reason",
-            "fa": "علت تراکنش انبار"
+            "en": "Inventory Transaction Reasons",
+            "fa": "دلایل تراکنش انبار"
           },
           "Order": 13,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "INVENTORYTRANSACTIONREASON_MANAGEMENT_PAGE",
               "Name": "Inventory Transaction Reason Page",
               "DisplayName": {
-                "en": "Inventory Transaction Reason",
-                "fa": "علت تراکنش انبار"
+                "en": "Inventory Transaction Reasons",
+                "fa": "دلایل تراکنش انبار"
               },
               "Order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "MENU",
+      "Code": "SETTINGS",
+      "Name": "Settings",
+      "DisplayName": {
+        "en": "Settings",
+        "fa": "تنظیمات"
+      },
+      "Order": 3,
+      "Roles": [ "DEV", "ADMIN" ],
+      "Children": [
+        {
+          "Type": "MENU",
+          "Code": "CMSCONFIGURATION_MANAGEMENT_MENU",
+          "Name": "CMS Configuration Management",
+          "Route": "administration/cms-configuration-management",
+          "DisplayName": {
+            "en": "CMS Configuration",
+            "fa": "تنظیمات سیستم مدیریت محتوا"
+          },
+          "Order": 1,
+          "Roles": [ "DEV" ],
+          "Children": [
+            {
+              "Type": "PAGE",
+              "Code": "CMSCONFIGURATION_MANAGEMENT_PAGE",
+              "Name": "CMS Configuration Management Page",
+              "DisplayName": {
+                "en": "CMS Configuration",
+                "fa": "تنظیمات سیستم مدیریت محتوا"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "SITESETTING_MANAGEMENT_MENU",
+          "Name": "Page Site Setting",
+          "Route": "administration/site-setting-management",
+          "DisplayName": {
+            "en": "Site Settings",
+            "fa": "تنظیمات سایت"
+          },
+          "Order": 2,
+          "Roles": [ "DEV", "ADMIN" ],
+          "Children": [
+            {
+              "Type": "PAGE",
+              "Code": "SITESETTING_MANAGEMENT_PAGE",
+              "Name": "Page Site Setting",
+              "DisplayName": {
+                "en": "Site Settings",
+                "fa": "تنظیمات سایت"
+              },
+              "Order": 1,
+              "Children": [
+                {
+                  "Type": "TAB",
+                  "Code": "SITESETTING_TAB_BANKACCOUNT",
+                  "Name": "Bank Account Management",
+                  "DisplayName": {
+                    "en": "Bank Accounts",
+                    "fa": "حساب‌های بانکی"
+                  },
+                  "Order": 1
+                }
+              ]
             }
           ]
         },
@@ -365,10 +438,10 @@
           "Name": "Sms Setting Menu",
           "Route": "basic-info/smssetting-management",
           "DisplayName": {
-            "en": "Sms Setting",
+            "en": "SMS Settings",
             "fa": "تنظیمات پیامک"
           },
-          "Order": 14,
+          "Order": 3,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -376,7 +449,7 @@
               "Code": "SMSSETTING_MANAGEMENT_PAGE",
               "Name": "Sms Setting Page",
               "DisplayName": {
-                "en": "Sms Setting",
+                "en": "SMS Settings",
                 "fa": "تنظیمات پیامک"
               },
               "Order": 1
@@ -389,10 +462,10 @@
           "Name": "Sms Log Menu",
           "Route": "basic-info/smslog-management",
           "DisplayName": {
-            "en": "Sms Log",
+            "en": "SMS Reports",
             "fa": "گزارش پیامک"
           },
-          "Order": 13,
+          "Order": 4,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -400,8 +473,116 @@
               "Code": "SMSLOG_MANAGEMENT_PAGE",
               "Name": "Sms Log Page",
               "DisplayName": {
-                "en": "Sms Log",
+                "en": "SMS Reports",
                 "fa": "گزارش پیامک"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "PAYMENTGATEWAY_MANAGEMENT_MENU",
+          "Name": "Payment Gateway Menu",
+          "Route": "administration/paymentgateway-management",
+          "DisplayName": {
+            "en": "Payment Gateways",
+            "fa": "درگاه‌های پرداخت"
+          },
+          "Order": 5,
+          "Roles": [ "DEV" ],
+          "Children": [
+            {
+              "Type": "PAGE",
+              "Code": "PAYMENTGATEWAY_MANAGEMENT_PAGE",
+              "Name": "Payment Gateway Page",
+              "DisplayName": {
+                "en": "Payment Gateways",
+                "fa": "درگاه‌های پرداخت"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "SHIPPINGMETHOD_MANAGEMENT_MENU",
+          "Name": "Shipping Method Menu",
+          "Route": "administration/shippingmethod-management",
+          "DisplayName": {
+            "en": "Shipping Methods",
+            "fa": "روش‌های ارسال"
+          },
+          "Order": 6,
+          "Roles": [ "DEV", "ADMIN" ],
+          "Children": [
+            {
+              "Type": "PAGE",
+              "Code": "SHIPPINGMETHOD_MANAGEMENT_PAGE",
+              "Name": "Shipping Method Page",
+              "DisplayName": {
+                "en": "Shipping Methods",
+                "fa": "روش‌های ارسال"
+              },
+              "Order": 1,
+              "Children": [
+                {
+                  "Type": "TAB",
+                  "Code": "SHIPPINGMETHOD_TAB_SHIPPINGMETHODCITY",
+                  "Name": "Shipping Method City Management",
+                  "DisplayName": {
+                    "en": "Covered Cities",
+                    "fa": "شهرهای تحت پوشش"
+                  },
+                  "Order": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "SHIPPINGMETHODCITY_MANAGEMENT_MENU",
+          "Name": "Shipping Method City Menu",
+          "Route": "administration/shippingmethodcity-management",
+          "DisplayName": {
+            "en": "Shipping Method Cities",
+            "fa": "شهرهای روش ارسال"
+          },
+          "Order": 7,
+          "Roles": [ "DEV" ],
+          "Children": [
+            {
+              "Type": "PAGE",
+              "Code": "SHIPPINGMETHODCITY_MANAGEMENT_PAGE",
+              "Name": "Shipping Method City Page",
+              "DisplayName": {
+                "en": "Shipping Method Cities",
+                "fa": "شهرهای روش ارسال"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "BANKACCOUNT_MANAGEMENT_MENU",
+          "Name": "Bank Account Menu",
+          "Route": "administration/bankaccount-management",
+          "DisplayName": {
+            "en": "Bank Accounts",
+            "fa": "حساب‌های بانکی"
+          },
+          "Order": 8,
+          "Roles": [ "DEV" ],
+          "Children": [
+            {
+              "Type": "PAGE",
+              "Code": "BANKACCOUNT_MANAGEMENT_PAGE",
+              "Name": "Bank Account Page",
+              "DisplayName": {
+                "en": "Bank Accounts",
+                "fa": "حساب‌های بانکی"
               },
               "Order": 1
             }
@@ -411,14 +592,14 @@
     },
     {
       "Type": "MENU",
-      "Code": "ADMINISTRATION",
-      "Name": "Administration",
+      "Code": "STORE_MANAGEMENT",
+      "Name": "Store Management",
       "DisplayName": {
-        "en": "Administration",
-        "fa": "مدیریت"
+        "en": "Store Management",
+        "fa": "مدیریت فروشگاه و سایت"
       },
-      "Order": 3,
-      "Roles": [ "DEV" ],
+      "Order": 4,
+      "Roles": [ "DEV", "ADMIN" ],
       "Children": [
         {
           "Type": "MENU",
@@ -426,91 +607,19 @@
           "Name": "User Management",
           "Route": "administration/user-management",
           "DisplayName": {
-            "en": "User Management",
-            "fa": "مدیریت کاربران"
+            "en": "Users",
+            "fa": "کاربران"
           },
           "Order": 1,
-          "Roles": [ "DEV" ],
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "USER_MANAGEMENT_PAGE",
               "Name": "User Management Page",
               "DisplayName": {
-                "en": "User Management Page",
-                "fa": "مدیریت کاربران"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "RESOURCE_MANAGEMENT_MENU",
-          "Name": "Resource Management",
-          "Route": "administration/resource-management",
-          "DisplayName": {
-            "en": "Resource Management",
-            "fa": "مدیریت منابع"
-          },
-          "Order": 2,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "RESOURCE_MANAGEMENT_PAGE",
-              "Name": "Resource Management Page",
-              "DisplayName": {
-                "en": "Resource Management Page",
-                "fa": "منابع"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "PERMISSION_MANAGEMENT_MENU",
-          "Name": "Permission Management",
-          "Route": "administration/permission-management",
-          "DisplayName": {
-            "en": "Permission Management",
-            "fa": "مدیریت دسترسی‌ها"
-          },
-          "Order": 3,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "PERMISSION_MANAGEMENT_PAGE",
-              "Name": "Permission Management Page",
-              "DisplayName": {
-                "en": "Permission Management Page",
-                "fa": "مدیریت دسترسی‌ها"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "TEMPLATECOMPONENT_MANAGEMENT_MENU",
-          "Name": "TemplateComponent Management",
-          "Route": "administration/template-component-management",
-          "DisplayName": {
-            "en": "Page Template Component Management",
-            "fa": "مدیریت الگو صفحه"
-          },
-          "Order": 4,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "TEMPLATECOMPONENT_MANAGEMENT_PAGE",
-              "Name": "TEMPLATECOMPONENT Management Page",
-              "DisplayName": {
-                "en": "Page Template Component Management Page",
-                "fa": "مدیریت  الگو صفحه"
+                "en": "Users",
+                "fa": "کاربران"
               },
               "Order": 1
             }
@@ -522,19 +631,19 @@
           "Name": "Page Management",
           "Route": "administration/page-management",
           "DisplayName": {
-            "en": "Page Management",
-            "fa": "مدیریت صفحه"
+            "en": "Pages",
+            "fa": "صفحات"
           },
-          "Order": 4,
-          "Roles": [ "DEV" ],
+          "Order": 2,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PAGE_MANAGEMENT_PAGE",
               "Name": "PAGE Management",
               "DisplayName": {
-                "en": "Page Management",
-                "fa": "مدیریت صفحه"
+                "en": "Pages",
+                "fa": "صفحات"
               },
               "Order": 1,
               "Children": [
@@ -543,8 +652,8 @@
                   "Code": "PAGE_TAB_SECTION",
                   "Name": "SECTION Management",
                   "DisplayName": {
-                    "en": "SECTION Management",
-                    "fa": "مدیریت بخش‌ها"
+                    "en": "Sections",
+                    "fa": "بخش‌ها"
                   },
                   "Order": 1
                 },
@@ -553,20 +662,20 @@
                   "Code": "PAGE_TAB_NEWS",
                   "Name": "News Management",
                   "DisplayName": {
-                    "en": "News Management",
-                    "fa": "مدیریت اخبار"
+                    "en": "News",
+                    "fa": "اخبار"
                   },
-                  "Order": 1
+                  "Order": 2
                 },
                 {
                   "Type": "TAB",
                   "Code": "PAGE_TAB_ARTICLE",
                   "Name": "Article Management",
                   "DisplayName": {
-                    "en": "Article Management",
-                    "fa": "مدیریت مقالات"
+                    "en": "Articles",
+                    "fa": "مقالات"
                   },
-                  "Order": 1
+                  "Order": 3
                 }
               ]
             }
@@ -578,10 +687,10 @@
           "Name": "SECTION Management",
           "Route": "administration/section-management",
           "DisplayName": {
-            "en": "Section Management",
-            "fa": "مدیریت بخش ها"
+            "en": "Sections",
+            "fa": "بخش‌ها"
           },
-          "Order": 5,
+          "Order": 3,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -589,8 +698,8 @@
               "Code": "SECTION_MANAGEMENT_PAGE",
               "Name": "SECTION Management Page",
               "DisplayName": {
-                "en": "SECTION Management Page",
-                "fa": "مدیریت بخش ها"
+                "en": "Sections",
+                "fa": "بخش‌ها"
               },
               "Order": 1,
               "Children": [
@@ -599,8 +708,8 @@
                   "Code": "SECTION_TAB_SECTIONITEM",
                   "Name": "SECTION ITEM Management",
                   "DisplayName": {
-                    "en": "Section Item Management",
-                    "fa": "مدیریت آیتم‌های بخش"
+                    "en": "Section Items",
+                    "fa": "آیتم‌های بخش"
                   },
                   "Order": 1
                 }
@@ -614,10 +723,10 @@
           "Name": "SECTIONITEM Management",
           "Route": "administration/section-item-management",
           "DisplayName": {
-            "en": "Section Item Management",
-            "fa": "مدیریت آیتم های بخش"
+            "en": "Section Items",
+            "fa": "آیتم‌های بخش"
           },
-          "Order": 5,
+          "Order": 4,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -625,8 +734,8 @@
               "Code": "SECTIONITEM_MANAGEMENT_PAGE",
               "Name": "SECTIONITEM Management Page",
               "DisplayName": {
-                "en": "SECTION Item Management Page",
-                "fa": "مدیریت آیتم های بخش"
+                "en": "Section Items",
+                "fa": "آیتم‌های بخش"
               },
               "Order": 1
             }
@@ -638,10 +747,10 @@
           "Name": "Content Item Management",
           "Route": "administration/content-item-management",
           "DisplayName": {
-            "en": "Content Item Management",
-            "fa": "مدیریت محتوا"
+            "en": "Content",
+            "fa": "محتوا"
           },
-          "Order": 6,
+          "Order": 5,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -649,8 +758,8 @@
               "Code": "CONTENTITEM_MANAGEMENT_PAGE",
               "Name": "Content Item Management Page",
               "DisplayName": {
-                "en": "Content Item Management Page",
-                "fa": "مدیریت محتوا"
+                "en": "Content",
+                "fa": "محتوا"
               },
               "Order": 1
             }
@@ -658,61 +767,25 @@
         },
         {
           "Type": "MENU",
-          "Code": "CMSCONFIGURATION_MANAGEMENT_MENU",
-          "Name": "CMS Configuration  Management",
-          "Route": "administration/cms-configuration-management",
+          "Code": "TEMPLATECOMPONENT_MANAGEMENT_MENU",
+          "Name": "TemplateComponent Management",
+          "Route": "administration/template-component-management",
           "DisplayName": {
-            "en": "CMS Configuration  Management",
-            "fa": "تنظیمات سیستم مدیریت محتوا"
+            "en": "Page Template Components",
+            "fa": "اجزای قالب صفحه"
           },
-          "Order": 7,
+          "Order": 6,
           "Roles": [ "DEV" ],
           "Children": [
             {
               "Type": "PAGE",
-              "Code": "CMSCONFIGURATION_MANAGEMENT_PAGE",
-              "Name": "CMS Configuration Management Page",
+              "Code": "TEMPLATECOMPONENT_MANAGEMENT_PAGE",
+              "Name": "TEMPLATECOMPONENT Management Page",
               "DisplayName": {
-                "en": "Page CMS Configuration  Management",
-                "fa": "تنظیمات سیستم مدیریت محتوا"
+                "en": "Page Template Components",
+                "fa": "اجزای قالب صفحه"
               },
               "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "SITESETTING_MANAGEMENT_MENU",
-          "Name": "Page Site Setting",
-          "Route": "administration/site-setting-management",
-          "DisplayName": {
-            "en": "Site Setting",
-            "fa": "تنظیمات سایت"
-          },
-          "Order": 8,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "SITESETTING_MANAGEMENT_PAGE",
-              "Name": "Page Site Setting",
-              "DisplayName": {
-                "en": "Site Setting",
-                "fa": "تنظیمات سایت"
-              },
-              "Order": 1,
-              "Children": [
-                {
-                  "Type": "TAB",
-                  "Code": "SITESETTING_TAB_BANKACCOUNT",
-                  "Name": "Bank Account Management",
-                  "DisplayName": {
-                    "en": "Bank Account Management",
-                    "fa": "‌حساب بانکی"
-                  },
-                  "Order": 1
-                }
-              ]
             }
           ]
         },
@@ -722,18 +795,18 @@
           "Name": "Product Menu",
           "Route": "administration/product-management",
           "DisplayName": {
-            "en": "Product",
+            "en": "Products",
             "fa": "محصولات"
           },
-          "Order": 8,
-          "Roles": [ "DEV" ],
+          "Order": 7,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCT_MANAGEMENT_PAGE",
               "Name": "Product Page",
               "DisplayName": {
-                "en": "Product",
+                "en": "Products",
                 "fa": "محصولات"
               },
               "Order": 1,
@@ -743,8 +816,8 @@
                   "Code": "PRODUCT_TAB_PRODUCTFILE",
                   "Name": "Product File Management",
                   "DisplayName": {
-                    "en": "Product File Management",
-                    "fa": "‌تصاویر محصول"
+                    "en": "Product Images",
+                    "fa": "تصاویر محصول"
                   },
                   "Order": 1
                 },
@@ -753,8 +826,8 @@
                   "Code": "PRODUCT_TAB_PRODUCTATTRIBUTEVALUE",
                   "Name": "Product Attribute Management",
                   "DisplayName": {
-                    "en": "Product Attribute Management",
-                    "fa": "ویژگی های محصول"
+                    "en": "Product Attributes",
+                    "fa": "ویژگی‌های محصول"
                   },
                   "Order": 2
                 },
@@ -763,8 +836,8 @@
                   "Code": "PRODUCT_TAB_PRODUCTVARIANT",
                   "Name": "Product Variant Management",
                   "DisplayName": {
-                    "en": "Product Variant Management",
-                    "fa": "واریانت‌ها"
+                    "en": "Product Variants",
+                    "fa": "تنوع محصولات"
                   },
                   "Order": 3
                 }
@@ -778,10 +851,10 @@
           "Name": "Product File Menu",
           "Route": "administration/productfile-management",
           "DisplayName": {
-            "en": "Product Files",
-            "fa": "‌تصاویر محصول"
+            "en": "Product Images",
+            "fa": "تصاویر محصول"
           },
-          "Order": 9,
+          "Order": 8,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -789,8 +862,8 @@
               "Code": "PRODUCTFILE_MANAGEMENT_PAGE",
               "Name": "Product File Page",
               "DisplayName": {
-                "en": "Product Files",
-                "fa": "‌تصاویر محصول"
+                "en": "Product Images",
+                "fa": "تصاویر محصول"
               },
               "Order": 1
             }
@@ -827,9 +900,9 @@
           "Route": "administration/productvariant-management",
           "DisplayName": {
             "en": "Product Variants",
-            "fa": "واریانت‌های محصول"
+            "fa": "تنوع محصولات"
           },
-          "Order": 9,
+          "Order": 10,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -838,7 +911,7 @@
               "Name": "Product Variant Page",
               "DisplayName": {
                 "en": "Product Variants",
-                "fa": "واریانت‌های محصول"
+                "fa": "تنوع محصولات"
               },
               "Order": 1
             }
@@ -853,8 +926,8 @@
             "en": "Product Inventory Transactions",
             "fa": "تراکنش‌های موجودی محصول"
           },
-          "Order": 9,
-          "Roles": [ "DEV" ],
+          "Order": 11,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
@@ -874,19 +947,19 @@
           "Name": "Discount Menu",
           "Route": "administration/discount-management",
           "DisplayName": {
-            "en": "Discount",
-            "fa": "تخفیف"
+            "en": "Discounts",
+            "fa": "تخفیف‌ها"
           },
-          "Order": 10,
-          "Roles": [ "DEV" ],
+          "Order": 12,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "DISCOUNT_MANAGEMENT_PAGE",
               "Name": "Discount Page",
               "DisplayName": {
-                "en": "Discount",
-                "fa": "تخفیف"
+                "en": "Discounts",
+                "fa": "تخفیف‌ها"
               },
               "Order": 1,
               "Children": [
@@ -895,8 +968,8 @@
                   "Code": "DISCOUNT_TAB_DISCOUNTITEM",
                   "Name": "Discount Item Management",
                   "DisplayName": {
-                    "en": "Discount Item Management",
-                    "fa": "تخفیف عمومی"
+                    "en": "General Discounts",
+                    "fa": "تخفیف‌های عمومی"
                   },
                   "Order": 1
                 }
@@ -910,10 +983,10 @@
           "Name": "Discount Item Menu",
           "Route": "administration/discountitem-management",
           "DisplayName": {
-            "en": "Discount Item Management",
-            "fa": "تخفیف عمومی"
+            "en": "General Discounts",
+            "fa": "تخفیف‌های عمومی"
           },
-          "Order": 9,
+          "Order": 13,
           "Roles": [ "DEV" ],
           "Children": [
             {
@@ -921,8 +994,8 @@
               "Code": "DISCOUNTITEM_MANAGEMENT_PAGE",
               "Name": "Discount Item Page",
               "DisplayName": {
-                "en": "Discount Item Management",
-                "fa": "تخفیف عمومی"
+                "en": "General Discounts",
+                "fa": "تخفیف‌های عمومی"
               },
               "Order": 1
             }
@@ -934,19 +1007,19 @@
           "Name": "Coupon Menu",
           "Route": "administration/coupon-management",
           "DisplayName": {
-            "en": "Coupon Management",
-            "fa": "کوپن ها"
+            "en": "Coupons",
+            "fa": "کوپن‌ها"
           },
-          "Order": 9,
-          "Roles": [ "DEV" ],
+          "Order": 14,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "COUPON_MANAGEMENT_PAGE",
               "Name": "Coupon Page",
               "DisplayName": {
-                "en": "Coupon Management",
-                "fa": "کوپن ها"
+                "en": "Coupons",
+                "fa": "کوپن‌ها"
               },
               "Order": 1,
               "Children": [
@@ -955,8 +1028,8 @@
                   "Code": "COUPON_TAB_COUPONUSAGE",
                   "Name": "Coupon Usage Management",
                   "DisplayName": {
-                    "en": "Coupon Usage Management",
-                    "fa": "استفاده از کوپن ها"
+                    "en": "Coupon Usage History",
+                    "fa": "سوابق استفاده از کوپن"
                   },
                   "Order": 1
                 }
@@ -970,21 +1043,19 @@
           "Name": "Coupon Usage Menu",
           "Route": "administration/couponusage-management",
           "DisplayName": {
-            "en": "Coupon Usage",
-            "fa": "استفاده از کوپن ها"
+            "en": "Coupon Usage History",
+            "fa": "سوابق استفاده از کوپن"
           },
-          "Order": 10,
-          "Roles": [
-            "DEV"
-          ],
+          "Order": 15,
+          "Roles": [ "DEV" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "COUPONUSAGE_MANAGEMENT_PAGE",
               "Name": "Coupon Usage Page",
               "DisplayName": {
-                "en": "Coupon Usage",
-                "fa": "استفاده از کوپن ها"
+                "en": "Coupon Usage History",
+                "fa": "سوابق استفاده از کوپن"
               },
               "Order": 1
             }
@@ -996,19 +1067,19 @@
           "Name": "Product Review Menu",
           "Route": "administration/productreview-management",
           "DisplayName": {
-            "en": "Product Review Management",
-            "fa": "نظرات محصول"
+            "en": "Product Reviews",
+            "fa": "نظرات محصولات"
           },
-          "Order": 11,
-          "Roles": [ "DEV" ],
+          "Order": 16,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTREVIEW_MANAGEMENT_PAGE",
               "Name": "Product Review Page",
               "DisplayName": {
-                "en": "Product Review Management",
-                "fa": "نظرات محصول"
+                "en": "Product Reviews",
+                "fa": "نظرات محصولات"
               },
               "Order": 1
             }
@@ -1020,127 +1091,19 @@
           "Name": "Product Question Menu",
           "Route": "administration/productquestion-management",
           "DisplayName": {
-            "en": "Product Question Management",
-            "fa": "پرسش‌های محصول"
+            "en": "Product Questions",
+            "fa": "پرسش‌های محصولات"
           },
-          "Order": 12,
-          "Roles": [ "DEV" ],
+          "Order": 17,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PRODUCTQUESTION_MANAGEMENT_PAGE",
               "Name": "Product Question Page",
               "DisplayName": {
-                "en": "Product Question Management",
-                "fa": "پرسش‌های محصول"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "PAYMENTGATEWAY_MANAGEMENT_MENU",
-          "Name": "Payment Gateway Menu",
-          "Route": "administration/paymentgateway-management",
-          "DisplayName": {
-            "en": "Payment Gateway Management",
-            "fa": "درگاه پرداخت"
-          },
-          "Order": 13,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "PAYMENTGATEWAY_MANAGEMENT_PAGE",
-              "Name": "Payment Gateway Page",
-              "DisplayName": {
-                "en": "Payment Gateway Management",
-                "fa": "درگاه پرداخت"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "SHIPPINGMETHOD_MANAGEMENT_MENU",
-          "Name": "Shipping Method Menu",
-          "Route": "administration/shippingmethod-management",
-          "DisplayName": {
-            "en": "Shipping Method Management",
-            "fa": "روش ارسال"
-          },
-          "Order": 14,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "SHIPPINGMETHOD_MANAGEMENT_PAGE",
-              "Name": "Shipping Method Page",
-              "DisplayName": {
-                "en": "Shipping Method Management",
-                "fa": "روش ارسال"
-              },
-              "Order": 1,
-              "Children": [
-                {
-                  "Type": "TAB",
-                  "Code": "SHIPPINGMETHOD_TAB_SHIPPINGMETHODCITY",
-                  "Name": "Shipping Method City Management",
-                  "DisplayName": {
-                    "en": "Shipping Method City Management",
-                    "fa": "شهرهای روش ارسال"
-                  },
-                  "Order": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "SHIPPINGMETHODCITY_MANAGEMENT_MENU",
-          "Name": "Shipping Method City Menu",
-          "Route": "administration/shippingmethodcity-management",
-          "DisplayName": {
-            "en": "Shipping Method Cities",
-            "fa": "شهرهای روش ارسال"
-          },
-          "Order": 15,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "SHIPPINGMETHODCITY_MANAGEMENT_PAGE",
-              "Name": "Shipping Method City Page",
-              "DisplayName": {
-                "en": "Shipping Method Cities",
-                "fa": "شهرهای روش ارسال"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "BANKACCOUNT_MANAGEMENT_MENU",
-          "Name": "Bank Account Menu",
-          "Route": "administration/bankaccount-management",
-          "DisplayName": {
-            "en": "Bank Account Management",
-            "fa": "حساب بانکی"
-          },
-          "Order": 16,
-          "Roles": [ "DEV" ],
-          "Children": [
-            {
-              "Type": "PAGE",
-              "Code": "BANKACCOUNT_MANAGEMENT_PAGE",
-              "Name": "Bank Account Page",
-              "DisplayName": {
-                "en": "Bank Account Management",
-                "fa": "حساب بانکی"
+                "en": "Product Questions",
+                "fa": "پرسش‌های محصولات"
               },
               "Order": 1
             }
@@ -1152,21 +1115,19 @@
           "Name": "Payment Menu",
           "Route": "administration/payment-management",
           "DisplayName": {
-            "en": "Payment Management",
-            "fa": "مدیریت پرداخت‌ها"
+            "en": "Payments",
+            "fa": "پرداخت‌ها"
           },
-          "Order": 13,
-          "Roles": [
-            "DEV"
-          ],
+          "Order": 18,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PAYMENT_MANAGEMENT_PAGE",
               "Name": "Payment Report",
               "DisplayName": {
-                "en": "Payment Management Page",
-                "fa": "مدیریت پرداخت‌ها"
+                "en": "Payments",
+                "fa": "پرداخت‌ها"
               },
               "Order": 1,
               "Children": [
@@ -1175,8 +1136,8 @@
                   "Code": "PAYMENT_TAB_PAYMENTSTATUSLOG",
                   "Name": "Payment Status Log Management",
                   "DisplayName": {
-                    "en": "Payment Status Log Management",
-                    "fa": "وضعیت پرداخت‌ها"
+                    "en": "Payment Status History",
+                    "fa": "سوابق وضعیت پرداخت"
                   },
                   "Order": 1
                 },
@@ -1185,10 +1146,10 @@
                   "Code": "PAYMENT_TAB_SHOPPINGCARTITEM",
                   "Name": "Shopping Cart Item Management",
                   "DisplayName": {
-                    "en": "Shopping Cart Item Management",
-                    "fa": "اقلام سفارش"
+                    "en": "Shopping Cart Items",
+                    "fa": "اقلام سبد خرید"
                   },
-                  "Order": 1
+                  "Order": 2
                 }
               ]
             }
@@ -1200,21 +1161,19 @@
           "Name": "Payment Status Log Menu",
           "Route": "administration/paymentstatuslog-management",
           "DisplayName": {
-            "en": "Payment Status Log Management",
-            "fa": "وضعیت پرداخت‌ها"
+            "en": "Payment Status History",
+            "fa": "سوابق وضعیت پرداخت"
           },
-          "Order": 14,
-          "Roles": [
-            "DEV"
-          ],
+          "Order": 19,
+          "Roles": [ "DEV" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "PAYMENTSTATUSLOG_MANAGEMENT_REPORT",
               "Name": "Payment Status Log Page",
               "DisplayName": {
-                "en": "Payment Status Log Page",
-                "fa": "وضعیت پرداخت‌ها"
+                "en": "Payment Status History",
+                "fa": "سوابق وضعیت پرداخت"
               },
               "Order": 1
             }
@@ -1226,125 +1185,19 @@
           "Name": "Shopping Cart Item Menu",
           "Route": "administration/shoppingcartitem-management",
           "DisplayName": {
-            "en": "Shopping Cart Item Management",
+            "en": "Shopping Cart Items",
             "fa": "اقلام سبد خرید"
           },
-          "Order": 15,
-          "Roles": [
-            "DEV"
-          ],
+          "Order": 20,
+          "Roles": [ "DEV" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "SHOPPINGCARTITEM_MANAGEMENT_REPORT",
               "Name": "Shopping Cart Item Page",
               "DisplayName": {
-                "en": "Shopping Cart Item Page",
+                "en": "Shopping Cart Items Report",
                 "fa": "گزارش اقلام سبد خرید"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "ORDERMANAGEMENT_MANAGEMENT_MENU",
-          "Name": "Order Management Menu",
-          "Route": "administration/order-management",
-          "DisplayName": {
-            "en": "Order Management",
-            "fa": "مدیریت سفارش‌ها"
-          },
-          "Order": 16,
-          "Roles": [
-            "DEV"
-          ],
-          "Children": [
-            {
-              "Type": "REPORT",
-              "Code": "ORDERMANAGEMENT_MANAGEMENT_REPORT",
-              "Name": "Order Management Menu",
-              "DisplayName": {
-                "en": "Order Management",
-                "fa": "مدیریت سفارش‌ها"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "INVENTORYMANAGEMENT_MANAGEMENT_MENU",
-          "Name": "Inventory Management Menu",
-          "Route": "administration/inventory-management",
-          "DisplayName": {
-            "en": "Inventory Management",
-            "fa": "مدیریت موجودی"
-          },
-          "Order": 17,
-          "Roles": [
-            "DEV"
-          ],
-          "Children": [
-            {
-              "Type": "REPORT",
-              "Code": "INVENTORYMANAGEMENT_MANAGEMENT_REPORT",
-              "Name": "Inventory Management Menu",
-              "DisplayName": {
-                "en": "Inventory Management",
-                "fa": "مدیریت موجودی"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "PRODUCTSALESMANAGEMENT_MANAGEMENT_MENU",
-          "Name": "Product Sales Management Menu",
-          "Route": "administration/product-sales-management",
-          "DisplayName": {
-            "en": "Product Sales Management",
-            "fa": "مدیریت فروش کالاها"
-          },
-          "Order": 18,
-          "Roles": [
-            "DEV"
-          ],
-          "Children": [
-            {
-              "Type": "REPORT",
-              "Code": "PRODUCTSALESMANAGEMENT_MANAGEMENT_REPORT",
-              "Name": "Product Sales Management Menu",
-              "DisplayName": {
-                "en": "Product Sales Management",
-                "fa": "مدیریت فروش کالاها"
-              },
-              "Order": 1
-            }
-          ]
-        },
-        {
-          "Type": "MENU",
-          "Code": "CUSTOMERMANAGEMENT_MANAGEMENT_MENU",
-          "Name": "Customer Management Menu",
-          "Route": "administration/customer-management",
-          "DisplayName": {
-            "en": "Customer Management",
-            "fa": "مدیریت مشتریان"
-          },
-          "Order": 19,
-          "Roles": [
-            "DEV"
-          ],
-          "Children": [
-            {
-              "Type": "REPORT",
-              "Code": "CUSTOMERMANAGEMENT_MANAGEMENT_REPORT",
-              "Name": "Customer Management Menu",
-              "DisplayName": {
-                "en": "Customer Management",
-                "fa": "مدیریت مشتریان"
               },
               "Order": 1
             }
@@ -1356,21 +1209,128 @@
           "Name": "NewsletterSubscriber Management",
           "Route": "basic-info/newsletter-subscriber-management",
           "DisplayName": {
-            "en": "NewsletterSubscriber Management",
-            "fa": "مدیریت مشترکین خبرنامه"
+            "en": "Newsletter Subscribers",
+            "fa": "مشترکین خبرنامه"
           },
-          "Order": 20,
-          "Roles": [
-            "DEV"
-          ],
+          "Order": 21,
+          "Roles": [ "DEV", "ADMIN" ],
           "Children": [
             {
               "Type": "PAGE",
               "Code": "NEWSLETTERSUBSCRIBER_MANAGEMENT_PAGE",
               "Name": "NewsletterSubscriber Management Page",
               "DisplayName": {
-                "en": "NewsletterSubscriber Management Page",
-                "fa": "مدیریت مشترکین خبرنامه"
+                "en": "Newsletter Subscribers",
+                "fa": "مشترکین خبرنامه"
+              },
+              "Order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "MENU",
+      "Code": "REPORTS",
+      "Name": "Reports",
+      "DisplayName": {
+        "en": "Reports",
+        "fa": "گزارش‌ها"
+      },
+      "Order": 5,
+      "Roles": [ "DEV", "ADMIN" ],
+      "Children": [
+        {
+          "Type": "MENU",
+          "Code": "ORDERMANAGEMENT_MANAGEMENT_MENU",
+          "Name": "Order Management Menu",
+          "Route": "administration/order-management",
+          "DisplayName": {
+            "en": "Orders",
+            "fa": "سفارش‌ها"
+          },
+          "Order": 1,
+          "Roles": [ "DEV", "ADMIN" ],
+          "Children": [
+            {
+              "Type": "REPORT",
+              "Code": "ORDERMANAGEMENT_MANAGEMENT_REPORT",
+              "Name": "Order Management Menu",
+              "DisplayName": {
+                "en": "Orders Report",
+                "fa": "گزارش سفارش‌ها"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "INVENTORYMANAGEMENT_MANAGEMENT_MENU",
+          "Name": "Inventory Management Menu",
+          "Route": "administration/inventory-management",
+          "DisplayName": {
+            "en": "Inventory",
+            "fa": "موجودی انبار"
+          },
+          "Order": 2,
+          "Roles": [ "DEV", "ADMIN" ],
+          "Children": [
+            {
+              "Type": "REPORT",
+              "Code": "INVENTORYMANAGEMENT_MANAGEMENT_REPORT",
+              "Name": "Inventory Management Menu",
+              "DisplayName": {
+                "en": "Inventory Report",
+                "fa": "گزارش موجودی انبار"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "PRODUCTSALESMANAGEMENT_MANAGEMENT_MENU",
+          "Name": "Product Sales Management Menu",
+          "Route": "administration/product-sales-management",
+          "DisplayName": {
+            "en": "Product Sales",
+            "fa": "فروش کالاها"
+          },
+          "Order": 3,
+          "Roles": [ "DEV", "ADMIN" ],
+          "Children": [
+            {
+              "Type": "REPORT",
+              "Code": "PRODUCTSALESMANAGEMENT_MANAGEMENT_REPORT",
+              "Name": "Product Sales Management Menu",
+              "DisplayName": {
+                "en": "Product Sales Report",
+                "fa": "گزارش فروش کالاها"
+              },
+              "Order": 1
+            }
+          ]
+        },
+        {
+          "Type": "MENU",
+          "Code": "CUSTOMERMANAGEMENT_MANAGEMENT_MENU",
+          "Name": "Customer Management Menu",
+          "Route": "administration/customer-management",
+          "DisplayName": {
+            "en": "Customers",
+            "fa": "مشتریان"
+          },
+          "Order": 4,
+          "Roles": [ "DEV", "ADMIN" ],
+          "Children": [
+            {
+              "Type": "REPORT",
+              "Code": "CUSTOMERMANAGEMENT_MANAGEMENT_REPORT",
+              "Name": "Customer Management Menu",
+              "DisplayName": {
+                "en": "Customers Report",
+                "fa": "گزارش مشتریان"
               },
               "Order": 1
             }

@@ -71,8 +71,8 @@ namespace Velora.Application.Services
             {
                 var repo = (ISqlRepository<SqlRolePermission>)GetRepository();
 
-                // دریافت همه RolePermissionهای SQL همراه با Navigation Propertyها
-                var queryable = await repo.GetAll(); // IQueryable<SqlRolePermission>
+                var queryable = await repo.GetAll();
+
                 var data = await queryable
                     .Include(rp => rp.Role)
                     .Include(rp => rp.Permission)
@@ -80,10 +80,11 @@ namespace Velora.Application.Services
                     .ToListAsync();
 
                 return data
-                    .GroupBy(x => new { x.Role.Id, x.Role.Name })
+                    .GroupBy(x => new { x.Role.Id, x.Role.Name, x.Role.Code })
                     .Select(g => new RolePermissionMapDto
                     {
                         RoleId = g.Key.Id,
+                        RoleCode = g.Key.Code,
                         RoleName = g.Key.Name,
                         ResourceCodes = g.Select(x => x.Permission.Resource.Code).Distinct().ToList()
                     })
@@ -93,8 +94,8 @@ namespace Velora.Application.Services
             {
                 var repo = (IPosgreSqlRepository<PgRolePermission>)GetRepository();
 
-                // دریافت همه RolePermissionهای PostgreSQL همراه با Navigation Propertyها
-                var queryable = await repo.GetAll(); // IQueryable<PgRolePermission>
+                var queryable = await repo.GetAll();
+
                 var data = await queryable
                     .Include(rp => rp.Role)
                     .Include(rp => rp.Permission)
@@ -102,10 +103,11 @@ namespace Velora.Application.Services
                     .ToListAsync();
 
                 return data
-                    .GroupBy(x => new { x.Role.Id, x.Role.Name })
+                    .GroupBy(x => new { x.Role.Id, x.Role.Name, x.Role.Code })
                     .Select(g => new RolePermissionMapDto
                     {
                         RoleId = g.Key.Id,
+                        RoleCode = g.Key.Code,
                         RoleName = g.Key.Name,
                         ResourceCodes = g.Select(x => x.Permission.Resource.Code).Distinct().ToList()
                     })
