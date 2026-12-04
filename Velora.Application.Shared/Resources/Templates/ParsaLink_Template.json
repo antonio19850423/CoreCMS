@@ -145,7 +145,7 @@
           ]
         },
         {
-          "pageName": "مقالات و آموزش‌ها",
+          "pageName": "GetPageAsync",
           "slug": "articles",
           "isPublished": false,
           "IsDynamic": true,

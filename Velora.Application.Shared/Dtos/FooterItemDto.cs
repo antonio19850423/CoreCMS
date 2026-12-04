@@ -32,5 +32,6 @@ namespace Velora.Application.Shared.Dtos
 
         public int Order { get; set; }
         public string? Subtitle { get; set; }
+        public bool IsActive { get; set; }
     }
 }
