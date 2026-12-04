@@ -166,6 +166,7 @@ namespace Velora.Application.Services
                     };
                 }
                 await SetContentTypeAsync(input);
+                input.Content = Velora.Application.Shared.Infrastructure.ConvertHtml.ConvertH1ToH2(input.Content);
                 var contentItem = new ContentItemDto
                 {
                     Title = input.Title,
@@ -304,6 +305,7 @@ namespace Velora.Application.Services
                     ImageDetailAlt = input.ImageDetailAlt,
                     IsPublished = input.IsPublished,
                 };
+                updateDto.Content = Velora.Application.Shared.Infrastructure.ConvertHtml.ConvertH1ToH2(input.Content);
                 var ContentItemResult = await UpdateAsync(updateDto, input.Id);
                 if (!ContentItemResult.Success)
                 {

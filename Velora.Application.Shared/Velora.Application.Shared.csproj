@@ -12,6 +12,7 @@
 		<PackageReference Include="HotChocolate.AspNetCore" Version="15.1.9" />
 		<PackageReference Include="HotChocolate.Authorization" Version="15.1.11" />
 		<PackageReference Include="HotChocolate.Types" Version="15.1.11" />
+		<PackageReference Include="HtmlAgilityPack" Version="1.13.1" />
 		<PackageReference Include="Microsoft.AspNetCore.OData" Version="9.3.2" />
 		<None Include="Resources\*.resx">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>

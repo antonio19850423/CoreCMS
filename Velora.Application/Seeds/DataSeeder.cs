@@ -3016,15 +3016,20 @@ namespace Velora.Application.Seeds
                         var defaultItems = rtl?.Items;
                         var templateItems = component.Items;
 
+
                         var isLayoutFooter =
                             pageSlug.Equals("layout", StringComparison.OrdinalIgnoreCase) &&
                             componentCode.Equals("footer", StringComparison.OrdinalIgnoreCase);
 
-                        // برای فوتر از ComponentRules استفاده می‌کنیم
-                        // برای سایر کامپوننت‌ها از Items موجود در JSON قالب
+                        // تعداد آیتم‌ها:
+                        // فوتر: فقط از ComponentRules
+                        // سایر کامپوننت‌ها: بیشترین تعداد بین ComponentRules و Template JSON
+                        var defaultItemCount = defaultItems?.Count ?? 0;
+                        var templateItemCount = templateItems?.Count ?? 0;
+
                         var itemCount = isLayoutFooter
-                            ? defaultItems?.Count ?? 0
-                            : templateItems?.Count ?? 0;
+                            ? defaultItemCount
+                            : Math.Max(defaultItemCount, templateItemCount);
 
                         var sectionGroupCache = new Dictionary<string, Guid>(
                             StringComparer.OrdinalIgnoreCase
@@ -3044,7 +3049,7 @@ namespace Velora.Application.Seeds
 
                             Guid? sectionGroupItemId = null;
 
-                            // گروه فقط برای آیتم‌هایی که در ComponentRules گروه دارند
+                            // Section Group
                             var groupCode = defaultItem?.SectionGroupItemCode;
 
                             if (!string.IsNullOrWhiteSpace(groupCode))
@@ -3071,7 +3076,7 @@ namespace Velora.Application.Seeds
                                 sectionGroupItemId = groupId;
                             }
 
-                            // ابتدا DTO را از اطلاعات پیش‌فرض می‌سازیم
+                            // ابتدا اطلاعات پیش‌فرض ComponentRules
                             SectionItemDto sectionItem;
 
                             if (defaultItem != null)
@@ -3094,8 +3099,7 @@ namespace Velora.Application.Seeds
                                 };
                             }
 
-                            // اطلاعات اختصاصی آیتم از JSON قالب اعمال می‌شود
-                            // برای فوتر این مرحله اجرا نمی‌شود
+                            // سپس اطلاعات اختصاصی Template JSON روی مقادیر پیش‌فرض اعمال می‌شود
                             if (!isLayoutFooter && templateItem != null)
                             {
                                 ApplySeedDefaults.Apply(
@@ -3111,6 +3115,7 @@ namespace Velora.Application.Seeds
                                 $"Page={pageSlug} | Index={i + 1}"
                             );
                         }
+
 
                     }
                     else

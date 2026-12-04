@@ -24,7 +24,7 @@
     "DefaultTheme": "default",
     "EnableShop": false,
     "EnableBlog": true,
-    "EnableNews": true,
+    "EnableNews": false,
     "EnableMultiLanguage": false,
     "EnableComments": false,
     "EnableSeo": false,

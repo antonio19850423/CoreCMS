@@ -20,7 +20,7 @@ namespace Velora.Application.Shared.Dtos
 
         [ResourceColumn(FieldType = FieldTypes.Textarea, FormOrder = 2, GridOrder = 2, ShowInGrid = true, ShowInForm = true, MaxLength = 500, IsRequired = true)]
         public string? Summary { get; set; }
-        [ResourceColumn(FieldType = FieldTypes.Textarea, FormOrder = 3, GridOrder = 3, ShowInGrid = false, ShowInForm = true, MaxLength = 900, IsRequired = true)]
+        [ResourceColumn(FieldType = FieldTypes.TextEditor, FormOrder = 3, GridOrder = 3, ShowInGrid = false, ShowInForm = true, IsRequired = true)]
         public string? Content { get; set; }
         public string ContentType { get; set; } = null!;
         [ResourceColumn(FieldType = FieldTypes.Lable, IsRequired = false, FormOrder = 4, GridOrder = 4, ShowInGrid = true, ShowInForm = true)]

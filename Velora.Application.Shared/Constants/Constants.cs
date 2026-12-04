@@ -43,6 +43,7 @@ namespace Velora.Application.Shared.Constants
         public const string HiddenText = "HiddenText";
         public const string Lable = "Lable";
         public const string Currency = "Currency";
+        public const string TextEditor = "TextEditor";
 
 
         // هر نوع کنترل دیگری که نیاز دارید
