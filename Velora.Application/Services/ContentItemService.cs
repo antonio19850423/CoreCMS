@@ -503,9 +503,17 @@ namespace Velora.Application.Services
                 // =========================
                 // 4. FILTER: CATEGORY
                 // =========================
+                // =========================
+                // 4. FILTER: CATEGORY
+                // =========================
                 if (!string.IsNullOrWhiteSpace(categorySlug))
                 {
-                    query = query.Where(x => x.Category != null && x.Category.Slug == categorySlug);
+                    var slug = categorySlug.Trim();
+
+                    query = query.Where(x =>
+                        x.Category != null &&
+                        x.Category.Slug == slug
+                    );
                 }
 
                 // =========================

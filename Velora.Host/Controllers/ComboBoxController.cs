@@ -265,7 +265,8 @@ namespace Velora.Host.Controllers
                 .Select(r => new ComboBoxItemDto<Guid>
                 {
                     Value = r.Id,
-                    Label = r.Name
+                    Label = r.Name,
+                    Code = r.Slug
                 })
                 .ToList();
 
