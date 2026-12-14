@@ -1,0 +1,40 @@
+{
+  "Brands": [
+    {
+      "Name": "MAHAN",
+      "Slug": "mahan",
+      "Description": "پوشاک معاصر با طراحی کلاسیک و تمرکز بر راحتی و ظرافت.",
+      "Logo": "/uploads/sections/mahan/brand-mahan.webp",
+      "Website": null,
+      "SortOrder": 1,
+      "IsActive": true
+    },
+    {
+      "Name": "VELMORA",
+      "Slug": "velmora",
+      "Description": "مجموعه پوشاک زنانه با خطوط ظریف و رنگ‌های هماهنگ.",
+      "Logo": "/uploads/sections/mahan/brand-velmora.webp",
+      "Website": null,
+      "SortOrder": 2,
+      "IsActive": true
+    },
+    {
+      "Name": "ARVÉN",
+      "Slug": "arven",
+      "Description": "پوشاک مردانه با طراحی مدرن و استایل کلاسیک.",
+      "Logo": "/uploads/sections/mahan/brand-arven.webp",
+      "Website": null,
+      "SortOrder": 3,
+      "IsActive": true
+    },
+    {
+      "Name": "LUNELLE",
+      "Slug": "lunelle",
+      "Description": "پوشاک کودکانه و اکسسوری با طراحی لطیف و کاربردی.",
+      "Logo": "/uploads/sections/mahan/brand-lunelle.webp",
+      "Website": null,
+      "SortOrder": 4,
+      "IsActive": true
+    }
+  ]
+}

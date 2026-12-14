@@ -1,0 +1,127 @@
+{
+  "Inventory": [
+    {
+      "ProductSlug": "mahan-white-women-blazer",
+      "Variants": [
+        {
+          "Sku": "MAH-001-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-001-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-001-03",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-pink-women-blouse",
+      "Variants": [
+        {
+          "Sku": "MAH-002-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-002-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-002-03",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-blazer",
+      "Variants": [
+        {
+          "Sku": "MAH-003-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-003-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-003-03",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-women-bag",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-girls-coat",
+      "Variants": [
+        {
+          "Sku": "MAH-005-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-005-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-005-03",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-boys-knit",
+      "Variants": [
+        {
+          "Sku": "MAH-006-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-006-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-006-03",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-shirt",
+      "Variants": [
+        {
+          "Sku": "MAH-007-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-007-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-007-03",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-knit",
+      "Variants": [
+        {
+          "Sku": "MAH-008-01",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-008-02",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "MAH-008-03",
+          "InitialStock": 8
+        }
+      ]
+    }
+  ]
+}

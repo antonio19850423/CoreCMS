@@ -1,0 +1,116 @@
+{
+  "ProductFiles": [
+    {
+      "ProductSlug": "mahan-white-women-blazer",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-01.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-01.webp",
+          "Title": "کت سفید زنانه",
+          "Alt": "کت سفید زنانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-pink-women-blouse",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-02.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-02.webp",
+          "Title": "شومیز صورتی زنانه",
+          "Alt": "شومیز صورتی زنانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-blazer",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-03.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-03.webp",
+          "Title": "کت مردانه",
+          "Alt": "کت مردانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-women-bag",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-04.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-04.webp",
+          "Title": "کیف زنانه",
+          "Alt": "کیف زنانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-coat",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-05.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-05.webp",
+          "Title": "پالتو دخترانه",
+          "Alt": "پالتو دخترانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-boys-knit",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-06.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-06.webp",
+          "Title": "بافت پسرانه",
+          "Alt": "بافت پسرانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-shirt",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-07.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-07.webp",
+          "Title": "پیراهن مردانه",
+          "Alt": "پیراهن مردانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-knit",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/mahan/product-08.webp",
+          "ThumbnailUrl": "/uploads/sections/mahan/product-08.webp",
+          "Title": "بافت دخترانه",
+          "Alt": "بافت دخترانه",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

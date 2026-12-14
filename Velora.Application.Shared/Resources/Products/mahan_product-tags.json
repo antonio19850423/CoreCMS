@@ -1,0 +1,124 @@
+{
+  "ProductTags": [
+    {
+      "ProductSlug": "mahan-white-women-blazer",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "زنانه",
+          "Slug": "mahan-women",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-pink-women-blouse",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "زنانه",
+          "Slug": "mahan-women",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-blazer",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "مردانه",
+          "Slug": "mahan-men",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-women-bag",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "اکسسوری",
+          "Slug": "mahan-accessories",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-coat",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "کودکانه",
+          "Slug": "mahan-kids",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-boys-knit",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "کودکانه",
+          "Slug": "mahan-kids",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-shirt",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "مردانه",
+          "Slug": "mahan-men",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-knit",
+      "Tags": [
+        {
+          "Name": "مهان",
+          "Slug": "mahan",
+          "SortOrder": 1
+        },
+        {
+          "Name": "کودکانه",
+          "Slug": "mahan-kids",
+          "SortOrder": 2
+        }
+      ]
+    }
+  ]
+}

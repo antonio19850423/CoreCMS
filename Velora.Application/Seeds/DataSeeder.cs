@@ -97,7 +97,7 @@ namespace Velora.Application.Seeds
         private readonly ISiteMenuService _siteMenuService;
         private readonly IDiscountService _discountService;
         private readonly IDiscountItemService _discountItemService;
-        
+
 
 
         public DataSeeder(
@@ -170,9 +170,9 @@ namespace Velora.Application.Seeds
             _productAttributeValueService = productAttributeValueService;
             _inventoryTransactionReasonService = inventoryTransactionReasonService;
             _productInventoryTransactionService = productInventoryTransactionService;
-            _siteMenuService= siteMenuService;
-            _discountService= discountService;
-            _discountItemService= discountItemService;
+            _siteMenuService = siteMenuService;
+            _discountService = discountService;
+            _discountItemService = discountItemService;
 
         }
 
@@ -265,7 +265,9 @@ namespace Velora.Application.Seeds
                 });
                 await _transactionService.CommitAsync();
             }
-            if (await ShouldRunSeederAsync(SeederNames.SeedCmsNewsAndArticlePagesAsync))
+            if (_configuration.GetValue<bool>("Seed:ContentItems:Enabled", true) &&
+                _configuration.GetValue<bool>("Seed:Templates:Enabled") &&
+                await ShouldRunSeederAsync(SeederNames.SeedCmsNewsAndArticlePagesAsync))
             {
                 await SeedCmsNewsAndArticlePagesAsync();
                 await _seedHistoryService.CreateAsync(new()
@@ -408,7 +410,7 @@ namespace Velora.Application.Seeds
             if (!await ShouldRunSeederAsync(SeederNames.Seed_Menus))
                 return;
 
-           await SeedMenusAsync();
+            await SeedMenusAsync();
             await _seedHistoryService.CreateAsync(new()
             {
                 Name = SeederNames.Seed_Menus,
@@ -2002,16 +2004,16 @@ namespace Velora.Application.Seeds
                         DefaultMetaDescription = siteSettings.DefaultMetaDescription,
                         DefaultMetaKeywords = siteSettings.DefaultMetaKeywords,
                         HeaderPhoneEnabled = siteSettings.HeaderPhoneEnabled,
-                        HeaderPhoneColor=siteSettings.HeaderPhoneColor,
-                        HeaderPhoneIcon=siteSettings.HeaderPhoneIcon,
-                        HeaderPhone=siteSettings.HeaderPhone,
-                        Background=siteSettings.Background,
-                        BackgroundGradient=siteSettings.BackgroundGradient,
-                        TextColor=siteSettings.TextColor,
-                        FooterBackgroundColor=siteSettings.FooterBackgroundColor,
-                        FooterTextColor=siteSettings.FooterTextColor,
-                        HeaderTextColor=siteSettings.HeaderTextColor,
-                        HeaderBackgroundColor=siteSettings.HeaderBackgroundColor,
+                        HeaderPhoneColor = siteSettings.HeaderPhoneColor,
+                        HeaderPhoneIcon = siteSettings.HeaderPhoneIcon,
+                        HeaderPhone = siteSettings.HeaderPhone,
+                        Background = siteSettings.Background,
+                        BackgroundGradient = siteSettings.BackgroundGradient,
+                        TextColor = siteSettings.TextColor,
+                        FooterBackgroundColor = siteSettings.FooterBackgroundColor,
+                        FooterTextColor = siteSettings.FooterTextColor,
+                        HeaderTextColor = siteSettings.HeaderTextColor,
+                        HeaderBackgroundColor = siteSettings.HeaderBackgroundColor,
                         IsActive = siteSettings.IsActive
                     };
 
@@ -2808,6 +2810,14 @@ namespace Velora.Application.Seeds
                     var componentCode =
                         component.Code.Trim();
 
+                    // Content-only components are seeded separately when configured.
+                    if (!string.IsNullOrWhiteSpace(_configuration["Seed:ContentItems:File"]) &&
+                        ((string.Equals(page.Slug, "articles", StringComparison.OrdinalIgnoreCase) &&
+                          string.Equals(componentCode, "articleHero", StringComparison.OrdinalIgnoreCase)) ||
+                         (string.Equals(page.Slug, "news", StringComparison.OrdinalIgnoreCase) &&
+                          string.Equals(componentCode, "newsHero", StringComparison.OrdinalIgnoreCase))))
+                        continue;
+
                     // -------------------------------------------------
                     // COMPONENT RULE
                     //
@@ -2947,7 +2957,7 @@ namespace Velora.Application.Seeds
                                 componentTypeEntity.Id,
                                 rtl,
                                 currentSectionSortOrder);
-                        ApplySeedDefaults.Apply(sectionEntity,component);
+                        ApplySeedDefaults.Apply(sectionEntity, component);
 
                         //if (!string.IsNullOrWhiteSpace(component.TextColor))
                         //    sectionEntity.TextColor = component.TextColor.Trim();
@@ -3155,7 +3165,7 @@ namespace Velora.Application.Seeds
                             Icon = existingSection.Data.Icon,
                             IconAlt = existingSection.Data.IconAlt,
                             IconColor = existingSection.Data.IconColor,
-                            
+
                             Features = existingSection.Data.Features,
                             CopyrightText = existingSection.Data.CopyrightText,
 
@@ -3216,10 +3226,10 @@ namespace Velora.Application.Seeds
                             // Only these are changed by the seeder
                             SortOrder = currentSectionSortOrder,
                             IsActive = true,
-                            BackgroundGradient= existingSection.Data.BackgroundGradient,
-                            ButtonColor= existingSection.Data.ButtonColor,
-                            TextColor= existingSection.Data.TextColor,
-                            Price= existingSection.Data.Price,
+                            BackgroundGradient = existingSection.Data.BackgroundGradient,
+                            ButtonColor = existingSection.Data.ButtonColor,
+                            TextColor = existingSection.Data.TextColor,
+                            Price = existingSection.Data.Price,
                         };
 
                         await _sectionService
@@ -3401,44 +3411,58 @@ namespace Velora.Application.Seeds
             if (await _seedHistoryService.GetByNameAsync(seederName) != null)
                 return;
 
-            var templateName = _configuration["Cms:DefaultTemplate"];
+            // Use the same configured template as SeedCmsTemplateAsync.
+            var enabled = _configuration.GetValue<bool>("Seed:Templates:Enabled");
+            if (!enabled)
+                return;
 
-            if (string.IsNullOrWhiteSpace(templateName))
-                throw new Exception("DefaultTemplate is not configured in appsettings");
+            var templateFile = _configuration.GetValue<string>("Seed:Templates:File");
+            if (string.IsNullOrWhiteSpace(templateFile))
+                throw new InvalidOperationException("Seed:Templates:File is not configured.");
 
             var assembly = typeof(SeedJsonModel).Assembly;
 
             // =========================
             // LOAD TEMPLATE
             // =========================
-            using var templateStream = assembly.GetManifestResourceStream(
-                "Velora.Application.Shared.Resources.Templates.json");
+            var templateResourceName =
+                $"Velora.Application.Shared.Resources.{templateFile.Replace("/", ".").Replace("\\", ".")}";
+
+            using var templateStream = assembly.GetManifestResourceStream(templateResourceName);
 
             if (templateStream == null)
-                throw new FileNotFoundException("Templates.json not found");
+                throw new FileNotFoundException($"Template seed resource '{templateResourceName}' not found.");
 
             var templateModel = await JsonSerializer.DeserializeAsync<TemplateSeedModel>(
                 templateStream,
                 new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
 
             if (templateModel == null)
-                throw new Exception("Invalid Template JSON");
+                throw new InvalidOperationException($"Invalid Template JSON: {templateFile}");
 
-            var template = templateModel.Templates
-                .FirstOrDefault(x => x.TemplateName == templateName);
+            var template = templateModel.Templates.FirstOrDefault();
 
             if (template == null)
-                throw new Exception($"Template {templateName} not found");
+                throw new InvalidOperationException($"No template found in '{templateFile}'.");
 
             // =========================
             // LOAD COMPONENT RULES
             // =========================
 
-            using var componentStream = assembly.GetManifestResourceStream(
-"Velora.Application.Shared.Resources.ContentItemRules.json");
+            if (!_configuration.GetValue<bool>("Seed:ContentItems:Enabled", true))
+                return;
+
+            var contentFile = _configuration.GetValue<string>("Seed:ContentItems:File");
+            var hasCustomContentFile = !string.IsNullOrWhiteSpace(contentFile);
+            if (!hasCustomContentFile)
+                contentFile = "ContentItemRules.json";
+
+            var contentResourceName =
+                $"Velora.Application.Shared.Resources.{contentFile.Replace("/", ".").Replace("\\", ".")}";
+            using var componentStream = assembly.GetManifestResourceStream(contentResourceName);
 
             if (componentStream == null)
-                throw new FileNotFoundException("ContentItemRules.json not found");
+                throw new FileNotFoundException($"Content seed resource '{contentResourceName}' not found.");
 
             var componentRules = await JsonSerializer.DeserializeAsync<
                 Dictionary<string, ContentItemRuleModel>>(
@@ -3534,13 +3558,17 @@ namespace Velora.Application.Seeds
                         componentTypeEntity.Id = existingComponentType.Data.Id;
                     }
 
-                    var existingContentItem = _dbType == DatabaseType.SqlServer
-                        ? await _contentItemService.FirstOrDefaultAsync<SqlContentItem>(
-                            x => x.PageId == pageEntity.Id)
-                        : await _contentItemService.FirstOrDefaultAsync<SqlContentItem>(
-                            x => x.PageId == pageEntity.Id);
-
                     var rtl = rule.DefaultData?.Rtl;
+                    if (rtl == null || string.IsNullOrWhiteSpace(rtl.Slug))
+                        throw new InvalidOperationException($"Missing content data or slug for '{component.Code}'.");
+
+                    var existingContentItem = await _contentItemService.FirstOrDefaultAsync<SqlContentItem>(
+                        x => x.PageId == pageEntity.Id && (!hasCustomContentFile || x.Slug == rtl.Slug));
+
+                    // Preserve existing editorial content when re-running a custom seed.
+                    if (hasCustomContentFile && existingContentItem.Data != null)
+                        continue;
+
                     var currentSectionSortOrder = sectionIndex++;
                     // =====================================================
                     // CATEGORY
@@ -3746,17 +3774,17 @@ namespace Velora.Application.Seeds
                 ThumbnailUrl = rtl?.ThumbnailUrl,
                 VideoUrl = rtl?.VideoUrl,
                 ColumnsCount = 1,
-                IsActiveBrands = rtl?.IsActiveBrands,   
+                IsActiveBrands = rtl?.IsActiveBrands,
                 IsActiveCategries = rtl?.IsActiveCategries,
-                IsBestSellingProducts= rtl?.IsBestSellingProducts,
-                IsLatestNews= rtl?.IsLatestNews,
-                IsSpecialOffers= rtl?.IsSpecialOffers,
-                EnglishTitle= rtl?.EnglishTitle,
-                IsLatestProducts= rtl?.IsLatestProducts,
-                BackgroundGradient=rtl?.BackgroundGradient,
-                ButtonColor=rtl?.ButtonColor,
-                TextColor= rtl?.TextColor,
-                Price=rtl?.Price
+                IsBestSellingProducts = rtl?.IsBestSellingProducts,
+                IsLatestNews = rtl?.IsLatestNews,
+                IsSpecialOffers = rtl?.IsSpecialOffers,
+                EnglishTitle = rtl?.EnglishTitle,
+                IsLatestProducts = rtl?.IsLatestProducts,
+                BackgroundGradient = rtl?.BackgroundGradient,
+                ButtonColor = rtl?.ButtonColor,
+                TextColor = rtl?.TextColor,
+                Price = rtl?.Price
             };
         }
         private ContentItemDto BuildContentItemDto(
@@ -3936,7 +3964,7 @@ int sortOrder)
                 footerGroup.Data.Description = "فوتر";
                 footerGroup.Data.SortOrder = 1;
                 footerGroup.Data.IsActive = true;
-                
+
                 await _sectionGroupItemService.UpdateAsync(footerGroup.Data, footerGroup.Data.Id);
             }
 
@@ -4663,8 +4691,8 @@ int sortOrder)
                         {
                             Name = item.Name,
                             Slug = item.Slug,
-                          SortOrder = item.SortOrder,
-                          IsActive=true
+                            SortOrder = item.SortOrder,
+                            IsActive = true
                         };
 
                     var result =
@@ -4688,8 +4716,8 @@ int sortOrder)
                             Id = existingTag.Id,
                             Name = item.Name,
                             Slug = item.Slug,
-                            SortOrder= item.SortOrder,
-                            IsActive=true
+                            SortOrder = item.SortOrder,
+                            IsActive = true
                         };
 
                     var result =
@@ -6072,7 +6100,7 @@ int sortOrder)
                 }
             }
 
- 
+
         }
         private async Task<Guid> GetDiscountIdByNameAsync(
     string discountName)

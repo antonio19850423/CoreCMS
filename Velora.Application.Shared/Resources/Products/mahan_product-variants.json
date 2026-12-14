@@ -1,0 +1,291 @@
+{
+  "ProductVariants": [
+    {
+      "ProductSlug": "mahan-white-women-blazer",
+      "Variants": [
+        {
+          "Name": "سایز S",
+          "Price": 3290000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-01.webp",
+          "Sku": "MAH-001-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز M",
+          "Price": 3290000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-01.webp",
+          "Sku": "MAH-001-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز L",
+          "Price": 3290000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-01.webp",
+          "Sku": "MAH-001-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-pink-women-blouse",
+      "Variants": [
+        {
+          "Name": "سایز S",
+          "Price": 1490000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-02.webp",
+          "Sku": "MAH-002-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز M",
+          "Price": 1490000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-02.webp",
+          "Sku": "MAH-002-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز L",
+          "Price": 1490000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-02.webp",
+          "Sku": "MAH-002-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-blazer",
+      "Variants": [
+        {
+          "Name": "سایز M",
+          "Price": 2990000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-03.webp",
+          "Sku": "MAH-003-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز L",
+          "Price": 2990000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-03.webp",
+          "Sku": "MAH-003-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز XL",
+          "Price": 2990000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-03.webp",
+          "Sku": "MAH-003-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-coat",
+      "Variants": [
+        {
+          "Name": "سایز ۴–۵ سال",
+          "Price": 1590000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-05.webp",
+          "Sku": "MAH-005-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز ۶–۷ سال",
+          "Price": 1590000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-05.webp",
+          "Sku": "MAH-005-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز ۸–۹ سال",
+          "Price": 1590000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-05.webp",
+          "Sku": "MAH-005-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-boys-knit",
+      "Variants": [
+        {
+          "Name": "سایز ۴–۵ سال",
+          "Price": 890000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-06.webp",
+          "Sku": "MAH-006-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز ۶–۷ سال",
+          "Price": 890000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-06.webp",
+          "Sku": "MAH-006-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز ۸–۹ سال",
+          "Price": 890000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-06.webp",
+          "Sku": "MAH-006-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-shirt",
+      "Variants": [
+        {
+          "Name": "سایز M",
+          "Price": 1190000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-07.webp",
+          "Sku": "MAH-007-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز L",
+          "Price": 1190000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-07.webp",
+          "Sku": "MAH-007-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز XL",
+          "Price": 1190000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-07.webp",
+          "Sku": "MAH-007-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-knit",
+      "Variants": [
+        {
+          "Name": "سایز ۴–۵ سال",
+          "Price": 990000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-08.webp",
+          "Sku": "MAH-008-01",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز ۶–۷ سال",
+          "Price": 990000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-08.webp",
+          "Sku": "MAH-008-02",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "سایز ۸–۹ سال",
+          "Price": 990000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/mahan/product-08.webp",
+          "Sku": "MAH-008-03",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 3,
+          "IsActive": true
+        }
+      ]
+    }
+  ]
+}

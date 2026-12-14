@@ -1,0 +1,104 @@
+{
+  "ProductAttributes": [
+    {
+      "ProductSlug": "mahan-white-women-blazer",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        },
+        {
+          "Code": "color",
+          "Name": "رنگ",
+          "Value": "سفید",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-pink-women-blouse",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        },
+        {
+          "Code": "color",
+          "Name": "رنگ",
+          "Value": "صورتی",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-blazer",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-women-bag",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-coat",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-boys-knit",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-men-shirt",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "mahan-girls-knit",
+      "Attributes": [
+        {
+          "Code": "style",
+          "Name": "سبک",
+          "Value": "روزمره",
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

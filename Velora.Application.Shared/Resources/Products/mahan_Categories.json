@@ -1,0 +1,52 @@
+{
+  "Categories": [
+    {
+      "Name": "پوشاک زنانه",
+      "Slug": "mahan-women",
+      "Description": "کالکشن زنانه مهان",
+      "SeoTitle": "خرید زنانه مهان",
+      "SeoDescription": "مشاهده مجموعه زنانه مهان",
+      "Icon": "/uploads/sections/mahan/category-women.webp",
+      "IconColor": "#A6324D",
+      "ParentSlug": null,
+      "SortOrder": 1,
+      "IsActive": true
+    },
+    {
+      "Name": "پوشاک مردانه",
+      "Slug": "mahan-men",
+      "Description": "کالکشن مردانه مهان",
+      "SeoTitle": "خرید مردانه مهان",
+      "SeoDescription": "مشاهده مجموعه مردانه مهان",
+      "Icon": "/uploads/sections/mahan/category-men.webp",
+      "IconColor": "#A6324D",
+      "ParentSlug": null,
+      "SortOrder": 2,
+      "IsActive": true
+    },
+    {
+      "Name": "پوشاک کودکانه",
+      "Slug": "mahan-kids",
+      "Description": "کالکشن کودکانه مهان",
+      "SeoTitle": "خرید کودکانه مهان",
+      "SeoDescription": "مشاهده مجموعه کودکانه مهان",
+      "Icon": "/uploads/sections/mahan/category-kids.webp",
+      "IconColor": "#A6324D",
+      "ParentSlug": null,
+      "SortOrder": 3,
+      "IsActive": true
+    },
+    {
+      "Name": "اکسسوری",
+      "Slug": "mahan-accessories",
+      "Description": "کالکشن اکسسوری مهان",
+      "SeoTitle": "خرید اکسسوری مهان",
+      "SeoDescription": "مشاهده مجموعه اکسسوری مهان",
+      "Icon": "/uploads/sections/mahan/category-accessories.webp",
+      "IconColor": "#A6324D",
+      "ParentSlug": null,
+      "SortOrder": 4,
+      "IsActive": true
+    }
+  ]
+}

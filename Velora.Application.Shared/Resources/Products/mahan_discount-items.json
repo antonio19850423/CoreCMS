@@ -1,0 +1,24 @@
+{
+  "DiscountItems": [
+    {
+      "DiscountName": "تخفیف نمونه مهان",
+      "ProductSlug": "mahan-pink-women-blouse",
+      "SortOrder": 1
+    },
+    {
+      "DiscountName": "تخفیف نمونه مهان",
+      "ProductSlug": "mahan-girls-coat",
+      "SortOrder": 2
+    },
+    {
+      "DiscountName": "تخفیف نمونه مهان",
+      "ProductSlug": "mahan-boys-knit",
+      "SortOrder": 3
+    },
+    {
+      "DiscountName": "تخفیف نمونه مهان",
+      "ProductSlug": "mahan-girls-knit",
+      "SortOrder": 4
+    }
+  ]
+}

@@ -4752,5 +4752,714 @@
         ]
       }
     }
+  },
+  "mahanFashionHero": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "buttonColor": true,
+      "textColor": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "backgroundColor": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "description": true,
+        "subtitle": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#FFFFFF",
+        "textColor": "#FFFFFF",
+        "title": "پوشاک مهان",
+        "subtitle": "مهان / روایت تازه‌ای از مد",
+        "description": "",
+        "link1Text": "کشف کالکشن",
+        "link1Url": "#collections",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "backgroundColor": "#f8dce2",
+            "title": "زیبایی به سبک شما",
+            "imageUrl": "/uploads/sections/mahan/hero-01.webp",
+            "imageAlt": "زیبایی به سبک شما",
+            "description": "کالکشن تازه مهان؛ برای هر لحظه از زندگی",
+            "subtitle": "کالکشن زنانه"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "backgroundColor": "#e9a4ae",
+            "title": "اصالت در هر انتخاب",
+            "imageUrl": "/uploads/sections/mahan/hero-02.webp",
+            "imageAlt": "اصالت در هر انتخاب",
+            "description": "خطوط دقیق، بافت‌های ماندگار و طراحی معاصر",
+            "subtitle": "کالکشن مردانه"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "backgroundColor": "#f3c5ce",
+            "title": "جسورانه، اما ظریف",
+            "imageUrl": "/uploads/sections/mahan/hero-03.webp",
+            "imageAlt": "جسورانه، اما ظریف",
+            "description": "انتخاب‌هایی برای ساختن استایل شخصی شما",
+            "subtitle": "منتخب فصل"
+          }
+        ]
+      },
+      "ltr": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#FFFFFF",
+        "textColor": "#FFFFFF",
+        "title": "Mahan Fashion",
+        "subtitle": "Mahan / A new fashion story",
+        "description": "",
+        "link1Text": "Discover collection",
+        "link1Url": "#collections",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "backgroundColor": "#f8dce2",
+            "title": "Beauty in your own style",
+            "imageUrl": "/uploads/sections/mahan/hero-01.webp",
+            "imageAlt": "Beauty in your own style",
+            "description": "A new collection for every moment",
+            "subtitle": "Women’s collection"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "backgroundColor": "#e9a4ae",
+            "title": "Authenticity in every choice",
+            "imageUrl": "/uploads/sections/mahan/hero-02.webp",
+            "imageAlt": "Authenticity in every choice",
+            "description": "Precise lines, enduring textures and contemporary design",
+            "subtitle": "Men’s collection"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "backgroundColor": "#f3c5ce",
+            "title": "Bold yet refined",
+            "imageUrl": "/uploads/sections/mahan/hero-03.webp",
+            "imageAlt": "Bold yet refined",
+            "description": "Choices to define your personal style",
+            "subtitle": "Seasonal edit"
+          }
+        ]
+      }
+    }
+  },
+  "mahanFashionIntro": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {}
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "title": "زیبایی در انتخاب‌های ساده است.",
+        "subtitle": "فلسفه مهان",
+        "description": "پوشاکی برای زندگی امروز؛ با نگاهی به اصالت، راحتی و شخصیت شما.",
+        "items": []
+      },
+      "ltr": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "title": "Beauty lies in simple choices.",
+        "subtitle": "Our philosophy",
+        "description": "Fashion for today, with authenticity, comfort and personality.",
+        "items": []
+      }
+    }
+  },
+  "mahanFashionCategories": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Text": true,
+        "link1Url": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "title": "کالکشن‌ها را کشف کنید",
+        "subtitle": "دنیای مهان / ۰۱",
+        "description": "",
+        "link1Text": "مشاهده منتخب‌ها",
+        "link1Url": "#products",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "title": "زنانه",
+            "imageUrl": "/uploads/sections/mahan/category-women.webp",
+            "imageAlt": "زنانه",
+            "link1Text": "کشف کالکشن",
+            "link1Url": "/products"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "title": "مردانه",
+            "imageUrl": "/uploads/sections/mahan/category-men.webp",
+            "imageAlt": "مردانه",
+            "link1Text": "کشف کالکشن",
+            "link1Url": "/products"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "title": "کودکانه",
+            "imageUrl": "/uploads/sections/mahan/category-kids.webp",
+            "imageAlt": "کودکانه",
+            "link1Text": "کشف کالکشن",
+            "link1Url": "/products"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 4,
+            "title": "اکسسوری",
+            "imageUrl": "/uploads/sections/mahan/category-accessories.webp",
+            "imageAlt": "اکسسوری",
+            "link1Text": "کشف کالکشن",
+            "link1Url": "/products"
+          }
+        ]
+      },
+      "ltr": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "title": "Discover collections",
+        "subtitle": "Mahan world / 01",
+        "description": "",
+        "link1Text": "View edits",
+        "link1Url": "#products",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "title": "Women",
+            "imageUrl": "/uploads/sections/mahan/category-women.webp",
+            "imageAlt": "Women",
+            "link1Text": "Discover collection",
+            "link1Url": "/products"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "title": "Men",
+            "imageUrl": "/uploads/sections/mahan/category-men.webp",
+            "imageAlt": "Men",
+            "link1Text": "Discover collection",
+            "link1Url": "/products"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "title": "Kids",
+            "imageUrl": "/uploads/sections/mahan/category-kids.webp",
+            "imageAlt": "Kids",
+            "link1Text": "Discover collection",
+            "link1Url": "/products"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 4,
+            "title": "Accessories",
+            "imageUrl": "/uploads/sections/mahan/category-accessories.webp",
+            "imageAlt": "Accessories",
+            "link1Text": "Discover collection",
+            "link1Url": "/products"
+          }
+        ]
+      }
+    }
+  },
+  "mahanFashionNewArrivals": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "isLatestProducts": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {
+        "productId": true,
+        "productName": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "isLatestProducts": true,
+        "title": "منتخب این فصل",
+        "subtitle": "انتخاب سردبیر / ۰۲",
+        "description": "",
+        "items": []
+      },
+      "ltr": {
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "isLatestProducts": true,
+        "title": "Seasonal edit",
+        "subtitle": "Editor’s choice / 02",
+        "description": "",
+        "items": []
+      }
+    }
+  },
+  "mahanFashionPromoBanner": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {}
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#75243c",
+        "title": "زیبایی برای تمام خانواده.",
+        "subtitle": "داستان فصل / ۰۳",
+        "description": "کالکشنی شیک و راحت برای لحظه‌های زیبای خانواده.",
+        "imageUrl": "/uploads/sections/mahan/campaign.webp",
+        "imageAlt": "کالکشن کودکانه و خانوادگی مهان",
+        "link1Text": "مشاهده کالکشن",
+        "link1Url": "/products",
+        "items": []
+      },
+      "ltr": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#75243c",
+        "title": "Beauty for the whole family.",
+        "subtitle": "Season story / 03",
+        "description": "Elegant and comfortable clothing for family moments.",
+        "imageUrl": "/uploads/sections/mahan/campaign.webp",
+        "imageAlt": "Mahan family collection",
+        "link1Text": "View collection",
+        "link1Url": "/products",
+        "items": []
+      }
+    }
+  },
+  "mahanFashionEditorial": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#75243c",
+        "title": "جزئیات، تمام تفاوت‌اند.",
+        "subtitle": "دفتر استایل / ۰۴",
+        "description": "از یک کت خوش‌دوخت تا اکسسوری محبوبتان؛ ترکیب‌های تازه را کشف کنید.",
+        "link1Text": "انتخاب استایل",
+        "link1Url": "/products",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "title": "الهام از استایل شهری",
+            "imageUrl": "/uploads/sections/mahan/lookbook-01.webp",
+            "imageAlt": "الهام از استایل شهری"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "title": "راهنمای استایل کودکانه و خانوادگی",
+            "imageUrl": "/uploads/sections/mahan/lookbook-02.webp",
+            "imageAlt": "راهنمای استایل کودکانه و خانوادگی"
+          }
+        ]
+      },
+      "ltr": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#75243c",
+        "title": "Details make all the difference.",
+        "subtitle": "Lookbook / 04",
+        "description": "Discover fresh combinations, from tailored jackets to favorite accessories.",
+        "link1Text": "Explore styles",
+        "link1Url": "/products",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "title": "Urban style inspiration",
+            "imageUrl": "/uploads/sections/mahan/lookbook-01.webp",
+            "imageAlt": "Urban style inspiration"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "title": "Kids and family style",
+            "imageUrl": "/uploads/sections/mahan/lookbook-02.webp",
+            "imageAlt": "Kids and family style"
+          }
+        ]
+      }
+    }
+  },
+  "mahanFashionJournal": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "subtitle": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "title": "هنر خوب پوشیدن",
+        "subtitle": "مجله مهان / ۰۵",
+        "description": "",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "راهنمای استایل",
+            "title": "چگونه استایل شخصی خود را پیدا کنیم؟",
+            "imageUrl": "/uploads/sections/mahan/journal-01.webp",
+            "imageAlt": "چگونه استایل شخصی خود را پیدا کنیم؟"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "subtitle": "راهنمای استایل",
+            "title": "ترندهای پوشاک کودکانه",
+            "imageUrl": "/uploads/sections/mahan/journal-02.webp",
+            "imageAlt": "ترندهای پوشاک کودکانه"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "subtitle": "راهنمای استایل",
+            "title": "راهنمای انتخاب پارچه",
+            "imageUrl": "/uploads/sections/mahan/journal-03.webp",
+            "imageAlt": "راهنمای انتخاب پارچه"
+          }
+        ]
+      },
+      "ltr": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "title": "The art of dressing well",
+        "subtitle": "Mahan journal / 05",
+        "description": "",
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "Style guide",
+            "title": "How to find your personal style",
+            "imageUrl": "/uploads/sections/mahan/journal-01.webp",
+            "imageAlt": "How to find your personal style"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "subtitle": "Style guide",
+            "title": "Kids fashion trends",
+            "imageUrl": "/uploads/sections/mahan/journal-02.webp",
+            "imageAlt": "Kids fashion trends"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "subtitle": "Style guide",
+            "title": "Fabric selection guide",
+            "imageUrl": "/uploads/sections/mahan/journal-03.webp",
+            "imageAlt": "Fabric selection guide"
+          }
+        ]
+      }
+    }
+  },
+  "mahanFashionBenefits": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "icon": true,
+        "iconColor": true,
+        "titleColor": true,
+        "description": true,
+        "descriptionColor": true
+      },
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "backgroundGradient": true,
+      "englishTitle": true,
+      "englishSubtitle": true
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "#A6324D",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#FFF0F3",
+        "descriptionColor": "#F8E4E9",
+        "isActive": true,
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "title": "ارسال مطمئن",
+            "icon": "truck"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "title": "پرداخت امن",
+            "icon": "credit-card"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "title": "ضمانت بازگشت",
+            "icon": "rotate-ccw"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 4,
+            "title": "پشتیبانی مشتریان",
+            "icon": "headphones"
+          }
+        ],
+        "backgroundGradient": "linear-gradient(135deg, #75243C 0%, #A6324D 55%, #B84D67 100%)",
+        "englishTitle": "MAHAN",
+        "englishSubtitle": "FASHION",
+        "title": "با اطمینان از مهان خرید کنید",
+        "subtitle": "خدمات مهان",
+        "description": "تجربه‌ای متفاوت از خرید"
+      },
+      "ltr": {
+        "backgroundColor": "#A6324D",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#FFF0F3",
+        "descriptionColor": "#F8E4E9",
+        "isActive": true,
+        "items": [
+          {
+            "isActive": true,
+            "sortOrder": 1,
+            "title": "Reliable delivery",
+            "icon": "truck"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 2,
+            "title": "Secure payment",
+            "icon": "credit-card"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 3,
+            "title": "Return guarantee",
+            "icon": "rotate-ccw"
+          },
+          {
+            "isActive": true,
+            "sortOrder": 4,
+            "title": "Customer support",
+            "icon": "headphones"
+          }
+        ],
+        "backgroundGradient": "linear-gradient(135deg, #75243C 0%, #A6324D 55%, #B84D67 100%)",
+        "englishTitle": "MAHAN",
+        "englishSubtitle": "FASHION",
+        "title": "Shop with confidence",
+        "subtitle": "MAHAN SERVICES",
+        "description": "A better shopping experience"
+      }
+    }
+  },
+  "mahanFashionNewsletter": {
+    "rules": {
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "isActive": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "contactEmailLabel": true,
+      "contactSubmitButtonText": true,
+      "items": {}
+    },
+    "defaultData": {
+      "rtl": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#75243c",
+        "title": "از تازه‌های مد باخبر شوید",
+        "subtitle": "باشگاه مهان",
+        "description": "",
+        "contactEmailLabel": "آدرس ایمیل شما",
+        "contactSubmitButtonText": "عضویت",
+        "items": []
+      },
+      "ltr": {
+        "backgroundColor": "transparent",
+        "headerColor": "#75243c",
+        "subtitleColor": "#75243c",
+        "descriptionColor": "#70515a",
+        "isActive": true,
+        "buttonColor": "#75243c",
+        "title": "Stay up to date with fashion",
+        "subtitle": "Mahan club",
+        "description": "",
+        "contactEmailLabel": "Your email address",
+        "contactSubmitButtonText": "Subscribe",
+        "items": []
+      }
+    }
   }
+
+
+
 }

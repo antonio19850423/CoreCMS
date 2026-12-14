@@ -1,0 +1,36 @@
+{
+  "ProductInventory": [
+    {
+      "ProductSlug": "mahan-white-women-blazer",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-pink-women-blouse",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-men-blazer",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-women-bag",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-girls-coat",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-boys-knit",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-men-shirt",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "mahan-girls-knit",
+      "InitialStock": 24
+    }
+  ]
+}

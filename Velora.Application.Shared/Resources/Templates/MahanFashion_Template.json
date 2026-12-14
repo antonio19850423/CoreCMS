@@ -1,0 +1,142 @@
+{
+  "templates": [
+    {
+      "templateName": "MahanFashion_Template",
+      "pages": [
+        {
+          "pageName": "خانه",
+          "slug": "home",
+          "isPublished": false,
+          "metaTitle": "مهان | فروشگاه اینترنتی پوشاک",
+          "metaDescription": "کشف مجموعه پوشاک زنانه، مردانه، کودکانه و اکسسوری مهان.",
+          "metaKeywords": "مهان، پوشاک، خرید لباس، مد، استایل",
+          "components": [
+            {
+              "code": "mahanFashionHero",
+              "type": "hero"
+            },
+            {
+              "code": "mahanFashionIntro",
+              "type": "intro"
+            },
+            {
+              "code": "mahanFashionCategories",
+              "type": "categoryGrid"
+            },
+            {
+              "code": "mahanFashionNewArrivals",
+              "type": "productGrid"
+            },
+            {
+              "code": "mahanFashionPromoBanner",
+              "type": "promoBanner"
+            },
+            {
+              "code": "mahanFashionEditorial",
+              "type": "promoBanner"
+            },
+            {
+              "code": "mahanFashionJournal",
+              "type": "newsGrid"
+            },
+            {
+              "code": "mahanFashionBenefits",
+              "type": "benefits"
+            },
+            {
+              "code": "mahanFashionNewsletter",
+              "type": "newsletter"
+            }
+          ]
+        },
+        {
+          "pageName": "درباره ما",
+          "slug": "about",
+          "isPublished": false,
+          "metaTitle": "درباره ما | مهان",
+          "metaDescription": "اطلاعات درباره ما فروشگاه پوشاک مهان",
+          "metaKeywords": "مهان، پوشاک، درباره ما",
+          "components": [
+            {
+              "code": "about",
+              "type": "about"
+            }
+          ]
+        },
+        {
+          "pageName": "تماس با ما",
+          "slug": "contact",
+          "isPublished": false,
+          "metaTitle": "تماس با ما | مهان",
+          "metaDescription": "اطلاعات تماس با ما فروشگاه پوشاک مهان",
+          "metaKeywords": "مهان، پوشاک، تماس با ما",
+          "components": [
+            {
+              "code": "contact",
+              "type": "contact",
+              "buttonColor": "#75243c"
+            }
+          ]
+        },
+        {
+          "pageName": "سوالات متداول",
+          "slug": "faq",
+          "isPublished": false,
+          "metaTitle": "سوالات متداول | مهان",
+          "metaDescription": "اطلاعات سوالات متداول فروشگاه پوشاک مهان",
+          "metaKeywords": "مهان، پوشاک، سوالات متداول",
+          "components": [
+            {
+              "code": "faq",
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "pageName": "طرح‌بندی",
+          "slug": "layout",
+          "isPublished": false,
+          "components": [
+            {
+              "code": "footer",
+              "type": "footer"
+            }
+          ]
+        },
+        {
+          "pageName": "مجله مهان",
+          "slug": "articles",
+          "isPublished": false,
+          "metaTitle": "مجله مد و استایل مهان | راهنمای پوشش و تازه‌های مد",
+          "metaDescription": "در مجله مهان با جدیدترین ترندهای مد، اصول انتخاب لباس، ترکیب رنگ‌ها، استایل زنانه، مردانه و کودکانه و راهنمای خرید پوشاک آشنا شوید.",
+          "metaKeywords": "مجله مهان، مد و استایل، راهنمای خرید لباس، مد زنانه، مد مردانه، پوشاک کودکانه، ترکیب رنگ لباس، استایل روزمره",
+          "components": [
+            {
+              "code": "articleHero",
+              "type": "hero"
+            }
+          ]
+        },
+        {
+          "pageName": "حریم خصوصی",
+          "slug": "privacy-policy",
+          "isPublished": false,
+          "isDynamic": false,
+          "metaTitle": "حریم خصوصی | مهان",
+          "metaDescription": "اطلاعات حریم خصوصی فروشگاه پوشاک مهان",
+          "metaKeywords": "مهان، پوشاک، حریم خصوصی",
+          "components": [
+            {
+              "code": "defaultPrivacyHero",
+              "type": "hero"
+            },
+            {
+              "code": "defaultPrivacyFaq",
+              "type": "faq"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
