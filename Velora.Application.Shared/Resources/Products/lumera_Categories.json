@@ -1,0 +1,64 @@
+{
+  "Categories": [
+    {
+      "Name": "آرایش لب",
+      "Slug": "lumera-lips",
+      "Description": "مجموعه آرایش لب",
+      "SeoTitle": "آرایش لب | لومرا",
+      "SeoDescription": "مشاهده آرایش لب",
+      "Icon": "/uploads/sections/lumera/category-lips.jpg",
+      "IconColor": "#9974C5",
+      "ParentSlug": null,
+      "SortOrder": 1,
+      "IsActive": true
+    },
+    {
+      "Name": "آرایش صورت",
+      "Slug": "lumera-face",
+      "Description": "مجموعه آرایش صورت",
+      "SeoTitle": "آرایش صورت | لومرا",
+      "SeoDescription": "مشاهده آرایش صورت",
+      "Icon": "/uploads/sections/lumera/category-face.jpg",
+      "IconColor": "#9974C5",
+      "ParentSlug": null,
+      "SortOrder": 2,
+      "IsActive": true
+    },
+    {
+      "Name": "آرایش چشم",
+      "Slug": "lumera-eyes",
+      "Description": "مجموعه آرایش چشم",
+      "SeoTitle": "آرایش چشم | لومرا",
+      "SeoDescription": "مشاهده آرایش چشم",
+      "Icon": "/uploads/sections/lumera/category-eyes.jpg",
+      "IconColor": "#9974C5",
+      "ParentSlug": null,
+      "SortOrder": 3,
+      "IsActive": true
+    },
+    {
+      "Name": "مراقبت پوست",
+      "Slug": "lumera-skin",
+      "Description": "مجموعه مراقبت پوست",
+      "SeoTitle": "مراقبت پوست | لومرا",
+      "SeoDescription": "مشاهده مراقبت پوست",
+      "Icon": "/uploads/sections/lumera/category-skin.jpg",
+      "IconColor": "#9974C5",
+      "ParentSlug": null,
+      "SortOrder": 4,
+      "IsActive": true
+    },
+    {
+      "Name": "عطر و رایحه",
+      "Slug": "lumera-perfume",
+      "Description": "مجموعه عطر و رایحه",
+      "SeoTitle": "عطر و رایحه | لومرا",
+      "SeoDescription": "مشاهده عطر و رایحه",
+      "Icon": "/uploads/sections/lumera/category-perfume.jpg",
+      "IconColor": "#9974C5",
+      "ParentSlug": null,
+      "SortOrder": 5,
+      "IsActive": true
+    }
+  ]
+}

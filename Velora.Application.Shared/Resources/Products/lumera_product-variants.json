@@ -1,0 +1,89 @@
+{
+  "ProductVariants": [
+    {
+      "ProductSlug": "lumera-velvet-lipstick",
+      "Variants": [
+        {
+          "Name": "رنگ رز ملایم",
+          "Price": 690000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/lumera/product-01.jpg",
+          "Sku": "LUM-001-01",
+          "Barcode": null,
+          "InitialStock": 24,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-silk-foundation",
+      "Variants": [
+        {
+          "Name": "رنگ بژ طبیعی",
+          "Price": 1290000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/lumera/product-02.jpg",
+          "Sku": "LUM-002-01",
+          "Barcode": null,
+          "InitialStock": 24,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-amethyst-palette",
+      "Variants": [
+        {
+          "Name": "طیف یاسی",
+          "Price": 1490000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/lumera/product-03.jpg",
+          "Sku": "LUM-003-01",
+          "Barcode": null,
+          "InitialStock": 24,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-glow-serum",
+      "Variants": [
+        {
+          "Name": "۳۰ میلی‌لیتر",
+          "Price": 980000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/lumera/product-04.jpg",
+          "Sku": "LUM-004-01",
+          "Barcode": null,
+          "InitialStock": 24,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-lumera-perfume",
+      "Variants": [
+        {
+          "Name": "۵۰ میلی‌لیتر",
+          "Price": 2390000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/lumera/product-05.jpg",
+          "Sku": "LUM-005-01",
+          "Barcode": null,
+          "InitialStock": 24,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    }
+  ]
+}

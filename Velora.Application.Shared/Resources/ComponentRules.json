@@ -5458,8 +5458,881 @@
         "items": []
       }
     }
+  },
+  "lumeraBeautyHero": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "subtitle": true,
+        "backgroundColor": true,
+        "description": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "لومرا",
+        "link1Text": "کشف کالکشن جدید",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "زیبایی را دوباره کشف کن.",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/hero-01.jpg",
+            "imageAlt": "زیبایی را دوباره کشف کن.",
+            "subtitle": "THE NEW BEAUTY ERA",
+            "backgroundColor": "#E7D8F5",
+            "description": "دنیایی از رنگ، درخشش و انتخاب‌های بی‌نظیر برای زیبایی منحصربه‌فرد تو."
+          },
+          {
+            "title": "رنگ، امضای شخصیت توست.",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/hero-02.jpg",
+            "imageAlt": "رنگ، امضای شخصیت توست.",
+            "subtitle": "COLOR YOUR WORLD",
+            "backgroundColor": "#D8B4D8",
+            "description": "دنیایی از رنگ، درخشش و انتخاب‌های بی‌نظیر برای زیبایی منحصربه‌فرد تو."
+          },
+          {
+            "title": "درخشش بدون مرز",
+            "isActive": true,
+            "sortOrder": 3,
+            "imageUrl": "/uploads/sections/lumera/hero-03.jpg",
+            "imageAlt": "درخشش بدون مرز",
+            "subtitle": "BEAUTY WITHOUT LIMITS",
+            "backgroundColor": "#DDD1EF",
+            "description": "دنیایی از رنگ، درخشش و انتخاب‌های بی‌نظیر برای زیبایی منحصربه‌فرد تو."
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "Luméra",
+        "link1Text": "Discover the collection",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "Rediscover beauty.",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/hero-01.jpg",
+            "imageAlt": "Rediscover beauty.",
+            "subtitle": "THE NEW BEAUTY ERA",
+            "backgroundColor": "#E7D8F5",
+            "description": "A world of color, radiance and choices for your unique beauty."
+          },
+          {
+            "title": "Color is your signature.",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/hero-02.jpg",
+            "imageAlt": "Color is your signature.",
+            "subtitle": "COLOR YOUR WORLD",
+            "backgroundColor": "#D8B4D8",
+            "description": "A world of color, radiance and choices for your unique beauty."
+          },
+          {
+            "title": "Radiance without limits.",
+            "isActive": true,
+            "sortOrder": 3,
+            "imageUrl": "/uploads/sections/lumera/hero-03.jpg",
+            "imageAlt": "Radiance without limits.",
+            "subtitle": "BEAUTY WITHOUT LIMITS",
+            "backgroundColor": "#DDD1EF",
+            "description": "A world of color, radiance and choices for your unique beauty."
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyTicker": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Url": true,
+        "price": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#D8B4D8",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "MAKEUP ✦ SKINCARE ✦ FRAGRANCE ✦ LUMÉRA BEAUTY",
+        "subtitle": ""
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#D8B4D8",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "MAKEUP ✦ SKINCARE ✦ FRAGRANCE ✦ LUMÉRA BEAUTY",
+        "subtitle": ""
+      }
+    }
+  },
+  "lumeraBeautyCategories": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Url": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "دنیای زیبایی لومرا",
+        "subtitle": "01 / THE BEAUTY WORLD",
+        "items": [
+          {
+            "title": "آرایش لب",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/category-lips.jpg",
+            "imageAlt": "آرایش لب",
+            "link1Url": "/products"
+          },
+          {
+            "title": "آرایش صورت",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/category-face.jpg",
+            "imageAlt": "آرایش صورت",
+            "link1Url": "/products"
+          },
+          {
+            "title": "آرایش چشم",
+            "isActive": true,
+            "sortOrder": 3,
+            "imageUrl": "/uploads/sections/lumera/category-eyes.jpg",
+            "imageAlt": "آرایش چشم",
+            "link1Url": "/products"
+          },
+          {
+            "title": "مراقبت پوست",
+            "isActive": true,
+            "sortOrder": 4,
+            "imageUrl": "/uploads/sections/lumera/category-skin.jpg",
+            "imageAlt": "مراقبت پوست",
+            "link1Url": "/products"
+          },
+          {
+            "title": "عطر و رایحه",
+            "isActive": true,
+            "sortOrder": 5,
+            "imageUrl": "/uploads/sections/lumera/category-perfume.jpg",
+            "imageAlt": "عطر و رایحه",
+            "link1Url": "/products"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "The world of Luméra",
+        "subtitle": "01 / THE BEAUTY WORLD",
+        "items": [
+          {
+            "title": "Lips",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/category-lips.jpg",
+            "imageAlt": "Lips",
+            "link1Url": "/products"
+          },
+          {
+            "title": "Face",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/category-face.jpg",
+            "imageAlt": "Face",
+            "link1Url": "/products"
+          },
+          {
+            "title": "Eyes",
+            "isActive": true,
+            "sortOrder": 3,
+            "imageUrl": "/uploads/sections/lumera/category-eyes.jpg",
+            "imageAlt": "Eyes",
+            "link1Url": "/products"
+          },
+          {
+            "title": "Skincare",
+            "isActive": true,
+            "sortOrder": 4,
+            "imageUrl": "/uploads/sections/lumera/category-skin.jpg",
+            "imageAlt": "Skincare",
+            "link1Url": "/products"
+          },
+          {
+            "title": "Fragrance",
+            "isActive": true,
+            "sortOrder": 5,
+            "imageUrl": "/uploads/sections/lumera/category-perfume.jpg",
+            "imageAlt": "Fragrance",
+            "link1Url": "/products"
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyProductGrid": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "isLatestProducts": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Url": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#F1E9FA",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "منتخب زیبایی",
+        "subtitle": "02 / THE FAVORITES",
+        "isLatestProducts": true,
+        "items": []
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#F1E9FA",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "Beauty favorites",
+        "subtitle": "02 / THE FAVORITES",
+        "isLatestProducts": true,
+        "items": []
+      }
+    }
+  },
+  "lumeraBeautyCampaign": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true,
+        "backgroundColor": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#382447",
+        "headerColor": "#FCF9FF",
+        "subtitleColor": "#FCF9FF",
+        "descriptionColor": "#FCF9FF",
+        "textColor": "#FCF9FF",
+        "buttonColor": "#382447",
+        "title": "درخشش، امضای توست.",
+        "subtitle": "03 / THE COLOR EDIT",
+        "description": "رنگی را انتخاب کن که حال و هوای تو را روایت کند.",
+        "imageUrl": "/uploads/sections/lumera/campaign.jpg",
+        "imageAlt": "کالکشن رنگ لومرا",
+        "link1Text": "کشف رنگ‌ها",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "رز ملایم",
+            "isActive": true,
+            "sortOrder": 1,
+            "backgroundColor": "#A95D78"
+          },
+          {
+            "title": "آلویی",
+            "isActive": true,
+            "sortOrder": 2,
+            "backgroundColor": "#75416D"
+          },
+          {
+            "title": "هلویی",
+            "isActive": true,
+            "sortOrder": 3,
+            "backgroundColor": "#CF857A"
+          },
+          {
+            "title": "مرجانی",
+            "isActive": true,
+            "sortOrder": 4,
+            "backgroundColor": "#B15A52"
+          },
+          {
+            "title": "بنفش تیره",
+            "isActive": true,
+            "sortOrder": 5,
+            "backgroundColor": "#59344E"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#382447",
+        "headerColor": "#FCF9FF",
+        "subtitleColor": "#FCF9FF",
+        "descriptionColor": "#FCF9FF",
+        "textColor": "#FCF9FF",
+        "buttonColor": "#382447",
+        "title": "Radiance is your signature.",
+        "subtitle": "03 / THE COLOR EDIT",
+        "description": "Choose the color that tells your story.",
+        "imageUrl": "/uploads/sections/lumera/campaign.jpg",
+        "imageAlt": "Luméra color collection",
+        "link1Text": "Explore colors",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "Soft rose",
+            "isActive": true,
+            "sortOrder": 1,
+            "backgroundColor": "#A95D78"
+          },
+          {
+            "title": "Plum",
+            "isActive": true,
+            "sortOrder": 2,
+            "backgroundColor": "#75416D"
+          },
+          {
+            "title": "Peach",
+            "isActive": true,
+            "sortOrder": 3,
+            "backgroundColor": "#CF857A"
+          },
+          {
+            "title": "Coral",
+            "isActive": true,
+            "sortOrder": 4,
+            "backgroundColor": "#B15A52"
+          },
+          {
+            "title": "Deep violet",
+            "isActive": true,
+            "sortOrder": 5,
+            "backgroundColor": "#59344E"
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyRitual": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "لحظه‌ای برای خودت",
+        "subtitle": "04 / SKIN RITUAL",
+        "description": "مراقبت از پوست، شروع یک عادت زیباست.",
+        "imageUrl": "/uploads/sections/lumera/ritual.jpg",
+        "imageAlt": "مراقبت پوست",
+        "link1Text": "محصولات مراقبت پوست",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "پاکسازی ملایم",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "آبرسانی و سرم",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "مرطوب‌کننده و محافظت",
+            "isActive": true,
+            "sortOrder": 3
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "A moment for yourself",
+        "subtitle": "04 / SKIN RITUAL",
+        "description": "Skincare begins with a beautiful habit.",
+        "imageUrl": "/uploads/sections/lumera/ritual.jpg",
+        "imageAlt": "Skincare ritual",
+        "link1Text": "Shop skincare",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "Gentle cleansing",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "Hydration and serum",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "Moisturize and protect",
+            "isActive": true,
+            "sortOrder": 3
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyNewArrivals": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Text": true,
+        "link1Url": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "تازه‌های لومرا",
+        "subtitle": "05 / JUST LANDED",
+        "items": [
+          {
+            "title": "کالکشن رنگ‌های تازه",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/new-01.jpg",
+            "imageAlt": "کالکشن رنگ‌های تازه",
+            "link1Text": "مشاهده کالکشن",
+            "link1Url": "/products"
+          },
+          {
+            "title": "درخشش هلویی",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/new-02.jpg",
+            "imageAlt": "درخشش هلویی",
+            "link1Text": "مشاهده کالکشن",
+            "link1Url": "/products"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "Just landed",
+        "subtitle": "05 / JUST LANDED",
+        "items": [
+          {
+            "title": "Fresh color collection",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/new-01.jpg",
+            "imageAlt": "Fresh color collection",
+            "link1Text": "Explore collection",
+            "link1Url": "/products"
+          },
+          {
+            "title": "Peach glow",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/new-02.jpg",
+            "imageAlt": "Peach glow",
+            "link1Text": "Explore collection",
+            "link1Url": "/products"
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyJournal": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "subtitle": true,
+        "link1Url": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "مجله زیبایی",
+        "subtitle": "06 / BEAUTY JOURNAL",
+        "items": [
+          {
+            "title": "هنر آرایش چشم",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/journal-01.jpg",
+            "imageAlt": "هنر آرایش چشم",
+            "subtitle": "مجله لومرا / زیبایی",
+            "link1Url": "/articles"
+          },
+          {
+            "title": "راهنمای انتخاب رنگ رژ لب",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/journal-02.jpg",
+            "imageAlt": "راهنمای انتخاب رنگ رژ لب",
+            "subtitle": "مجله لومرا / زیبایی",
+            "link1Url": "/articles"
+          },
+          {
+            "title": "روتین روزانه پوست",
+            "isActive": true,
+            "sortOrder": 3,
+            "imageUrl": "/uploads/sections/lumera/journal-03.jpg",
+            "imageAlt": "روتین روزانه پوست",
+            "subtitle": "مجله لومرا / زیبایی",
+            "link1Url": "/articles"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "Beauty journal",
+        "subtitle": "06 / BEAUTY JOURNAL",
+        "items": [
+          {
+            "title": "The art of eye makeup",
+            "isActive": true,
+            "sortOrder": 1,
+            "imageUrl": "/uploads/sections/lumera/journal-01.jpg",
+            "imageAlt": "The art of eye makeup",
+            "subtitle": "Luméra journal / Beauty",
+            "link1Url": "/articles"
+          },
+          {
+            "title": "Choosing lipstick colors",
+            "isActive": true,
+            "sortOrder": 2,
+            "imageUrl": "/uploads/sections/lumera/journal-02.jpg",
+            "imageAlt": "Choosing lipstick colors",
+            "subtitle": "Luméra journal / Beauty",
+            "link1Url": "/articles"
+          },
+          {
+            "title": "Daily skincare routine",
+            "isActive": true,
+            "sortOrder": 3,
+            "imageUrl": "/uploads/sections/lumera/journal-03.jpg",
+            "imageAlt": "Daily skincare routine",
+            "subtitle": "Luméra journal / Beauty",
+            "link1Url": "/articles"
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyBenefits": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "items": {
+        "title": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#D8B4D8",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "items": [
+          {
+            "title": "ارسال مطمئن",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "تضمین اصالت کالا",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "مشاوره خرید",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "title": "پرداخت امن",
+            "isActive": true,
+            "sortOrder": 4
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#D8B4D8",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "items": [
+          {
+            "title": "Reliable shipping",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "Authenticity guarantee",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "Shopping advice",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "title": "Secure payment",
+            "isActive": true,
+            "sortOrder": 4
+          }
+        ]
+      }
+    }
+  },
+  "lumeraBeautyNewsletter": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "title": true,
+      "subtitle": true,
+      "contactEmailLabel": true,
+      "contactSubmitButtonText": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Url": true,
+        "price": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "زیبایی را با هم کشف کنیم.",
+        "subtitle": "THE LUMÉRA CLUB",
+        "contactEmailLabel": "ایمیل شما",
+        "contactSubmitButtonText": "عضویت"
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "transparent",
+        "headerColor": "#382447",
+        "subtitleColor": "#382447",
+        "descriptionColor": "#382447",
+        "textColor": "#382447",
+        "buttonColor": "#382447",
+        "title": "Discover beauty together.",
+        "subtitle": "THE LUMÉRA CLUB",
+        "contactEmailLabel": "Your email",
+        "contactSubmitButtonText": "Join"
+      }
+    }
   }
-
 
 
 }

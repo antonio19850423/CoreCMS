@@ -59,11 +59,24 @@
 	  <None Remove="Resources\Brands.json" />
 	  <None Remove="Resources\Categories.json" />
 	  <None Remove="Resources\CmsConfigurationSeed.json" />
+	  <None Remove="Resources\ContentItems\lumera_ContentItemRules.json" />
 	  <None Remove="Resources\ContentItems\mahan_ContentItemRules.json" />
 	  <None Remove="Resources\Products.json" />
 	  <None Remove="Resources\Products\discount-items.json" />
 	  <None Remove="Resources\Products\discounts.json" />
 	  <None Remove="Resources\Products\inventory.json" />
+	  <None Remove="Resources\Products\lumera_Brands.json" />
+	  <None Remove="Resources\Products\lumera_Categories.json" />
+	  <None Remove="Resources\Products\lumera_discount-items.json" />
+	  <None Remove="Resources\Products\lumera_discounts.json" />
+	  <None Remove="Resources\Products\lumera_inventory.json" />
+	  <None Remove="Resources\Products\lumera_product-attributes.json" />
+	  <None Remove="Resources\Products\lumera_product-files.json" />
+	  <None Remove="Resources\Products\lumera_product-inventory.json" />
+	  <None Remove="Resources\Products\lumera_product-tags.json" />
+	  <None Remove="Resources\Products\lumera_product-variants.json" />
+	  <None Remove="Resources\Products\lumera_Products.json" />
+	  <None Remove="Resources\Products\lumera_ProductTypes.json" />
 	  <None Remove="Resources\Products\LuxuryJewelry.json" />
 	  <None Remove="Resources\Products\mahan_Brands.json" />
 	  <None Remove="Resources\Products\mahan_Categories.json" />
@@ -85,7 +98,9 @@
 	  <None Remove="Resources\ProductTypes.json" />
 	  <None Remove="Resources\SeedData.json" />
 	  <None Remove="Resources\SiteSettings.json" />
+	  <None Remove="Resources\SiteSettings\LumeraBeauty_SiteSettings.json" />
 	  <None Remove="Resources\SiteSettings\MahanFashion_SiteSettings.json" />
+	  <None Remove="Resources\Templates\LumeraBeauty_Template.json" />
 	  <None Remove="Resources\Templates\LuxuryJewelry_Template.json" />
 	  <None Remove="Resources\Templates\MahanFashion_Template.json" />
 	  <None Remove="Resources\Templates\ParsaLink_Template - Copy.json" />
@@ -94,6 +109,7 @@
 
 	<ItemGroup>
 	  <EmbeddedResource Include="Resources\CmsConfigurationSeed.json" />
+	  <EmbeddedResource Include="Resources\ContentItems\lumera_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\ContentItems\mahan_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\Products\Brands.json" />
 	  <EmbeddedResource Include="Resources\Products\Categories.json" />
@@ -103,6 +119,18 @@
 	  <EmbeddedResource Include="Resources\Products\discount-items.json" />
 	  <EmbeddedResource Include="Resources\Products\discounts.json" />
 	  <EmbeddedResource Include="Resources\Products\inventory.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_Brands.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_Categories.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_discount-items.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_discounts.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_inventory.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_product-attributes.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_product-files.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_product-inventory.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_product-tags.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_product-variants.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_Products.json" />
+	  <EmbeddedResource Include="Resources\Products\lumera_ProductTypes.json" />
 	  <EmbeddedResource Include="Resources\Products\LuxuryJewelry.json" />
 	  <EmbeddedResource Include="Resources\Products\mahan_Brands.json" />
 	  <EmbeddedResource Include="Resources\Products\mahan_Categories.json" />
@@ -126,11 +154,13 @@
 	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
 	  </EmbeddedResource>
 	  <EmbeddedResource Include="Resources\SiteSettings\DadMehr_SiteSettings.json" />
+	  <EmbeddedResource Include="Resources\SiteSettings\LumeraBeauty_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\SkinClinic_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\Roze_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\ParsaLink_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\LuxuryJewelry_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\Templates.json" />
+	  <EmbeddedResource Include="Resources\Templates\LumeraBeauty_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\LuxuryJewelry_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\MahanFashion_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\Roze_Template.json" />

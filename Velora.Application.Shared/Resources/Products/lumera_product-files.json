@@ -1,0 +1,74 @@
+{
+  "ProductFiles": [
+    {
+      "ProductSlug": "lumera-velvet-lipstick",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/lumera/product-01.jpg",
+          "ThumbnailUrl": "/uploads/sections/lumera/product-01.jpg",
+          "Title": "رژ لب مخملی",
+          "Alt": "رژ لب مخملی",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-silk-foundation",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/lumera/product-02.jpg",
+          "ThumbnailUrl": "/uploads/sections/lumera/product-02.jpg",
+          "Title": "کرم پودر ابریشمی",
+          "Alt": "کرم پودر ابریشمی",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-amethyst-palette",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/lumera/product-03.jpg",
+          "ThumbnailUrl": "/uploads/sections/lumera/product-03.jpg",
+          "Title": "پالت سایه آمتیست",
+          "Alt": "پالت سایه آمتیست",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-glow-serum",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/lumera/product-04.jpg",
+          "ThumbnailUrl": "/uploads/sections/lumera/product-04.jpg",
+          "Title": "سرم درخشش پوست",
+          "Alt": "سرم درخشش پوست",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-lumera-perfume",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/lumera/product-05.jpg",
+          "ThumbnailUrl": "/uploads/sections/lumera/product-05.jpg",
+          "Title": "عطر لومرا",
+          "Alt": "عطر لومرا",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

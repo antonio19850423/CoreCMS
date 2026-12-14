@@ -1,0 +1,49 @@
+{
+  "Inventory": [
+    {
+      "ProductSlug": "lumera-velvet-lipstick",
+      "Variants": [
+        {
+          "Sku": "LUM-001-01",
+          "InitialStock": 24
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-silk-foundation",
+      "Variants": [
+        {
+          "Sku": "LUM-002-01",
+          "InitialStock": 24
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-amethyst-palette",
+      "Variants": [
+        {
+          "Sku": "LUM-003-01",
+          "InitialStock": 24
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-glow-serum",
+      "Variants": [
+        {
+          "Sku": "LUM-004-01",
+          "InitialStock": 24
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-lumera-perfume",
+      "Variants": [
+        {
+          "Sku": "LUM-005-01",
+          "InitialStock": 24
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "ProductAttributes": [
+    {
+      "ProductSlug": "lumera-velvet-lipstick",
+      "Attributes": [
+        {
+          "Code": "collection",
+          "Name": "مجموعه",
+          "Value": "آرایش لب",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-silk-foundation",
+      "Attributes": [
+        {
+          "Code": "collection",
+          "Name": "مجموعه",
+          "Value": "آرایش صورت",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-amethyst-palette",
+      "Attributes": [
+        {
+          "Code": "collection",
+          "Name": "مجموعه",
+          "Value": "آرایش چشم",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-glow-serum",
+      "Attributes": [
+        {
+          "Code": "collection",
+          "Name": "مجموعه",
+          "Value": "مراقبت پوست",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-lumera-perfume",
+      "Attributes": [
+        {
+          "Code": "collection",
+          "Name": "مجموعه",
+          "Value": "عطر و رایحه",
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

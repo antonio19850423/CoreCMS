@@ -1,0 +1,14 @@
+{
+  "DiscountItems": [
+    {
+      "DiscountName": "تخفیف نمونه لومرا",
+      "ProductSlug": "lumera-velvet-lipstick",
+      "SortOrder": 1
+    },
+    {
+      "DiscountName": "تخفیف نمونه لومرا",
+      "ProductSlug": "lumera-glow-serum",
+      "SortOrder": 2
+    }
+  ]
+}

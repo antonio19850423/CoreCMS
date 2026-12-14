@@ -1,0 +1,154 @@
+{
+  "templates": [
+    {
+      "templateName": "LumeraBeauty_Template",
+      "pages": [
+        {
+          "pageName": "خانه",
+          "slug": "home",
+          "isPublished": false,
+          "metaTitle": "لومرا | فروشگاه لوازم آرایشی و مراقبت پوست",
+          "metaDescription": "کشف دنیای آرایش، مراقبت پوست و عطر لومرا.",
+          "metaKeywords": "لومرا، لوازم آرایشی، مراقبت پوست، عطر",
+          "components": [
+            {
+              "code": "lumeraBeautyHero",
+              "type": "hero"
+            },
+            {
+              "code": "lumeraBeautyTicker",
+              "type": "intro"
+            },
+            {
+              "code": "lumeraBeautyCategories",
+              "type": "categoryGrid"
+            },
+            {
+              "code": "lumeraBeautyProductGrid",
+              "type": "productGrid"
+            },
+            {
+              "code": "lumeraBeautyCampaign",
+              "type": "promoBanner"
+            },
+            {
+              "code": "lumeraBeautyRitual",
+              "type": "promoBanner"
+            },
+            {
+              "code": "lumeraBeautyNewArrivals",
+              "type": "promoBanner"
+            },
+            {
+              "code": "lumeraBeautyJournal",
+              "type": "newsGrid"
+            },
+            {
+              "code": "lumeraBeautyBenefits",
+              "type": "benefits"
+            },
+            {
+              "code": "lumeraBeautyNewsletter",
+              "type": "newsletter"
+            }
+          ]
+        },
+        {
+          "pageName": "درباره ما",
+          "slug": "about",
+          "isPublished": false,
+          "metaTitle": "درباره ما | لومرا",
+          "metaDescription": "اطلاعات درباره ما فروشگاه لوازم آرایشی لومرا",
+          "metaKeywords": "لومرا، لوازم آرایشی، درباره ما",
+          "components": [
+            {
+              "code": "about",
+              "type": "about"
+            }
+          ]
+        },
+        {
+          "pageName": "تماس با ما",
+          "slug": "contact",
+          "isPublished": false,
+          "metaTitle": "تماس با ما | لومرا",
+          "metaDescription": "اطلاعات تماس با ما فروشگاه لوازم آرایشی لومرا",
+          "metaKeywords": "لومرا، لوازم آرایشی، تماس با ما",
+          "components": [
+            {
+              "code": "contact",
+              "type": "contact",
+              "buttonColor": "#382447"
+            }
+          ]
+        },
+        {
+          "pageName": "سوالات متداول",
+          "slug": "faq",
+          "isPublished": false,
+          "metaTitle": "سوالات متداول | لومرا",
+          "metaDescription": "اطلاعات سوالات متداول فروشگاه لوازم آرایشی لومرا",
+          "metaKeywords": "لومرا، لوازم آرایشی، سوالات متداول",
+          "components": [
+            {
+              "code": "faq",
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "pageName": "طرح‌بندی",
+          "slug": "layout",
+          "isPublished": false,
+          "components": [
+            {
+              "code": "footer",
+              "type": "footer"
+            }
+          ]
+        },
+        {
+          "pageName": "مقالات",
+          "slug": "articles",
+          "isPublished": false,
+          "metaTitle": "مقالات | لومرا",
+          "metaDescription": "اطلاعات مقالات فروشگاه لوازم آرایشی لومرا",
+          "metaKeywords": "لومرا، لوازم آرایشی، مقالات",
+          "components": [
+            {
+              "code": "articleHero",
+              "type": "hero"
+            }
+          ]
+        },
+        {
+          "pageName": "حریم خصوصی",
+          "slug": "privacy-policy",
+          "isPublished": false,
+          "isDynamic": false,
+          "metaTitle": "حریم خصوصی | لومرا",
+          "metaDescription": "اطلاعات حریم خصوصی فروشگاه لوازم آرایشی لومرا",
+          "metaKeywords": "لومرا، لوازم آرایشی، حریم خصوصی",
+          "components": [
+            {
+              "code": "defaultPrivacyHero",
+              "type": "hero"
+            },
+            {
+              "code": "defaultPrivacyFaq",
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "pageName": "اخبار لومرا",
+          "slug": "news",
+          "isPublished": false,
+          "metaTitle": "اخبار لومرا",
+          "metaDescription": "تازه‌های لومرا",
+          "components": []
+        }
+      ]
+    }
+  ]
+}

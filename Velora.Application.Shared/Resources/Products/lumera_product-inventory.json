@@ -1,0 +1,24 @@
+{
+  "ProductInventory": [
+    {
+      "ProductSlug": "lumera-velvet-lipstick",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "lumera-silk-foundation",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "lumera-amethyst-palette",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "lumera-glow-serum",
+      "InitialStock": 24
+    },
+    {
+      "ProductSlug": "lumera-lumera-perfume",
+      "InitialStock": 24
+    }
+  ]
+}

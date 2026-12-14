@@ -1,0 +1,54 @@
+{
+  "ProductTags": [
+    {
+      "ProductSlug": "lumera-velvet-lipstick",
+      "Tags": [
+        {
+          "Name": "آرایش لب",
+          "Slug": "lumera-lips",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-silk-foundation",
+      "Tags": [
+        {
+          "Name": "آرایش صورت",
+          "Slug": "lumera-face",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-amethyst-palette",
+      "Tags": [
+        {
+          "Name": "آرایش چشم",
+          "Slug": "lumera-eyes",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-glow-serum",
+      "Tags": [
+        {
+          "Name": "مراقبت پوست",
+          "Slug": "lumera-skin",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "lumera-lumera-perfume",
+      "Tags": [
+        {
+          "Name": "عطر و رایحه",
+          "Slug": "lumera-perfume",
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}
