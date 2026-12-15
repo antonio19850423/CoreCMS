@@ -1,0 +1,216 @@
+{
+  "ProductVariants": [
+    {
+      "ProductSlug": "nivora-aram",
+      "Variants": [
+        {
+          "Name": "90 × 200 سانتی‌متر",
+          "Price": 8380000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-01.jpg",
+          "Sku": "NIV-001-90",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "120 × 200 سانتی‌متر",
+          "Price": 10320000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-01.jpg",
+          "Sku": "NIV-001-120",
+          "Barcode": null,
+          "InitialStock": 6,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "160 × 200 سانتی‌متر",
+          "Price": 12900000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-01.jpg",
+          "Sku": "NIV-001-160",
+          "Barcode": null,
+          "InitialStock": 5,
+          "IsDefault": true,
+          "SortOrder": 3,
+          "IsActive": true
+        },
+        {
+          "Name": "180 × 200 سانتی‌متر",
+          "Price": 14830000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-01.jpg",
+          "Sku": "NIV-001-180",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": false,
+          "SortOrder": 4,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-royal",
+      "Variants": [
+        {
+          "Name": "90 × 200 سانتی‌متر",
+          "Price": 12020000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-02.jpg",
+          "Sku": "NIV-002-90",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "120 × 200 سانتی‌متر",
+          "Price": 14800000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-02.jpg",
+          "Sku": "NIV-002-120",
+          "Barcode": null,
+          "InitialStock": 6,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "160 × 200 سانتی‌متر",
+          "Price": 18500000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-02.jpg",
+          "Sku": "NIV-002-160",
+          "Barcode": null,
+          "InitialStock": 5,
+          "IsDefault": true,
+          "SortOrder": 3,
+          "IsActive": true
+        },
+        {
+          "Name": "180 × 200 سانتی‌متر",
+          "Price": 21280000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-02.jpg",
+          "Sku": "NIV-002-180",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": false,
+          "SortOrder": 4,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-classic",
+      "Variants": [
+        {
+          "Name": "90 × 200 سانتی‌متر",
+          "Price": 6370000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-03.jpg",
+          "Sku": "NIV-003-90",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "120 × 200 سانتی‌متر",
+          "Price": 7840000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-03.jpg",
+          "Sku": "NIV-003-120",
+          "Barcode": null,
+          "InitialStock": 6,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "160 × 200 سانتی‌متر",
+          "Price": 9800000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-03.jpg",
+          "Sku": "NIV-003-160",
+          "Barcode": null,
+          "InitialStock": 5,
+          "IsDefault": true,
+          "SortOrder": 3,
+          "IsActive": true
+        },
+        {
+          "Name": "180 × 200 سانتی‌متر",
+          "Price": 11270000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-03.jpg",
+          "Sku": "NIV-003-180",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": false,
+          "SortOrder": 4,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-adapt",
+      "Variants": [
+        {
+          "Name": "90 × 200 سانتی‌متر",
+          "Price": 10010000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-04.jpg",
+          "Sku": "NIV-004-90",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": false,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "120 × 200 سانتی‌متر",
+          "Price": 12320000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-04.jpg",
+          "Sku": "NIV-004-120",
+          "Barcode": null,
+          "InitialStock": 6,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        },
+        {
+          "Name": "160 × 200 سانتی‌متر",
+          "Price": 15400000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-04.jpg",
+          "Sku": "NIV-004-160",
+          "Barcode": null,
+          "InitialStock": 5,
+          "IsDefault": true,
+          "SortOrder": 3,
+          "IsActive": true
+        },
+        {
+          "Name": "180 × 200 سانتی‌متر",
+          "Price": 17710000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/nivora/product-04.jpg",
+          "Sku": "NIV-004-180",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": false,
+          "SortOrder": 4,
+          "IsActive": true
+        }
+      ]
+    }
+  ]
+}

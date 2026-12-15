@@ -105,7 +105,7 @@ namespace Velora.Application.Services
 
         public async Task<ResultDto<ProductCrud>> CreateAsync(ProductCrud input)
         {
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             try
             {
                 // Validation
@@ -159,7 +159,7 @@ namespace Velora.Application.Services
                 // Auto SortOrder
                 if (product.SortOrder <= 0)
                 {
-                    product.SortOrder = (await Query().MaxAsync(x => (int? )x.SortOrder) ?? 0) + 1;
+                    product.SortOrder = (await Query().MaxAsync(x => (int?)x.SortOrder) ?? 0) + 1;
                 }
 
                 // Create Product
@@ -223,7 +223,7 @@ namespace Velora.Application.Services
 
         public async Task<ResultDto<ProductCrud>> CreateAdvancedAsync(ProductCrud input)
         {
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             try
             {
                 var uniqueErrors = await ValidateProductUniquenessAsync(input);
@@ -262,7 +262,7 @@ namespace Velora.Application.Services
                 };
                 if (product.SortOrder <= 0)
                 {
-                    product.SortOrder = (await Query().MaxAsync(x => (int? )x.SortOrder) ?? 0) + 1;
+                    product.SortOrder = (await Query().MaxAsync(x => (int?)x.SortOrder) ?? 0) + 1;
                 }
 
                 var productResult = await CreateWithViewAsync(product, GetProductById, x => x.Id);
@@ -306,7 +306,7 @@ namespace Velora.Application.Services
 
         public async Task<ResultDto<ProductCrud>> UpdateAsync(ProductCrud input)
         {
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             try
             {
                 if (input.Id == null)
@@ -412,11 +412,11 @@ namespace Velora.Application.Services
         {
             var createdProducts = new List<ProductCrud>();
             var errors = new List<string>();
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             var errorFileTitle = await _messageService.Value.GetMessageAsync(LocalizationKeys.ErrorFile);
             try
             {
-                var(dt, rowContexts) = excelStream.LoadExcelWithErrors();
+                var (dt, rowContexts) = excelStream.LoadExcelWithErrors();
                 var Products = dt.ToModelList<ProductCrud>();
                 for (int i = 0; i < Products.Count; i++)
                 {
@@ -521,11 +521,51 @@ namespace Velora.Application.Services
             }
         }
 
-        public async Task<ResultDto<ProductListResultDto>> GetProductsAsync(int page, int pageSize, string? categorySlug, string? brandSlug, string? search, string sort, decimal? minPrice = null, decimal? maxPrice = null, Guid? excludeProductId = null)
+        public async Task<ResultDto<ProductListResultDto>> GetProductsAsync(int page, int pageSize, string? categorySlug, string? brandSlug, string? search, string sort, decimal? minPrice = null, decimal? maxPrice = null, Guid? excludeProductId = null, Guid? discountId = null)
         {
             try
             {
                 var query = Query().Include(x => x.Category).Include(x => x.Brand).Include(x => x.ProductFiles).Include(x => x.ProductVariants).Include(x => x.ProductTagMappings).ThenInclude(x => x.ProductTag).Where(x => x.IsPublished == true && x.IsActive == true && (!excludeProductId.HasValue || x.Id != excludeProductId.Value));
+                // Festival filter (before Count and Pagination)
+                var activeDiscounts = await _discountService.GetActiveDiscountsAsync();
+                var campaignDiscount = discountId.HasValue
+                    ? activeDiscounts.FirstOrDefault(x => x.Id == discountId.Value)
+                    : null;
+
+                var campaignProductIds = new List<Guid>();
+                var campaignVariantIds = new List<Guid>();
+                var campaignBrandIds = new List<Guid>();
+                var campaignCategoryIds = new List<Guid>();
+
+                if (discountId.HasValue)
+                {
+                    if (campaignDiscount == null)
+                    {
+                        query = query.Where(x => false);
+                    }
+                    else
+                    {
+                        campaignProductIds = campaignDiscount.Items
+                            .Select(x => (Guid?)x.ProductId ?? Guid.Empty)
+                            .Where(id => id != Guid.Empty).Distinct().ToList();
+                        campaignVariantIds = campaignDiscount.Items
+                            .Select(x => (Guid?)x.ProductVariantId ?? Guid.Empty)
+                            .Where(id => id != Guid.Empty).Distinct().ToList();
+                        campaignBrandIds = campaignDiscount.Items
+                            .Select(x => (Guid?)x.ProductBrandId ?? Guid.Empty)
+                            .Where(id => id != Guid.Empty).Distinct().ToList();
+                        campaignCategoryIds = campaignDiscount.Items
+                            .Select(x => (Guid?)x.ProductCategoryId ?? Guid.Empty)
+                            .Where(id => id != Guid.Empty).Distinct().ToList();
+
+                        query = query.Where(x =>
+                            campaignProductIds.Contains(x.Id) ||
+                            campaignBrandIds.Contains((Guid?)x.BrandId ?? Guid.Empty) ||
+                            campaignCategoryIds.Contains((Guid?)x.CategoryId ?? Guid.Empty) ||
+                            x.ProductVariants.Any(v => v.IsActive == true && campaignVariantIds.Contains(v.Id)));
+                    }
+                }
+
                 // ===============================
                 // Category Filter
                 // ===============================
@@ -571,7 +611,8 @@ namespace Velora.Application.Services
                     "priceAsc" => query.OrderBy(x => x.ProductVariants.Any() ? x.ProductVariants.Min(v => v.Price) : x.Price),
                     "priceDesc" => query.OrderByDescending(x => x.ProductVariants.Any() ? x.ProductVariants.Max(v => v.Price) : x.Price),
                     "oldest" => query.OrderBy(x => x.CreatedAt),
-                    _ => query.OrderByDescending(x => x.CreatedAt)};
+                    _ => query.OrderByDescending(x => x.CreatedAt)
+                };
                 // ===============================
                 // Total Count
                 // ===============================
@@ -580,7 +621,6 @@ namespace Velora.Application.Services
                 // Pagination
                 // ===============================
                 var products = await query.Skip((page - 1) * pageSize).Take(pageSize).ToListAsync();
-                var activeDiscounts = await _discountService.GetActiveDiscountsAsync();
                 // ===============================
                 // Inventory Bulk Calculation
                 // ===============================
@@ -591,8 +631,42 @@ namespace Velora.Application.Services
                 // ===============================
                 var data = products.Select(product =>
                 {
-                    var price = product.ProductVariants.Count == 1 ? product.ProductVariants.First().Price : product.ProductVariants.Any() ? product.ProductVariants.Min(v => v.Price) : product.Price ?? 0;
-                    var discount = _discountService.CalculateDiscount(new DiscountCalculationInput { ProductId = product.Id, ProductVariantId = product.ProductVariants.Count == 1 ? product.ProductVariants.First().Id : null, ProductBrandId = product.BrandId, ProductCategoryId = product.CategoryId, Price = price }, activeDiscounts);
+                    var variantPrices = product.ProductVariants.Where(v => v.IsActive == true)
+                        .Select(v => new { VariantId = (Guid?)v.Id, Price = v.Price }).ToList();
+                    if (!variantPrices.Any())
+                        variantPrices.Add(new { VariantId = (Guid?)null, Price = product.Price ?? 0m });
+                    // Only display eligible variants for variant-specific festivals.
+                    if (campaignDiscount != null)
+                    {
+                        var appliesToEntireProduct =
+                            campaignProductIds.Contains(product.Id) ||
+                            campaignBrandIds.Contains((Guid?)product.BrandId ?? Guid.Empty) ||
+                            campaignCategoryIds.Contains((Guid?)product.CategoryId ?? Guid.Empty);
+
+                        if (!appliesToEntireProduct)
+                        {
+                            variantPrices = variantPrices
+                                .Where(v => v.VariantId.HasValue && campaignVariantIds.Contains(v.VariantId.Value))
+                                .ToList();
+                        }
+                    }
+                    var offers = variantPrices.Select(v => new
+                    {
+                        v.VariantId,
+                        v.Price,
+                        Discount = _discountService.CalculateDiscount(new DiscountCalculationInput
+                        {
+                            ProductId = product.Id,
+                            ProductVariantId = v.VariantId,
+                            ProductBrandId = product.BrandId,
+                            ProductCategoryId = product.CategoryId,
+                            Price = v.Price
+                        }, activeDiscounts)
+                    }).ToList();
+                    var display = offers.OrderBy(v => v.Discount.FinalPrice ?? v.Price)
+                        .ThenBy(v => v.Price).ThenBy(v => v.VariantId).First();
+                    var price = display.Price;
+                    var discount = display.Discount;
                     inventories.TryGetValue(product.Id, out var inventory);
                     return new ProductListViewDto
                     {
@@ -609,6 +683,14 @@ namespace Velora.Application.Services
                         DiscountValue = discount.DiscountValue,
                         DiscountAmount = discount.DiscountAmount,
                         FinalPrice = discount.FinalPrice,
+                        DisplayVariantId = display.VariantId,
+                        HasVariantDiscount = offers.Any(v => v.VariantId.HasValue && v.Discount.HasDiscount),
+                        MinFinalPrice = offers.Min(v => v.Discount.FinalPrice ?? v.Price),
+                        MaxFinalPrice = offers.Max(v => v.Discount.FinalPrice ?? v.Price),
+                        MaxDiscountPercent = offers.Max(v =>
+                            v.Price > 0m
+                                ? v.Discount.DiscountAmount / v.Price * 100m
+                                : 0m),
                         MainImage = product.MainImage,
                         Thumbnail = product.Thumbnail,
                         CategoryName = product.Category?.Name,
@@ -698,10 +780,30 @@ namespace Velora.Application.Services
                     // Variant Discount
                     // ==========================================
                     var variantDiscount = _discountService.CalculateDiscount(new DiscountCalculationInput { ProductId = product.Id, ProductVariantId = x.Id, ProductBrandId = product.BrandId, ProductCategoryId = product.CategoryId, Price = x.Price }, activeDiscounts);
-                    variants.Add(new ProductVariantViewDto { Id = x.Id, ProductId = x.ProductId, Name = x.Name, Price = x.Price, ComparePrice = x.ComparePrice, Sku = x.Sku, Barcode = x.Barcode, Image = x.Image, IsDefault = x.IsDefault, SortOrder = x.SortOrder, IsActive = x.IsActive, Stock = stock, // ==========================================
-                    // Discount
-                    // ==========================================
-                    HasDiscount = variantDiscount.HasDiscount, DiscountId = variantDiscount.DiscountId, DiscountItemId = variantDiscount.DiscountItemId, DiscountType = variantDiscount.DiscountType, DiscountValue = variantDiscount.DiscountValue, DiscountAmount = variantDiscount.DiscountAmount, FinalPrice = variantDiscount.FinalPrice });
+                    variants.Add(new ProductVariantViewDto
+                    {
+                        Id = x.Id,
+                        ProductId = x.ProductId,
+                        Name = x.Name,
+                        Price = x.Price,
+                        ComparePrice = x.ComparePrice,
+                        Sku = x.Sku,
+                        Barcode = x.Barcode,
+                        Image = x.Image,
+                        IsDefault = x.IsDefault,
+                        SortOrder = x.SortOrder,
+                        IsActive = x.IsActive,
+                        Stock = stock, // ==========================================
+                                       // Discount
+                                       // ==========================================
+                        HasDiscount = variantDiscount.HasDiscount,
+                        DiscountId = variantDiscount.DiscountId,
+                        DiscountItemId = variantDiscount.DiscountItemId,
+                        DiscountType = variantDiscount.DiscountType,
+                        DiscountValue = variantDiscount.DiscountValue,
+                        DiscountAmount = variantDiscount.DiscountAmount,
+                        FinalPrice = variantDiscount.FinalPrice
+                    });
                 }
 
                 // =========================================================

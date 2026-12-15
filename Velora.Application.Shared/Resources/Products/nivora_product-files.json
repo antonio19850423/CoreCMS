@@ -1,0 +1,60 @@
+{
+  "ProductFiles": [
+    {
+      "ProductSlug": "nivora-aram",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/nivora/product-01.jpg",
+          "ThumbnailUrl": "/uploads/sections/nivora/product-01.jpg",
+          "Title": "تشک آرام",
+          "Alt": "تشک آرام",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-royal",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/nivora/product-02.jpg",
+          "ThumbnailUrl": "/uploads/sections/nivora/product-02.jpg",
+          "Title": "تشک رویال",
+          "Alt": "تشک رویال",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-classic",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/nivora/product-03.jpg",
+          "ThumbnailUrl": "/uploads/sections/nivora/product-03.jpg",
+          "Title": "تشک کلاسیک",
+          "Alt": "تشک کلاسیک",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-adapt",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/nivora/product-04.jpg",
+          "ThumbnailUrl": "/uploads/sections/nivora/product-04.jpg",
+          "Title": "تشک آداپت",
+          "Alt": "تشک آداپت",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

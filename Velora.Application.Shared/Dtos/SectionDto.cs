@@ -196,5 +196,6 @@ namespace Velora.Application.Shared.Dtos
         public string? SecondaryDescription { get; set; }
         [StringLength(500)]
         public string? EnglishSubtitle { get; set; }
+        public bool? ShowCountdown { get; set; }
     }
 }

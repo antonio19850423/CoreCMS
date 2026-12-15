@@ -201,6 +201,6 @@ namespace Velora.Application.Shared.Dtos
         public string? BackgroundGradient { get; set; }
         [StringLength(500)]
         public string? Price { get; set; }
-
+        public bool? ShowCountdown { get; set; }
     }
 }

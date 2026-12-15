@@ -211,6 +211,8 @@ public partial class Section
     [StringLength(500)]
     public string? EnglishSubtitle { get; set; }
 
+    public bool? ShowCountdown { get; set; }
+
     [ForeignKey("ComponentTypeId")]
     [InverseProperty("Sections")]
     public virtual ComponentType ComponentType { get; set; } = null!;

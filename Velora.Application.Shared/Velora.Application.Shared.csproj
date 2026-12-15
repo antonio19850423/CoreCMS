@@ -61,6 +61,7 @@
 	  <None Remove="Resources\CmsConfigurationSeed.json" />
 	  <None Remove="Resources\ContentItems\lumera_ContentItemRules.json" />
 	  <None Remove="Resources\ContentItems\mahan_ContentItemRules.json" />
+	  <None Remove="Resources\ContentItems\nivora_ContentItemRules.json" />
 	  <None Remove="Resources\Products.json" />
 	  <None Remove="Resources\Products\discount-items.json" />
 	  <None Remove="Resources\Products\discounts.json" />
@@ -90,6 +91,17 @@
 	  <None Remove="Resources\Products\mahan_product-variants.json" />
 	  <None Remove="Resources\Products\mahan_Products.json" />
 	  <None Remove="Resources\Products\mahan_ProductTypes.json" />
+	  <None Remove="Resources\Products\nivora_Brands.json" />
+	  <None Remove="Resources\Products\nivora_Categories.json" />
+	  <None Remove="Resources\Products\nivora_discount-items.json" />
+	  <None Remove="Resources\Products\nivora_discounts.json" />
+	  <None Remove="Resources\Products\nivora_inventory.json" />
+	  <None Remove="Resources\Products\nivora_product-attributes.json" />
+	  <None Remove="Resources\Products\nivora_product-files.json" />
+	  <None Remove="Resources\Products\nivora_product-tags.json" />
+	  <None Remove="Resources\Products\nivora_product-variants.json" />
+	  <None Remove="Resources\Products\nivora_Products.json" />
+	  <None Remove="Resources\Products\nivora_ProductTypes.json" />
 	  <None Remove="Resources\Products\product-attributes.json" />
 	  <None Remove="Resources\Products\product-files.json" />
 	  <None Remove="Resources\Products\product-inventory.json" />
@@ -100,9 +112,11 @@
 	  <None Remove="Resources\SiteSettings.json" />
 	  <None Remove="Resources\SiteSettings\LumeraBeauty_SiteSettings.json" />
 	  <None Remove="Resources\SiteSettings\MahanFashion_SiteSettings.json" />
+	  <None Remove="Resources\SiteSettings\Nivora_SiteSettings.json" />
 	  <None Remove="Resources\Templates\LumeraBeauty_Template.json" />
 	  <None Remove="Resources\Templates\LuxuryJewelry_Template.json" />
 	  <None Remove="Resources\Templates\MahanFashion_Template.json" />
+	  <None Remove="Resources\Templates\Nivora_Template.json" />
 	  <None Remove="Resources\Templates\ParsaLink_Template - Copy.json" />
 	  <None Remove="Resources\Templates\SkinClinic_Template.json" />
 	</ItemGroup>
@@ -111,6 +125,7 @@
 	  <EmbeddedResource Include="Resources\CmsConfigurationSeed.json" />
 	  <EmbeddedResource Include="Resources\ContentItems\lumera_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\ContentItems\mahan_ContentItemRules.json" />
+	  <EmbeddedResource Include="Resources\ContentItems\nivora_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\Products\Brands.json" />
 	  <EmbeddedResource Include="Resources\Products\Categories.json" />
 	  <EmbeddedResource Include="Resources\ContentItemRules.json" />
@@ -144,6 +159,17 @@
 	  <EmbeddedResource Include="Resources\Products\mahan_product-variants.json" />
 	  <EmbeddedResource Include="Resources\Products\mahan_Products.json" />
 	  <EmbeddedResource Include="Resources\Products\mahan_ProductTypes.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_Brands.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_Categories.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_discount-items.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_discounts.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_inventory.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_product-attributes.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_product-files.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_product-tags.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_product-variants.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_Products.json" />
+	  <EmbeddedResource Include="Resources\Products\nivora_ProductTypes.json" />
 	  <EmbeddedResource Include="Resources\Products\product-attributes.json" />
 	  <EmbeddedResource Include="Resources\Products\product-files.json" />
 	  <EmbeddedResource Include="Resources\Products\product-inventory.json" />
@@ -155,6 +181,7 @@
 	  </EmbeddedResource>
 	  <EmbeddedResource Include="Resources\SiteSettings\DadMehr_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\LumeraBeauty_SiteSettings.json" />
+	  <EmbeddedResource Include="Resources\SiteSettings\Nivora_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\SkinClinic_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\Roze_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\ParsaLink_SiteSettings.json" />
@@ -163,6 +190,7 @@
 	  <EmbeddedResource Include="Resources\Templates\LumeraBeauty_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\LuxuryJewelry_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\MahanFashion_Template.json" />
+	  <EmbeddedResource Include="Resources\Templates\Nivora_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\Roze_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\ParsaLink_Template - Copy.json" />
 	  <EmbeddedResource Include="Resources\Templates\ParsaLink_Template.json" />

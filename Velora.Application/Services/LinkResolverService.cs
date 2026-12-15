@@ -152,7 +152,13 @@ public class LinkResolverService : ILinkResolverService
                             ? $"/articles/{item.Slug}"
                             : null;
                     }
+                case "DISCOUNT":
+                    {
+                        if (!targetId.HasValue || targetId.Value == Guid.Empty)
+                            return null;
 
+                        return $"/products?page=1&discountId={targetId.Value}";
+                    }
                 default:
                     return currentUrl;
             }

@@ -193,4 +193,6 @@ public partial class VwSectionForm
 
     [StringLength(500)]
     public string? EnglishSubtitle { get; set; }
+
+    public bool? ShowCountdown { get; set; }
 }

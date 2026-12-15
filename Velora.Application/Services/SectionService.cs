@@ -139,6 +139,8 @@ namespace Velora.Application.Services
                     SecondaryDescription = input.SecondaryDescription,
                     SecondaryTitle = input.SecondaryTitle,
                     EnglishSubtitle = input.EnglishSubtitle,
+                    ShowCountdown= input.ShowCountdown,
+
                 };
                 var result = await CreateAsync(Section);
                 if (!result.Success)
@@ -240,7 +242,8 @@ namespace Velora.Application.Services
                     Price = input.Price,
                     SecondaryDescription = input.SecondaryDescription,
                     SecondaryTitle = input.SecondaryTitle,
-                    EnglishSubtitle = input.EnglishSubtitle
+                    EnglishSubtitle = input.EnglishSubtitle,
+                    ShowCountdown= input.ShowCountdown,
                 };
                 var result = await CreateWithViewAsync(section, GetSectionById, x => x.Id);
                 if (result.Success)
@@ -361,6 +364,7 @@ namespace Velora.Application.Services
                     SecondaryTitle = input.SecondaryTitle,
                     SecondaryDescription = input.SecondaryDescription,
                     EnglishSubtitle = input.EnglishSubtitle,
+                    ShowCountdown= input.ShowCountdown
                 };
                 var result = await UpdateAsync(userUpdateDto, input.Id);
                 if (!result.Success)

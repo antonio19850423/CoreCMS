@@ -1,0 +1,44 @@
+{
+  "ProductTags": [
+    {
+      "ProductSlug": "nivora-aram",
+      "Tags": [
+        {
+          "Name": "تشک طبی",
+          "Slug": "nivora-orthopedic",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-royal",
+      "Tags": [
+        {
+          "Name": "تشک هیبریدی",
+          "Slug": "nivora-hybrid",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-classic",
+      "Tags": [
+        {
+          "Name": "تشک فنر منفصل",
+          "Slug": "nivora-spring",
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-adapt",
+      "Tags": [
+        {
+          "Name": "تشک مموری فوم",
+          "Slug": "nivora-memory",
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

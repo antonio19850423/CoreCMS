@@ -73,7 +73,7 @@ namespace Velora.Application.Services
 
         public async Task<ResultDto<PageDto>> CreateAsync(PageCrud input)
         {
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             try
             {
                 var validation = await _modelValidationService.ValidateAsync(input);
@@ -120,7 +120,7 @@ namespace Velora.Application.Services
 
         public async Task<ResultDto<PageCrud>> CreateAdvancedAsync(PageCrud input)
         {
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             try
             {
                 var validation = await _modelValidationService.ValidateAsync(input);
@@ -142,7 +142,7 @@ namespace Velora.Application.Services
                     query,
                     input.Id,
                     (
-                        x => (x.Slug!=null && x.Slug.ToLower()
+                        x => (x.Slug != null && x.Slug.ToLower()
                             .ToLower() == slugToCheck.ToLower()),
                         "این اسلاگ قبلاً ثبت شده است"
                     ),
@@ -195,7 +195,7 @@ namespace Velora.Application.Services
 
         public async Task<ResultDto<PageCrud>> UpdateAsync(PageCrud input)
         {
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             try
             {
                 if (input.Id == null)
@@ -327,11 +327,11 @@ namespace Velora.Application.Services
         {
             var createdPages = new List<PageDto>();
             var errors = new List<string>();
-            var(successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
+            var (successMessage, errorMessage) = await _messageService.Value.GetSaveMessagesAsync();
             var errorFileTitle = await _messageService.Value.GetMessageAsync(LocalizationKeys.ErrorFile);
             try
             {
-                var(dt, rowContexts) = excelStream.LoadExcelWithErrors();
+                var (dt, rowContexts) = excelStream.LoadExcelWithErrors();
                 var Pages = dt.ToModelList<PageCrud>();
                 for (int i = 0; i < Pages.Count; i++)
                 {
@@ -533,11 +533,30 @@ namespace Velora.Application.Services
                         IsActiveCategries = s.IsActiveCategries,
                         IsBestSellingProducts = s.IsBestSellingProducts,
                         IsLatestNews = s.IsLatestNews,
+                        ShowCountdown = s.ShowCountdown,
                         IsSpecialOffers = s.IsSpecialOffers,
                         TextColor = s.TextColor,
                         // فقط این قسمت جایگزین mapping قبلی SectionItems شده
                         Items = await BuildSectionItemsAsync(s)
                     };
+                    if (string.Equals(
+        s.ComponentType?.Type,
+        "festival",
+        StringComparison.OrdinalIgnoreCase) &&
+    s.Link1TargetId.HasValue &&
+    s.Link1TargetId.Value != Guid.Empty)
+                    {
+                        var discounts = await _discountService.GetAllViews();
+
+                        var discount = await discounts.FirstOrDefaultAsync(
+                            x => x.Id == s.Link1TargetId.Value);
+
+                        if (discount != null)
+                        {
+                            sectionDto.FestivalStartDate = discount.StartDate;
+                            sectionDto.FestivalEndDate = discount.EndDate;
+                        }
+                    }
                     sectionDtos.Add(sectionDto);
                 }
 
@@ -626,7 +645,15 @@ namespace Velora.Application.Services
             {
                 return await BuildProductSectionItemsAsync(section, "specialOffers");
             }
-
+            if (section.SectionItems.Any(x =>
+    x.ProductId.HasValue &&
+    x.ProductId.Value != Guid.Empty))
+            {
+                return await BuildProductSectionItemsAsync(
+                    section,
+                    "selected"
+                );
+            }
             // =========================================================
             // Default - Manual SectionItems
             // =========================================================
@@ -636,6 +663,17 @@ namespace Velora.Application.Services
         private async Task<List<SectionItemCrud>> BuildProductSectionItemsAsync(Section section, string type)
         {
             var query = _productService.Query().Include(x => x.Category).Include(x => x.Brand).Include(x => x.ProductFiles).Include(x => x.ProductVariants).Include(x => x.ProductTagMappings).ThenInclude(x => x.ProductTag).Where(x => x.IsPublished == true && x.IsActive == true);
+            var selectedItems = section.SectionItems
+    .Where(x =>
+        x.IsActive &&
+        x.ProductId.HasValue &&
+        x.ProductId.Value != Guid.Empty)
+    .OrderBy(x => x.SortOrder)
+    .ToList();
+
+            var selectedProductIds = selectedItems
+                .Select(x => x.ProductId.Value)
+                .ToList();
             // =========================================================
             // Sort / Filter
             // =========================================================
@@ -658,15 +696,16 @@ namespace Velora.Application.Services
                     // محاسبه و بر اساس آن مرتب می‌شوند.
                     // =========================================================
                     var bestSellingQuery =
-                        from cartItem in _shoppingCartItemService.Query()join cart in _shoppingCartService.Query()on cartItem.ShoppingCartId equals cart.Id
-                        join payment in _paymentService.Query()on cart.Id equals payment.ShoppingCartId
+                        from cartItem in _shoppingCartItemService.Query()
+                        join cart in _shoppingCartService.Query() on cartItem.ShoppingCartId equals cart.Id
+                        join payment in _paymentService.Query() on cart.Id equals payment.ShoppingCartId
                         where cart.Status == 2 && payment.PaymentStatus == 2
                         group cartItem by cartItem.ProductId into productGroup
-                            select new
-                            {
-                                ProductId = productGroup.Key,
-                                SoldQuantity = productGroup.Sum(x => x.Quantity)
-                            };
+                        select new
+                        {
+                            ProductId = productGroup.Key,
+                            SoldQuantity = productGroup.Sum(x => x.Quantity)
+                        };
                     var bestSellingProducts = await bestSellingQuery.OrderByDescending(x => x.SoldQuantity).ToListAsync();
                     // =========================================================
                     // اگر هنوز هیچ فروش موفقی وجود ندارد
@@ -701,15 +740,38 @@ namespace Velora.Application.Services
                     var discountedProductIds = new HashSet<Guid>();
                     foreach (var product in allProducts)
                     {
-                        var price = product.ProductVariants.Count == 1 ? product.ProductVariants.First().Price : product.ProductVariants.Any() ? product.ProductVariants.Min(v => v.Price) : product.Price ?? 0;
-                        var discount = _discountService.CalculateDiscount(new DiscountCalculationInput { ProductId = product.Id, ProductVariantId = product.ProductVariants.Count == 1 ? product.ProductVariants.First().Id : null, ProductBrandId = product.BrandId, ProductCategoryId = product.CategoryId, Price = price }, activeDiscounts);
-                        if (discount.HasDiscount)
+                        var variantPrices = product.ProductVariants.Where(v => v.IsActive == true)
+                            .Select(v => new { VariantId = (Guid?)v.Id, Price = v.Price }).ToList();
+                        if (!variantPrices.Any())
+                            variantPrices.Add(new { VariantId = (Guid?)null, Price = product.Price ?? 0m });
+                        var offers = variantPrices.Select(v => new
+                        {
+                            v.VariantId,
+                            v.Price,
+                            Discount = _discountService.CalculateDiscount(new DiscountCalculationInput
+                            {
+                                ProductId = product.Id, ProductVariantId = v.VariantId,
+                                ProductBrandId = product.BrandId, ProductCategoryId = product.CategoryId,
+                                Price = v.Price
+                            }, activeDiscounts)
+                        }).ToList();
+                        var display = offers.OrderBy(v => v.Discount.FinalPrice ?? v.Price)
+                            .ThenBy(v => v.Price).ThenBy(v => v.VariantId).First();
+                        var price = display.Price;
+                        var discount = display.Discount;
+                        if (offers.Any(v => v.Discount.HasDiscount))
                         {
                             discountedProductIds.Add(product.Id);
                         }
                     }
 
                     query = query.Where(x => discountedProductIds.Contains(x.Id)).OrderByDescending(x => x.CreatedAt);
+                    break;
+                case "selected":
+
+                    query = query.Where(x =>
+                        selectedProductIds.Contains(x.Id));
+
                     break;
             }
 
@@ -734,11 +796,25 @@ namespace Velora.Application.Services
                 // -------------------------------------------------
                 // PRODUCT PRICE
                 // -------------------------------------------------
-                var originalPrice = product.ProductVariants.Count == 1 ? product.ProductVariants.First().Price : product.ProductVariants.Any() ? product.ProductVariants.Min(v => v.Price) : product.Price ?? 0;
-                // -------------------------------------------------
-                // DISCOUNT
-                // -------------------------------------------------
-                var discount = _discountService.CalculateDiscount(new DiscountCalculationInput { ProductId = product.Id, ProductVariantId = product.ProductVariants.Count == 1 ? product.ProductVariants.First().Id : null, ProductBrandId = product.BrandId, ProductCategoryId = product.CategoryId, Price = originalPrice }, discounts);
+                var variantPrices = product.ProductVariants.Where(v => v.IsActive == true)
+                    .Select(v => new { VariantId = (Guid?)v.Id, Price = v.Price }).ToList();
+                if (!variantPrices.Any())
+                    variantPrices.Add(new { VariantId = (Guid?)null, Price = product.Price ?? 0m });
+                var offers = variantPrices.Select(v => new
+                {
+                    v.VariantId,
+                    v.Price,
+                    Discount = _discountService.CalculateDiscount(new DiscountCalculationInput
+                    {
+                        ProductId = product.Id, ProductVariantId = v.VariantId,
+                        ProductBrandId = product.BrandId, ProductCategoryId = product.CategoryId,
+                        Price = v.Price
+                    }, discounts)
+                }).ToList();
+                var display = offers.OrderBy(v => v.Discount.FinalPrice ?? v.Price)
+                    .ThenBy(v => v.Price).ThenBy(v => v.VariantId).First();
+                var originalPrice = display.Price;
+                var discount = display.Discount;
                 // -------------------------------------------------
                 // INVENTORY
                 // -------------------------------------------------
@@ -764,7 +840,9 @@ namespace Velora.Application.Services
                     // قیمت قبل از تخفیف
                     OriginalPrice = discount.HasDiscount ? originalPrice : null,
                     // درصد تخفیف
-                    DiscountPercent = discount.HasDiscount ? discount.DiscountValue : null,
+                    DiscountPercent = discount.HasDiscount && originalPrice > 0m
+    ? Math.Round(discount.DiscountAmount / originalPrice * 100m, 2)
+    : null,
                     // مبلغ تخفیف
                     DiscountAmount = discount.HasDiscount ? discount.DiscountAmount : null,
                     // آیا تخفیف دارد؟

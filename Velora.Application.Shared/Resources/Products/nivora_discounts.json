@@ -1,0 +1,12 @@
+{
+  "Discounts": [
+    {
+      "Name": "تخفیف نمونه نیورا",
+      "DiscountType": 1,
+      "DiscountValue": 10,
+      "StartDate": "2026-12-15T00:00:00",
+      "EndDate": "2027-03-20T23:59:59",
+      "IsActive": true
+    }
+  ]
+}

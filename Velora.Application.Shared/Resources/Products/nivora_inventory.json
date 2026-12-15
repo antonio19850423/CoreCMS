@@ -1,0 +1,88 @@
+{
+  "Inventory": [
+    {
+      "ProductSlug": "nivora-aram",
+      "Variants": [
+        {
+          "Sku": "NIV-001-90",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "NIV-001-120",
+          "InitialStock": 6
+        },
+        {
+          "Sku": "NIV-001-160",
+          "InitialStock": 5
+        },
+        {
+          "Sku": "NIV-001-180",
+          "InitialStock": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-royal",
+      "Variants": [
+        {
+          "Sku": "NIV-002-90",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "NIV-002-120",
+          "InitialStock": 6
+        },
+        {
+          "Sku": "NIV-002-160",
+          "InitialStock": 5
+        },
+        {
+          "Sku": "NIV-002-180",
+          "InitialStock": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-classic",
+      "Variants": [
+        {
+          "Sku": "NIV-003-90",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "NIV-003-120",
+          "InitialStock": 6
+        },
+        {
+          "Sku": "NIV-003-160",
+          "InitialStock": 5
+        },
+        {
+          "Sku": "NIV-003-180",
+          "InitialStock": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-adapt",
+      "Variants": [
+        {
+          "Sku": "NIV-004-90",
+          "InitialStock": 8
+        },
+        {
+          "Sku": "NIV-004-120",
+          "InitialStock": 6
+        },
+        {
+          "Sku": "NIV-004-160",
+          "InitialStock": 5
+        },
+        {
+          "Sku": "NIV-004-180",
+          "InitialStock": 3
+        }
+      ]
+    }
+  ]
+}

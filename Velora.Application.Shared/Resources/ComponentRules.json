@@ -6332,7 +6332,794 @@
         "contactSubmitButtonText": "Join"
       }
     }
+  },
+  "nivoraHero": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "link1Text": true,
+      "link1Url": true,
+      "items": {
+        "title": true,
+        "description": true,
+        "isActive": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "نیورا",
+        "subtitle": "SLEEP / COLLECTION 2026",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#142D4E",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#8FB8DC",
+        "descriptionColor": "#EAF2FA",
+        "textColor": "#FFFFFF",
+        "buttonColor": "#142D4E",
+        "link1Text": "کشف مجموعه تشک‌ها",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "خواب، یک انتخاب مهندسی‌شده است.",
+            "description": "مجموعه تخصصی تشک‌های نیورا؛ طراحی برای آسایش و پشتیبانی بدن.",
+            "isActive": true,
+            "imageUrl": "/uploads/sections/nivora/hero-01.jpg",
+            "imageAlt": "خواب، یک انتخاب مهندسی‌شده است.",
+            "sortOrder": 1
+          },
+          {
+            "title": "کیفیت را در هر لایه کشف کنید.",
+            "description": "از ساختار داخلی تا بافت رویه، جزئیات اهمیت دارند.",
+            "isActive": true,
+            "imageUrl": "/uploads/sections/nivora/hero-02.jpg",
+            "imageAlt": "کیفیت را در هر لایه کشف کنید.",
+            "sortOrder": 2
+          },
+          {
+            "title": "آرامش، به سبک شما.",
+            "description": "انتخابی متناسب با ابعاد و ترجیح خواب شما.",
+            "isActive": true,
+            "imageUrl": "/uploads/sections/nivora/hero-03.jpg",
+            "imageAlt": "آرامش، به سبک شما.",
+            "sortOrder": 3
+          }
+        ]
+      },
+      "ltr": {
+        "title": "Nivora",
+        "subtitle": "SLEEP / COLLECTION 2026",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#142D4E",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#8FB8DC",
+        "descriptionColor": "#EAF2FA",
+        "textColor": "#FFFFFF",
+        "buttonColor": "#142D4E",
+        "link1Text": "Explore the collection",
+        "link1Url": "/products",
+        "items": [
+          {
+            "title": "Sleep, engineered.",
+            "description": "Designed for comfort and support.",
+            "isActive": true,
+            "imageUrl": "/uploads/sections/nivora/hero-01.jpg",
+            "imageAlt": "Sleep, engineered.",
+            "sortOrder": 1
+          },
+          {
+            "title": "Discover every layer.",
+            "description": "Every detail matters.",
+            "isActive": true,
+            "imageUrl": "/uploads/sections/nivora/hero-02.jpg",
+            "imageAlt": "Discover every layer.",
+            "sortOrder": 2
+          },
+          {
+            "title": "Comfort, your way.",
+            "description": "Find your preferred size and feel.",
+            "isActive": true,
+            "imageUrl": "/uploads/sections/nivora/hero-03.jpg",
+            "imageAlt": "Comfort, your way.",
+            "sortOrder": 3
+          }
+        ]
+      }
+    }
+  },
+  "nivoraStandard": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "items": {
+        "title": true,
+        "description": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "استاندارد نیورا",
+        "subtitle": "01 / NIVORA STANDARD",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#EAF2FA",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "items": [
+          {
+            "title": "تخصص در انتخاب",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "شفافیت مشخصات",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "پشتیبانی خرید",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 3
+          }
+        ]
+      },
+      "ltr": {
+        "title": "Nivora standard",
+        "subtitle": "01 / NIVORA STANDARD",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#EAF2FA",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "items": [
+          {
+            "title": "Expert selection",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "Clear specifications",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "Purchase support",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 3
+          }
+        ]
+      }
+    }
+  },
+  "nivoraCategories": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "items": {
+        "title": true,
+        "description": true,
+        "isActive": true,
+        "link1Url": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "چهار ساختار، چهار تجربه",
+        "subtitle": "01 / MATTRESS TYPES",
+        "description": "ساختار مناسب را برای نیاز خود پیدا کنید.",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "items": [
+          {
+            "title": "طبی",
+            "description": "پشتیبانی متعادل بدن",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-orthopedic.jpg",
+            "imageAlt": "طبی",
+            "sortOrder": 1
+          },
+          {
+            "title": "فنر منفصل",
+            "description": "ساختار فنری مستقل",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-spring.jpg",
+            "imageAlt": "فنر منفصل",
+            "sortOrder": 2
+          },
+          {
+            "title": "مموری فوم",
+            "description": "انطباق با فرم بدن",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-memory.jpg",
+            "imageAlt": "مموری فوم",
+            "sortOrder": 3
+          },
+          {
+            "title": "هیبریدی",
+            "description": "ترکیب فوم و فنر",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-hybrid.jpg",
+            "imageAlt": "هیبریدی",
+            "sortOrder": 4
+          }
+        ]
+      },
+      "ltr": {
+        "title": "Four structures, four experiences",
+        "subtitle": "01 / MATTRESS TYPES",
+        "description": "Find your preferred construction.",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "items": [
+          {
+            "title": "Orthopedic",
+            "description": "Balanced support",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-orthopedic.jpg",
+            "imageAlt": "Orthopedic",
+            "sortOrder": 1
+          },
+          {
+            "title": "Pocket spring",
+            "description": "Independent springs",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-spring.jpg",
+            "imageAlt": "Pocket spring",
+            "sortOrder": 2
+          },
+          {
+            "title": "Memory foam",
+            "description": "Contouring foam",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-memory.jpg",
+            "imageAlt": "Memory foam",
+            "sortOrder": 3
+          },
+          {
+            "title": "Hybrid",
+            "description": "Foam and springs",
+            "isActive": true,
+            "link1Url": "/products",
+            "imageUrl": "/uploads/sections/nivora/category-hybrid.jpg",
+            "imageAlt": "Hybrid",
+            "sortOrder": 4
+          }
+        ]
+      }
+    }
+  },
+  "nivoraProductGrid": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "isLatestProducts": true,
+      "items": {
+        "productId": true,
+        "productName": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "مجموعه تخصصی نیورا",
+        "subtitle": "02 / THE COLLECTION",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#EAF2FA",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "isLatestProducts": false,
+        "items": [
+          {
+            "productSlug": "nivora-aram",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "productSlug": "nivora-royal",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "productSlug": "nivora-classic",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "productSlug": "nivora-adapt",
+            "isActive": true,
+            "sortOrder": 4
+          }
+        ]
+      },
+      "ltr": {
+        "title": "Nivora collection",
+        "subtitle": "02 / THE COLLECTION",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#EAF2FA",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "isLatestProducts": false,
+        "items": [
+          {
+            "productSlug": "nivora-aram",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "productSlug": "nivora-royal",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "productSlug": "nivora-classic",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "productSlug": "nivora-adapt",
+            "isActive": true,
+            "sortOrder": 4
+          }
+        ]
+      }
+    }
+  },
+  "nivoraEngineering": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "items": {
+        "title": true,
+        "description": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "آنچه درون تشک اهمیت دارد.",
+        "subtitle": "03 / INSIDE THE MATTRESS",
+        "description": "نمای مفهومی ساختار یک تشک هیبریدی",
+        "isActive": true,
+        "backgroundColor": "#142D4E",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#8FB8DC",
+        "descriptionColor": "#EAF2FA",
+        "textColor": "#FFFFFF",
+        "buttonColor": "#142D4E",
+        "imageUrl": "/uploads/sections/nivora/technology.jpg",
+        "imageAlt": "ساختار تشک",
+        "items": [
+          {
+            "title": "رویه",
+            "description": "پارچه رویه و سطح تماس",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "فوم آسایش",
+            "description": "لایه نرم برای توزیع فشار",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "لایه انتقال",
+            "description": "ارتباط میان سطح و هسته",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "title": "هسته فنری",
+            "description": "پشتیبانی مستقل در مدل فنر منفصل",
+            "isActive": true,
+            "sortOrder": 4
+          },
+          {
+            "title": "زیرسازه",
+            "description": "پایه نگهدارنده ساختار",
+            "isActive": true,
+            "sortOrder": 5
+          }
+        ]
+      },
+      "ltr": {
+        "title": "What matters inside.",
+        "subtitle": "03 / INSIDE THE MATTRESS",
+        "description": "Illustrative hybrid construction",
+        "isActive": true,
+        "backgroundColor": "#142D4E",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#8FB8DC",
+        "descriptionColor": "#EAF2FA",
+        "textColor": "#FFFFFF",
+        "buttonColor": "#142D4E",
+        "imageUrl": "/uploads/sections/nivora/technology.jpg",
+        "imageAlt": "What matters inside.",
+        "items": [
+          {
+            "title": "Cover",
+            "description": "Contact surface",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "title": "Comfort foam",
+            "description": "Soft pressure distribution layer",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "title": "Transition",
+            "description": "Connects surface and core",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "title": "Spring core",
+            "description": "Independent spring support",
+            "isActive": true,
+            "sortOrder": 4
+          },
+          {
+            "title": "Base",
+            "description": "Supporting foundation",
+            "isActive": true,
+            "sortOrder": 5
+          }
+        ]
+      }
+    }
+  },
+  "nivoraGuide": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "link1Text": true,
+      "link1Url": true
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "تشک مناسب شما کدام است؟",
+        "subtitle": "04 / SLEEP SELECTOR",
+        "description": "ترجیحات خود را انتخاب کنید.",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "imageUrl": "/uploads/sections/nivora/lifestyle.jpg",
+        "imageAlt": "تجربه خواب",
+        "link1Text": "بررسی مجموعه",
+        "link1Url": "/products"
+      },
+      "ltr": {
+        "title": "Find your mattress",
+        "subtitle": "04 / SLEEP SELECTOR",
+        "description": "Choose your preferences.",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "imageUrl": "/uploads/sections/nivora/lifestyle.jpg",
+        "imageAlt": "Find your mattress",
+        "link1Text": "Explore the collection",
+        "link1Url": "/products"
+      }
+    }
+  },
+  "nivoraBrands": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "isActiveBrands": true,
+      "items": {
+        "brandId": true,
+        "brandName": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "نام‌های شناخته‌شده صنعت خواب",
+        "subtitle": "05 / WORLD OF SLEEP",
+        "description": "نمایش برندها صرفاً برای نمونه طراحی است و به معنای نمایندگی رسمی نیست.",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "isActiveBrands": true,
+        "items": []
+      },
+      "ltr": {
+        "title": "Recognized sleep brands",
+        "subtitle": "05 / WORLD OF SLEEP",
+        "description": "Illustrative brands; no official affiliation implied.",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "isActiveBrands": true,
+        "items": []
+      }
+    }
+  },
+  "nivoraJournal": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "items": {
+        "title": true,
+        "description": true,
+        "isActive": true,
+        "link1Url": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "دانش خواب",
+        "subtitle": "06 / SLEEP JOURNAL",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "items": [
+          {
+            "title": "چگونه سفتی تشک را انتخاب کنیم؟",
+            "description": "",
+            "isActive": true,
+            "link1Url": "/articles",
+            "imageUrl": "/uploads/sections/nivora/journal-01.jpg",
+            "imageAlt": "چگونه سفتی تشک را انتخاب کنیم؟",
+            "sortOrder": 1
+          },
+          {
+            "title": "اصول نگهداری از تشک",
+            "description": "",
+            "isActive": true,
+            "link1Url": "/articles",
+            "imageUrl": "/uploads/sections/nivora/journal-02.jpg",
+            "imageAlt": "اصول نگهداری از تشک",
+            "sortOrder": 2
+          },
+          {
+            "title": "راهنمای انتخاب ابعاد مناسب",
+            "description": "",
+            "isActive": true,
+            "link1Url": "/articles",
+            "imageUrl": "/uploads/sections/nivora/journal-03.jpg",
+            "imageAlt": "راهنمای انتخاب ابعاد مناسب",
+            "sortOrder": 3
+          }
+        ]
+      },
+      "ltr": {
+        "title": "Sleep journal",
+        "subtitle": "06 / SLEEP JOURNAL",
+        "description": "",
+        "isActive": true,
+        "backgroundColor": "#FFFFFF",
+        "headerColor": "#142D4E",
+        "subtitleColor": "#315C91",
+        "descriptionColor": "#315C91",
+        "textColor": "#142D4E",
+        "buttonColor": "#142D4E",
+        "items": [
+          {
+            "title": "Choosing mattress firmness",
+            "description": "",
+            "isActive": true,
+            "link1Url": "/articles",
+            "imageUrl": "/uploads/sections/nivora/journal-01.jpg",
+            "imageAlt": "Choosing mattress firmness",
+            "sortOrder": 1
+          },
+          {
+            "title": "Mattress care",
+            "description": "",
+            "isActive": true,
+            "link1Url": "/articles",
+            "imageUrl": "/uploads/sections/nivora/journal-02.jpg",
+            "imageAlt": "Mattress care",
+            "sortOrder": 2
+          },
+          {
+            "title": "Choosing mattress dimensions",
+            "description": "",
+            "isActive": true,
+            "link1Url": "/articles",
+            "imageUrl": "/uploads/sections/nivora/journal-03.jpg",
+            "imageAlt": "Choosing mattress dimensions",
+            "sortOrder": 3
+          }
+        ]
+      }
+    }
+  },
+  "festival": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "backgroundGradient": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "link1": true,
+      "link1Color": true,
+      "showCountdown": true
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "جشنواره فروش ویژه",
+        "subtitle": "فرصتی برای خرید با قیمت استثنایی",
+        "description": "از تخفیف‌های ویژه و پیشنهادهای محدود فروشگاه بهره‌مند شوید.",
+        "isActive": true,
+        "backgroundColor": "#142D4E",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#E8C77B",
+        "descriptionColor": "#EAF2FA",
+        "textColor": "#FFFFFF",
+        "buttonColor": "#E8C77B",
+        "link1Color": "#142D4E",
+        "link1Text": "مشاهده محصولات جشنواره",
+        "showCountdown": true
+      },
+      "ltr": {
+        "title": "Special Sale Festival",
+        "subtitle": "Exclusive offers for a limited time",
+        "description": "Discover our special discounts and limited-time offers.",
+        "isActive": true,
+        "backgroundColor": "#142D4E",
+        "headerColor": "#FFFFFF",
+        "subtitleColor": "#E8C77B",
+        "descriptionColor": "#EAF2FA",
+        "textColor": "#FFFFFF",
+        "buttonColor": "#E8C77B",
+        "link1Color": "#142D4E",
+        "link1Text": "Shop Festival Products",
+        "showCountdown": true
+      }
+    }
   }
-
 
 }

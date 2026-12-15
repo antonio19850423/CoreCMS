@@ -10,11 +10,11 @@ using Velora.Application.Shared.Services;
 using Velora.EntityFrameworkCore.EntityFramework.SqlServer;
 
 namespace Velora.Host.Controllers
-    {
+{
     [ApiController]
     [Route("api/[controller]")]
-    public class ComboBoxController:ControllerBase
-        {
+    public class ComboBoxController : ControllerBase
+    {
         private readonly IRoleService _roleService;
         private readonly IResourceService _resourceService;
         private readonly IResourceTypeService _resourceTypeService;
@@ -31,16 +31,16 @@ namespace Velora.Host.Controllers
         private readonly IInventoryTransactionReasonService _inventoryTransactionReasonService;
         private readonly IProductService _productService;
         private readonly ICmsConfigurationService _cmsConfigurationService;
-        
+
         private readonly IProductVariantService _productVariantService;
         private readonly ICityService _cityService;
         private readonly IStateService _stateService;
         private readonly IPaymentGatewayService _paymentGatewayService;
-
-        public ComboBoxController(IRoleService roleService, IResourceTypeService ResourceTypeService, IResourceService resourceService, ISectionGroupItemService sectionGroupItemService, ILinkTypeService linkTypeService, IPageService pageService, ISiteMenuService siteMenuService, IContentCategoryService contentCategoryService, IProductCategoryService productCategoryService, IProductAttributeService productAttributeService, IProductBrandService productBrandService, IProductTypeService productTypeService, IInventoryTransactionReasonService inventoryTransactionReasonService, IProductService productService, IProductVariantService productVariantService, ICityService cityService, IStateService stateService, IPaymentGatewayService paymentGatewayService, IContentItemService contentItemService, ICmsConfigurationService cmsConfigurationService)
-            {
+        private readonly IDiscountService _discountService;
+        public ComboBoxController(IRoleService roleService, IResourceTypeService ResourceTypeService, IResourceService resourceService, ISectionGroupItemService sectionGroupItemService, ILinkTypeService linkTypeService, IPageService pageService, ISiteMenuService siteMenuService, IContentCategoryService contentCategoryService, IProductCategoryService productCategoryService, IProductAttributeService productAttributeService, IProductBrandService productBrandService, IProductTypeService productTypeService, IInventoryTransactionReasonService inventoryTransactionReasonService, IProductService productService, IProductVariantService productVariantService, ICityService cityService, IStateService stateService, IPaymentGatewayService paymentGatewayService, IContentItemService contentItemService, ICmsConfigurationService cmsConfigurationService, IDiscountService discountService)
+        {
             _roleService = roleService;
-            _resourceTypeService=ResourceTypeService;
+            _resourceTypeService = ResourceTypeService;
             _resourceService = resourceService;
             _sectionGroupItemService = sectionGroupItemService;
             _linkTypeService = linkTypeService;
@@ -59,28 +59,29 @@ namespace Velora.Host.Controllers
             _paymentGatewayService = paymentGatewayService;
             _contentItemService = contentItemService;
             _cmsConfigurationService = cmsConfigurationService;
-            }
+            _discountService = discountService;
+        }
         [HttpGet("roles")]
         public async Task<ResultDto<IEnumerable<ComboBoxItemDto<Guid>>>> GetRoles()
-            {
+        {
             var roles = await _roleService.GetAllQuery();
 
             var roleItems = roles
                 .Select(r => new ComboBoxItemDto<Guid>
-                    {
+                {
                     Value = r.Id,
                     Label = r.Name
-                    })
+                })
                 .ToList(); // اگر لازم باشد IEnumerable کافیست ToList حذف شود
 
             var result = new ResultDto<IEnumerable<ComboBoxItemDto<Guid>>>
-                {
+            {
                 Data = roleItems,
                 Success = true
-                };
+            };
 
             return result;
-            }
+        }
 
         [HttpGet("resourceTypes")]
         public async Task<ResultDto<IEnumerable<ComboBoxItemDto<Guid>>>> GetResourceTypes()
@@ -179,7 +180,8 @@ namespace Velora.Host.Controllers
                         (
                             x.Code == "PRODUCT" ||
                             x.Code == "BRAND" ||
-                            x.Code == "CATEGORY"
+                            x.Code == "CATEGORY" ||
+                            x.Code == "DISCOUNT"
                         )
                     ) ||
 
@@ -410,6 +412,28 @@ namespace Velora.Host.Controllers
 
             return result;
         }
+        [HttpGet("Discounts")]
+        public async Task<ResultDto<IEnumerable<ComboBoxItemDto<Guid>>>> Discounts()
+        {
+            var discounts = await _discountService.GetAllViews();
+
+            var resourceItems = discounts
+                .OrderByDescending(r => r.StartDate)
+                .Select(r => new ComboBoxItemDto<Guid>
+                {
+                    Value = r.Id,
+                    Label = r.Name
+                })
+                .ToList();
+
+            var result = new ResultDto<IEnumerable<ComboBoxItemDto<Guid>>>
+            {
+                Data = resourceItems,
+                Success = true
+            };
+
+            return result;
+        }
         [HttpGet("ProductVariants")]
         public async Task<ResultDto<IEnumerable<ComboBoxItemDto<Guid>>>> ProductVariants()
         {
@@ -554,7 +578,7 @@ namespace Velora.Host.Controllers
                 {
                     Value = r.Id,
                     Label = r.Name,
-                    Image=r.LogoUrl
+                    Image = r.LogoUrl
                 })
                 .ToList();
 

@@ -211,7 +211,7 @@ namespace Velora.Application.Services
                         Message = await _messageService.Value.GetMessageAsync(LocalizationKeys.ValidationFailed, "Form has errors. Please fix them."),
                         Errors = validation.Data
                     };
-                var validationMessage = await ValidateDiscountItemAsync(input.ParentId.Value, input.ProductVariantId, input.ProductId, input.ProductBrandId, input.ProductCategoryId);
+                var validationMessage = await ValidateDiscountItemAsync(input.ParentId.Value, input.ProductVariantId, input.ProductId, input.ProductBrandId, input.ProductCategoryId, excludeId: input.Id);
                 if (validationMessage != null)
                 {
                     return new ResultDto<DiscountItemCrud>

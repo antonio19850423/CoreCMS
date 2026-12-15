@@ -14,6 +14,8 @@ namespace Velora.Application.Shared.Dtos
         }
         public string Code { get; set; } = default!;
         public string Type { get; set; } = default!;
+        public string? Link1TypeCode { get; set; }
+        public string? Link1DiscountName { get; set; }
 
         public List<SectionItemCrud> Items { get; set; } = [];
     }

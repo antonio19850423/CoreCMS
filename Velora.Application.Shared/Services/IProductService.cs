@@ -15,15 +15,17 @@ namespace Velora.Application.Shared.Services
         Task<ResultDto<BulkInsertResult>> BulkInsertAsync(Stream excelStream);
         Task<ResultDto<ProductDetailViewDto>> GetProductDetailAsync(string? slug);
         Task<ResultDto<ProductListResultDto>> GetProductsAsync(
-            int page,
-            int pageSize,
-            string? categorySlug,
-            string? brandSlug,
-            string? search,
-            string sort,
-            decimal? minPrice = null,
-            decimal? maxPrice = null,
-           Guid? excludeProductId = null);
+    int page,
+    int pageSize,
+    string? categorySlug,
+    string? brandSlug,
+    string? search,
+    string sort,
+    decimal? minPrice = null,
+    decimal? maxPrice = null,
+    Guid? excludeProductId = null,
+    Guid? discountId = null
+);
         Task<ResultDto<ProductListResultDto>> GetRelatedProductsAsync(
             string? categorySlug,
             int count = 6,

@@ -348,4 +348,7 @@
   <data name="Section.EnglishSubtitle" xml:space="preserve">
     <value>عنوان انگلیسی</value>
   </data>
+  <data name="Section.ShowCountdown" xml:space="preserve">
+    <value>نمایش شمارش معکوس</value>
+  </data>
 </root>

@@ -57,5 +57,10 @@ namespace Velora.Application.Shared.Dtos
         public decimal? DiscountAmount { get; set; }
 
         public decimal? FinalPrice { get; set; }
+        public bool HasVariantDiscount { get; set; }
+        public decimal MinFinalPrice { get; set; }
+        public decimal MaxFinalPrice { get; set; }
+        public decimal MaxDiscountPercent { get; set; }
+        public Guid? DisplayVariantId { get; set; }
     }
 }

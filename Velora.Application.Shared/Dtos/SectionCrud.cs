@@ -227,6 +227,11 @@ namespace Velora.Application.Shared.Dtos
         public string? SecondaryDescription { get; set; }
         [ResourceColumn(FieldType = FieldTypes.Textarea, FormOrder = 61, GridOrder = 61, ShowInGrid = false, ShowInForm = true, MaxLength = 500)]
         public string? EnglishSubtitle { get; set; }
+        [ResourceColumn(FieldType = FieldTypes.Checkbox, FormOrder = 62, GridOrder = 62, ShowInGrid = false, ShowInForm = true)]
+        public bool? ShowCountdown { get; set; }
+        public DateTime? FestivalStartDate { get; set; }
+
+        public DateTime? FestivalEndDate { get; set; }
 
     }
 }

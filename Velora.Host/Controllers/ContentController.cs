@@ -281,20 +281,19 @@ namespace Velora.Host.Controllers
 
             return Ok(result);
         }
-
         [HttpGet]
         [Route("GetProductsAsync")]
         public async Task<IActionResult> GetProductsAsync(
-    int page = 1,
-    int pageSize = 12,
-    string? categorySlug = null,
-    string? brandSlug = null,
-    string? search = null,
-    string sort = "newest",
-    decimal? minPrice = null,
-    decimal? maxPrice = null)
+            int page = 1,
+            int pageSize = 12,
+            string? categorySlug = null,
+            string? brandSlug = null,
+            string? search = null,
+            string sort = "newest",
+            decimal? minPrice = null,
+            decimal? maxPrice = null,
+            Guid? discountId = null)
         {
-
             var result =
                 await _productService.GetProductsAsync(
                     page,
@@ -304,12 +303,11 @@ namespace Velora.Host.Controllers
                     search,
                     sort,
                     minPrice,
-                    maxPrice
+                    maxPrice,
+                    discountId: discountId
                 );
 
-
             return Ok(result);
-
         }
         [HttpGet]
         [Route("GetRelatedProductsAsync")]

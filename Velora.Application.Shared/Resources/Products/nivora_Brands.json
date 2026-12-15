@@ -1,0 +1,58 @@
+{
+  "Brands": [
+    {
+      "Name": "Hästens",
+      "Slug": "nivora-hastens",
+      "Description": "برند در کاتالوگ نمایشی؛ بدون ادعای نمایندگی",
+      "Logo": "/uploads/sections/nivora/brand-hastens.png",
+      "Website": null,
+      "SortOrder": 1,
+      "IsActive": true
+    },
+    {
+      "Name": "Vispring",
+      "Slug": "nivora-vispring",
+      "Description": "برند در کاتالوگ نمایشی؛ بدون ادعای نمایندگی",
+      "Logo": "/uploads/sections/nivora/brand-vispring.png",
+      "Website": null,
+      "SortOrder": 2,
+      "IsActive": true
+    },
+    {
+      "Name": "Stearns & Foster",
+      "Slug": "nivora-stearns",
+      "Description": "برند در کاتالوگ نمایشی؛ بدون ادعای نمایندگی",
+      "Logo": "/uploads/sections/nivora/brand-stearns.png",
+      "Website": null,
+      "SortOrder": 3,
+      "IsActive": true
+    },
+    {
+      "Name": "Tempur",
+      "Slug": "nivora-tempur",
+      "Description": "برند در کاتالوگ نمایشی؛ بدون ادعای نمایندگی",
+      "Logo": "/uploads/sections/nivora/brand-tempur.png",
+      "Website": null,
+      "SortOrder": 4,
+      "IsActive": true
+    },
+    {
+      "Name": "Sealy",
+      "Slug": "nivora-sealy",
+      "Description": "برند در کاتالوگ نمایشی؛ بدون ادعای نمایندگی",
+      "Logo": "/uploads/sections/nivora/brand-sealy.png",
+      "Website": null,
+      "SortOrder": 5,
+      "IsActive": true
+    },
+    {
+      "Name": "Beautyrest",
+      "Slug": "nivora-beautyrest",
+      "Description": "برند در کاتالوگ نمایشی؛ بدون ادعای نمایندگی",
+      "Logo": "/uploads/sections/nivora/brand-beautyrest.png",
+      "Website": null,
+      "SortOrder": 6,
+      "IsActive": true
+    }
+  ]
+}

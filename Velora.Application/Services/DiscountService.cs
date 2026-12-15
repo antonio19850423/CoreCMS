@@ -72,13 +72,13 @@ namespace Velora.Application.Services
                     };
                 }
 
-                var hasOverlap = await HasDateOverlapAsync(input.StartDate, input.EndDate);
-                if (hasOverlap)
+                var discountError = ValidateDiscountValue(input.DiscountType, input.DiscountValue);
+                if (discountError != null)
                 {
                     return new ResultDto<DiscountDto>
                     {
                         Success = false,
-                        Message = "بازه زمانی این تخفیف با یک تخفیف فعال دیگر تداخل دارد."
+                        Message = discountError
                     };
                 }
 
@@ -124,13 +124,13 @@ namespace Velora.Application.Services
                     };
                 }
 
-                var hasOverlap = await HasDateOverlapAsync(input.StartDate, input.EndDate);
-                if (hasOverlap)
+                var discountError = ValidateDiscountValue(input.DiscountType, input.DiscountValue);
+                if (discountError != null)
                 {
                     return new ResultDto<DiscountCrud>
                     {
                         Success = false,
-                        Message = "بازه زمانی این تخفیف با یک تخفیف فعال دیگر تداخل دارد."
+                        Message = discountError
                     };
                 }
                 var validation = await _modelValidationService.ValidateAsync(input);
@@ -200,13 +200,13 @@ namespace Velora.Application.Services
                     };
                 }
 
-                var hasOverlap = await HasDateOverlapAsync(input.StartDate, input.EndDate, input.Id);
-                if (hasOverlap)
+                var discountError = ValidateDiscountValue(input.DiscountType, input.DiscountValue);
+                if (discountError != null)
                 {
                     return new ResultDto<DiscountCrud>
                     {
                         Success = false,
-                        Message = "بازه زمانی این تخفیف با یک تخفیف فعال دیگر تداخل دارد."
+                        Message = discountError
                     };
                 }
 
@@ -334,55 +334,51 @@ namespace Velora.Application.Services
 
         public DiscountCalculationResultDto CalculateDiscount(DiscountCalculationInput input, IReadOnlyList<ActiveDiscountDto> activeDiscounts)
         {
-            var candidates = activeDiscounts.SelectMany(discount => discount.Items.Select(item => new { Discount = discount, Item = item })).Where(x => (x.Item.ProductVariantId.HasValue && x.Item.ProductVariantId == input.ProductVariantId) || (x.Item.ProductId.HasValue && x.Item.ProductId == input.ProductId) || (x.Item.ProductBrandId.HasValue && x.Item.ProductBrandId == input.ProductBrandId) || (x.Item.ProductCategoryId.HasValue && x.Item.ProductCategoryId == input.ProductCategoryId)).ToList();
-            if (!candidates.Any())
-            {
+            var price = Math.Max(0m, input.Price);
+            var now = DateTime.Now;
+            var selected = activeDiscounts
+                .Where(d => d.StartDate <= now && d.EndDate >= now &&
+                    ValidateDiscountValue(d.DiscountType, d.DiscountValue) == null)
+                .SelectMany(d => d.Items.Select(i => new { Discount = d, Item = i }))
+                .Where(x =>
+                    (x.Item.ProductVariantId.HasValue && x.Item.ProductVariantId != Guid.Empty && x.Item.ProductVariantId == input.ProductVariantId) ||
+                    (x.Item.ProductId.HasValue && x.Item.ProductId != Guid.Empty && x.Item.ProductId == input.ProductId) ||
+                    (x.Item.ProductBrandId.HasValue && x.Item.ProductBrandId != Guid.Empty && x.Item.ProductBrandId == input.ProductBrandId) ||
+                    (x.Item.ProductCategoryId.HasValue && x.Item.ProductCategoryId != Guid.Empty && x.Item.ProductCategoryId == input.ProductCategoryId))
+                .Select(x => new
+                {
+                    x.Discount,
+                    x.Item,
+                    Amount = Math.Min(price, x.Discount.DiscountType == 1
+                        ? price * x.Discount.DiscountValue / 100m
+                        : x.Discount.DiscountValue)
+                })
+                .Where(x => x.Amount > 0m)
+                .OrderByDescending(x => x.Amount)
+                .ThenByDescending(x => x.Item.ProductVariantId.HasValue ? 4 : x.Item.ProductId.HasValue ? 3 : x.Item.ProductBrandId.HasValue ? 2 : 1)
+                .ThenBy(x => x.Item.SortOrder)
+                .ThenBy(x => x.Discount.Id)
+                .ThenBy(x => x.Item.Id)
+                .FirstOrDefault();
+
+            if (selected == null)
                 return new DiscountCalculationResultDto
                 {
                     HasDiscount = false,
-                    OriginalPrice = input.Price,
-                    FinalPrice = input.Price
+                    OriginalPrice = price,
+                    FinalPrice = price
                 };
-            }
 
-            // =========================================================
-            // اولویت تخفیف
-            //
-            // Variant  = 4
-            // Product  = 3
-            // Brand    = 2
-            // Category = 1
-            // =========================================================
-            var selected = candidates.OrderByDescending(x => x.Item.ProductVariantId.HasValue ? 4 : x.Item.ProductId.HasValue ? 3 : x.Item.ProductBrandId.HasValue ? 2 : x.Item.ProductCategoryId.HasValue ? 1 : 0).ThenBy(x => x.Item.SortOrder).First();
-            var discount = selected.Discount;
-            decimal discountAmount;
-            // =========================================================
-            // محاسبه مقدار تخفیف
-            // =========================================================
-            if (discount.DiscountType == 1)
-            {
-                // درصدی
-                discountAmount = input.Price * discount.DiscountValue / 100m;
-            }
-            else
-            {
-                // مبلغ ثابت
-                discountAmount = discount.DiscountValue;
-            }
-
-            // تخفیف نباید بیشتر از قیمت محصول باشد
-            discountAmount = Math.Min(discountAmount, input.Price);
-            var finalPrice = input.Price - discountAmount;
             return new DiscountCalculationResultDto
             {
                 HasDiscount = true,
-                DiscountId = discount.Id,
+                DiscountId = selected.Discount.Id,
                 DiscountItemId = selected.Item.Id,
-                DiscountType = discount.DiscountType,
-                DiscountValue = discount.DiscountValue,
-                OriginalPrice = input.Price,
-                DiscountAmount = discountAmount,
-                FinalPrice = finalPrice
+                DiscountType = selected.Discount.DiscountType,
+                DiscountValue = selected.Discount.DiscountValue,
+                OriginalPrice = price,
+                DiscountAmount = selected.Amount,
+                FinalPrice = price - selected.Amount
             };
         }
 
@@ -415,10 +411,16 @@ namespace Velora.Application.Services
             return await GetSqlViewByIdQueryable<SqlDiscountView, DiscountCrud>(id);
         }
 
-        private async Task<bool> HasDateOverlapAsync(DateTime startDate, DateTime endDate, Guid? excludeId = null)
+        // Assumes 1 = percentage, 2 = fixed amount. Verify against the UI enum.
+        private static string? ValidateDiscountValue(int type, decimal value)
         {
-            return await Query().AnyAsync(x => x.IsActive && (!excludeId.HasValue || x.Id != excludeId.Value) && // بررسی تداخل دو بازه زمانی
-            x.StartDate <= endDate && x.EndDate >= startDate);
+            if (type != 1 && type != 2)
+                return "نوع تخفیف نامعتبر است.";
+            if (value <= 0m)
+                return "مقدار تخفیف باید بیشتر از صفر باشد.";
+            if (type == 1 && value > 100m)
+                return "درصد تخفیف نمی‌تواند بیشتر از ۱۰۰ باشد.";
+            return null;
         }
     }
 }

@@ -1,0 +1,72 @@
+{
+  "ProductAttributes": [
+    {
+      "ProductSlug": "nivora-aram",
+      "Attributes": [
+        {
+          "Code": "firmness",
+          "Name": "درجه سفتی",
+          "Value": "سفت",
+          "SortOrder": 1
+        },
+        {
+          "Code": "mattress-type",
+          "Name": "نوع تشک",
+          "Value": "طبی",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-royal",
+      "Attributes": [
+        {
+          "Code": "firmness",
+          "Name": "درجه سفتی",
+          "Value": "متعادل",
+          "SortOrder": 1
+        },
+        {
+          "Code": "mattress-type",
+          "Name": "نوع تشک",
+          "Value": "هیبریدی",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-classic",
+      "Attributes": [
+        {
+          "Code": "firmness",
+          "Name": "درجه سفتی",
+          "Value": "متعادل",
+          "SortOrder": 1
+        },
+        {
+          "Code": "mattress-type",
+          "Name": "نوع تشک",
+          "Value": "فنر منفصل",
+          "SortOrder": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "nivora-adapt",
+      "Attributes": [
+        {
+          "Code": "firmness",
+          "Name": "درجه سفتی",
+          "Value": "نرم",
+          "SortOrder": 1
+        },
+        {
+          "Code": "mattress-type",
+          "Name": "نوع تشک",
+          "Value": "مموری فوم",
+          "SortOrder": 2
+        }
+      ]
+    }
+  ]
+}

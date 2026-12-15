@@ -146,5 +146,6 @@ namespace Velora.Application.Shared.Dtos
         public Guid? Link4TypeId { get; set; }
 
         public bool? Link4OpenInNewTab { get; set; }
+        public string? ProductSlug { get; set; }
     }
 }

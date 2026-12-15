@@ -245,38 +245,6 @@ namespace Velora.Application.Seeds
                 });
                 await _transactionService.CommitAsync();
             }
-            if (await ShouldRunSeederAsync(SeederNames.Seed_Core_Template))
-            {
-                await SeedCmsTemplateAsync();
-                await _seedHistoryService.CreateAsync(new()
-                {
-                    Name = SeederNames.Seed_Core_Template,
-                    CreatedAt = DateTime.Now
-                });
-                await _transactionService.CommitAsync();
-            }
-            if (await ShouldRunSeederAsync(SeederNames.Seed_Core_SectionGroupItem))
-            {
-                await SeedCoreSectionGroupItemAsync();
-                await _seedHistoryService.CreateAsync(new()
-                {
-                    Name = SeederNames.Seed_Core_SectionGroupItem,
-                    CreatedAt = DateTime.Now
-                });
-                await _transactionService.CommitAsync();
-            }
-            if (_configuration.GetValue<bool>("Seed:ContentItems:Enabled", true) &&
-                _configuration.GetValue<bool>("Seed:Templates:Enabled") &&
-                await ShouldRunSeederAsync(SeederNames.SeedCmsNewsAndArticlePagesAsync))
-            {
-                await SeedCmsNewsAndArticlePagesAsync();
-                await _seedHistoryService.CreateAsync(new()
-                {
-                    Name = SeederNames.SeedCmsNewsAndArticlePagesAsync,
-                    CreatedAt = DateTime.Now
-                });
-                await _transactionService.CommitAsync();
-            }
             if (await ShouldRunSeederAsync(SeederNames.Seed_Categories))
             {
                 await SeedCategoriesAsync();
@@ -399,6 +367,38 @@ namespace Velora.Application.Seeds
                 await _seedHistoryService.CreateAsync(new()
                 {
                     Name = SeederNames.Seed_DiscountItems,
+                    CreatedAt = DateTime.Now
+                });
+                await _transactionService.CommitAsync();
+            }
+            if (await ShouldRunSeederAsync(SeederNames.Seed_Core_Template))
+            {
+                await SeedCmsTemplateAsync();
+                await _seedHistoryService.CreateAsync(new()
+                {
+                    Name = SeederNames.Seed_Core_Template,
+                    CreatedAt = DateTime.Now
+                });
+                await _transactionService.CommitAsync();
+            }
+            if (await ShouldRunSeederAsync(SeederNames.Seed_Core_SectionGroupItem))
+            {
+                await SeedCoreSectionGroupItemAsync();
+                await _seedHistoryService.CreateAsync(new()
+                {
+                    Name = SeederNames.Seed_Core_SectionGroupItem,
+                    CreatedAt = DateTime.Now
+                });
+                await _transactionService.CommitAsync();
+            }
+            if (_configuration.GetValue<bool>("Seed:ContentItems:Enabled", true) &&
+                _configuration.GetValue<bool>("Seed:Templates:Enabled") &&
+                await ShouldRunSeederAsync(SeederNames.SeedCmsNewsAndArticlePagesAsync))
+            {
+                await SeedCmsNewsAndArticlePagesAsync();
+                await _seedHistoryService.CreateAsync(new()
+                {
+                    Name = SeederNames.SeedCmsNewsAndArticlePagesAsync,
                     CreatedAt = DateTime.Now
                 });
                 await _transactionService.CommitAsync();
@@ -2958,7 +2958,7 @@ namespace Velora.Application.Seeds
                                 rtl,
                                 currentSectionSortOrder);
                         ApplySeedDefaults.Apply(sectionEntity, component);
-
+                        await ResolveSectionSeedLinksAsync(sectionEntity, component);
                         //if (!string.IsNullOrWhiteSpace(component.TextColor))
                         //    sectionEntity.TextColor = component.TextColor.Trim();
 
@@ -3118,6 +3118,14 @@ namespace Velora.Application.Seeds
                                 );
                             }
 
+                            // Resolve product reference from ComponentRules.
+                            if (!string.IsNullOrWhiteSpace(defaultItem?.ProductSlug))
+                            {
+                                sectionItem.ProductId = await GetProductIdBySlugAsync(defaultItem.ProductSlug.Trim());
+                                sectionItem.IsActive = defaultItem.IsActive;
+                                sectionItem.SortOrder = defaultItem.SortOrder;
+                            }
+
                             await _sectionItemService.CreateAsync(sectionItem);
 
                             await DebugCommitAsync(
@@ -3218,6 +3226,7 @@ namespace Velora.Application.Seeds
 
                             IsLatestNews = existingSection.Data.IsLatestNews,
                             IsLatestProducts = existingSection.Data.IsLatestProducts,
+                            ShowCountdown = existingSection.Data.ShowCountdown,
                             IsSpecialOffers = existingSection.Data.IsSpecialOffers,
                             IsBestSellingProducts = existingSection.Data.IsBestSellingProducts,
                             IsActiveBrands = existingSection.Data.IsActiveBrands,
@@ -3229,8 +3238,23 @@ namespace Velora.Application.Seeds
                             BackgroundGradient = existingSection.Data.BackgroundGradient,
                             ButtonColor = existingSection.Data.ButtonColor,
                             TextColor = existingSection.Data.TextColor,
-                            Price = existingSection.Data.Price,
-                        };
+                            Price = existingSection.Data.Price                        };
+
+                        // Resolve missing discount link
+                        if ((!sectionEntity.Link1TypeId.HasValue ||
+                             sectionEntity.Link1TypeId.Value == Guid.Empty ||
+                             !sectionEntity.Link1TargetId.HasValue ||
+                             sectionEntity.Link1TargetId.Value == Guid.Empty) &&
+                            string.IsNullOrWhiteSpace(sectionEntity.Link1Url))
+                        {
+                            await ResolveSectionSeedLinksAsync(
+                                sectionEntity,
+                                component);
+                        }
+                        if (string.IsNullOrWhiteSpace(sectionEntity.Link1Url))
+                        {
+                            await ResolveSectionSeedLinksAsync(sectionEntity, component);
+                        }
 
                         await _sectionService
                             .UpdateAsync(sectionEntity, sectionEntity.Id);
@@ -3351,7 +3375,7 @@ namespace Velora.Application.Seeds
                         ThumbnailUrl = oldSection.ThumbnailUrl,
 
                         ColumnsCount = oldSection.ColumnsCount,
-
+                        ShowCountdown = oldSection.ShowCountdown,
                         EnglishTitle = oldSection.EnglishTitle,
 
                         IsLatestNews = oldSection.IsLatestNews,
@@ -3781,6 +3805,7 @@ namespace Velora.Application.Seeds
                 IsSpecialOffers = rtl?.IsSpecialOffers,
                 EnglishTitle = rtl?.EnglishTitle,
                 IsLatestProducts = rtl?.IsLatestProducts,
+                ShowCountdown = rtl?.ShowCountdown,
                 BackgroundGradient = rtl?.BackgroundGradient,
                 ButtonColor = rtl?.ButtonColor,
                 TextColor = rtl?.TextColor,
@@ -6423,7 +6448,49 @@ int sortOrder)
             }
         }
         private Guid? _initialStockReasonId;
+        private async Task ResolveSectionSeedLinksAsync(
+            SectionDto sectionEntity,
+            PageComponentSeedDto component)
+        {
+            if (!string.Equals(
+                    component.Link1TypeCode?.Trim(),
+                    "DISCOUNT",
+                    StringComparison.OrdinalIgnoreCase))
+            {
+                return;
+            }
 
+            if (string.IsNullOrWhiteSpace(component.Link1DiscountName))
+            {
+                throw new InvalidOperationException(
+                    $"Discount name is required for component '{component.Code}'.");
+            }
+
+            var linkTypes = await _linkTypeService.GetAllViews();
+
+            var linkTypeId = await GetLinkTypeIdAsync(
+                linkTypes,
+                "DISCOUNT");
+
+            if (!linkTypeId.HasValue || linkTypeId.Value == Guid.Empty)
+            {
+                throw new InvalidOperationException(
+                    "DISCOUNT link type was not found.");
+            }
+
+            var discountId = await GetDiscountIdByNameAsync(
+                component.Link1DiscountName.Trim());
+
+            sectionEntity.Link1TypeId = linkTypeId.Value;
+
+            sectionEntity.Link1TargetId = discountId;
+
+            sectionEntity.Link1Url =
+                $"/products?page=1&discountId={discountId}";
+
+            sectionEntity.Link1OpenInNewTab =
+                component.Link1OpenInNewTab ?? false;
+        }
     }
 }
 
