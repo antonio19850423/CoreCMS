@@ -98,6 +98,8 @@ builder.Services.AddCors(options =>
                 "http://localhost:3012",
                 "http://localhost:3013",
                 "http://localhost:3014",
+                "http://localhost:3015",
+                "http://localhost:3016",
                 "https://admin.parsalink.com",
                 "https://api.parsalink.com",
                 "https://parsalink.com",
@@ -118,7 +120,10 @@ builder.Services.AddCors(options =>
                 "https://lumeraadmin.parsalink.com",
                 "https://mahan.parsalink.com",
                 "https://mahanapi.parsalink.com",
-                "https://mahanadmin.parsalink.com"
+                "https://mahanadmin.parsalink.com",
+                "https://nivora.parsalink.com",
+                "https://nivoraapi.parsalink.com",
+                "https://nivoraadmin.parsalink.com"
             )
             .AllowAnyHeader()
             .AllowAnyMethod()
