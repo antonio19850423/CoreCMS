@@ -210,4 +210,13 @@
   <data name="ContentItem.IsPublished" xml:space="preserve">
     <value>IsPublished</value>
   </data>
+  <data name="ContentItem.MetaTitle" xml:space="preserve">
+    <value>MetaTitle</value>
+  </data>
+  <data name="ContentItem.MetaDescription" xml:space="preserve">
+    <value>MetaDescription</value>
+  </data>
+  <data name="ContentItem.MetaKeywords" xml:space="preserve">
+    <value>MetaKeywords</value>
+  </data>
 </root>

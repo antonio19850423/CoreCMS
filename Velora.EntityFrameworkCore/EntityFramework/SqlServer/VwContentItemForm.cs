@@ -78,6 +78,15 @@ public partial class VwContentItemForm
 
     public bool IsPublished { get; set; }
 
+    [StringLength(200)]
+    public string? MetaTitle { get; set; }
+
+    [StringLength(500)]
+    public string? MetaDescription { get; set; }
+
+    [StringLength(500)]
+    public string? MetaKeywords { get; set; }
+
     [StringLength(19)]
     public string? CreatedAtPersian { get; set; }
 

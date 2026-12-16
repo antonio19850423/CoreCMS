@@ -65,7 +65,11 @@ public class ContentItemGqlResolver : IContentItemGqlResolver
             SourceUrl=x.SourceUrl ??"",
             ImageDetailAlt=x.ImageDetailAlt ??"",
             ImageDetailUrl=x.ImageDetailUrl ??"",
-            IsPublished=x.IsPublished
+            IsPublished=x.IsPublished,
+            MetaDescription=x.MetaDescription ??"",
+            ContentTypeName=x.ContentTypeName ??"",
+            MetaKeywords=x.MetaKeywords ??"",
+            MetaTitle = x.MetaTitle ?? ""
         });
         return result.OrderByDescending(x => x.PublishedAt);    
     }

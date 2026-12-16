@@ -110,7 +110,11 @@ namespace Velora.Application.MappingProfiles
             CreateMap<SqlContentItem, ContentItemCrud>().ReverseMap();
             CreateMap<SqlContentItemView, ContentItemCrud>().ReverseMap();
             CreateMap<SqlContentItem, ContentItemDto>().ReverseMap();
-            CreateMap<ContentItem, ContentItemListDto>().ReverseMap();
+            CreateMap<ContentItem, ContentItemListDto>()
+     .ForMember(
+         dest => dest.RelatedItems,
+         opt => opt.Ignore())
+     .ReverseMap();
 
             CreateMap<SqlSectionGroupItem, SectionGroupItemCrud>().ReverseMap();
             CreateMap<VwSectionGroupItemForm, SectionGroupItemCrud>().ReverseMap();

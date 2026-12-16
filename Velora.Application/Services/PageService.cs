@@ -969,12 +969,26 @@ namespace Velora.Application.Services
             return result;
         }
 
-        public async Task<ResultDto<ContentItemListDto>> GetContentDetailAsync(string contentType, string slug)
+
+        public async Task<ResultDto<ContentItemListDto>> GetContentDetailAsync(
+            string contentType,
+            string slug)
         {
             var result = new ResultDto<ContentItemListDto>();
+
             try
             {
-                var item = await _contentItemService.Query().Include(x => x.ContentItemTags).ThenInclude(x => x.Tag).Where(x => x.ContentType == contentType && x.Slug == slug && x.IsActive && x.IsPublished && !x.IsDeleted).FirstOrDefaultAsync();
+                var item = await _contentItemService.Query()
+                    .Include(x => x.ContentItemTags)
+                    .ThenInclude(x => x.Tag)
+                    .Where(x =>
+                        x.ContentType == contentType &&
+                        x.Slug == slug &&
+                        x.IsActive &&
+                        x.IsPublished &&
+                        !x.IsDeleted)
+                    .FirstOrDefaultAsync();
+
                 if (item == null)
                 {
                     return new ResultDto<ContentItemListDto>
@@ -985,8 +999,27 @@ namespace Velora.Application.Services
                 }
 
                 var dto = _mapper.Map<ContentItemListDto>(item);
-                // Tags mapping (correct & safe)
-                dto.Tags = item.ContentItemTags?.Where(x => x.Tag != null).Select(x => x.Tag.Name).ToList() ?? new List<string>();
+
+                // =========================
+                // TAGS MAPPING
+                // =========================
+
+                dto.Tags = item.ContentItemTags?
+                    .Where(x => x.Tag != null)
+                    .Select(x => x.Tag.Name)
+                    .ToList() ?? new List<string>();
+
+                // =========================
+                // RELATED CONTENT
+                // =========================
+
+                dto.RelatedItems = await _contentItemService
+                    .GetRelatedAsync(item.Id, 3);
+
+                // =========================
+                // RETURN RESULT
+                // =========================
+
                 result.Data = dto;
                 result.Success = true;
             }
@@ -999,5 +1032,6 @@ namespace Velora.Application.Services
 
             return result;
         }
+
     }
 }

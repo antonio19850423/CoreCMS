@@ -39,5 +39,10 @@ namespace Velora.Application.Shared.Dtos
         public string? ImageDetailUrl { get; set; }
 
         public string? ImageDetailAlt { get; set; }
+        public string? MetaTitle { get; set; }
+        public string? MetaDescription { get; set; }
+        public string? MetaKeywords { get; set; }
+        public List<ContentItemListDto> RelatedItems { get; set; }
+    = new List<ContentItemListDto>();
     }
 }

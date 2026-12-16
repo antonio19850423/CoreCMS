@@ -91,6 +91,10 @@ namespace Velora.Application.Services
                     ImageDetailAlt = input.ImageDetailAlt,
                     ImageDetailUrl = input.ImageDetailUrl,
                     IsPublished = input.IsPublished,
+                    MetaDescription = input.MetaDescription,
+                    MetaKeywords = input.MetaKeywords,
+                    MetaTitle= input.MetaTitle,
+
                 };
                 var ContentItemResult = await CreateAsync(ContentItem);
                 if (!ContentItemResult.Success)
@@ -189,7 +193,10 @@ namespace Velora.Application.Services
                     SourceUrl = input.SourceUrl,
                     ImageDetailAlt = input.ImageDetailAlt,
                     ImageDetailUrl = input.ImageDetailUrl,
-                    IsPublished = input.IsPublished
+                    IsPublished = input.IsPublished,
+                    MetaDescription = input.MetaDescription,
+                    MetaKeywords = input.MetaKeywords,
+                    MetaTitle = input.MetaTitle,
                 };
                 if (contentItem.SortOrder <= 0)
                 {
@@ -304,6 +311,9 @@ namespace Velora.Application.Services
                     ImageDetailUrl = input.ImageDetailUrl,
                     ImageDetailAlt = input.ImageDetailAlt,
                     IsPublished = input.IsPublished,
+                    MetaDescription = input.MetaDescription,
+                    MetaKeywords = input.MetaKeywords,
+                    MetaTitle = input.MetaTitle,
                 };
                 updateDto.Content = Velora.Application.Shared.Infrastructure.ConvertHtml.ConvertH1ToH2(input.Content);
                 var ContentItemResult = await UpdateAsync(updateDto, input.Id);
@@ -559,5 +569,93 @@ namespace Velora.Application.Services
                 };
             }
         }
+
+        public async Task<List<ContentItemListDto>> GetRelatedAsync(
+            Guid contentItemId,
+            int count = 3)
+        {
+            // =========================
+            // 1. VALIDATE COUNT
+            // =========================
+
+            count = Math.Clamp(count, 1, 12);
+
+            // =========================
+            // 2. CURRENT CONTENT
+            // =========================
+
+            var currentItem = await Query()
+                .AsNoTracking()
+                .Where(x =>
+                    x.Id == contentItemId &&
+                    x.IsActive &&
+                    x.IsPublished &&
+                    !x.IsDeleted)
+                .Select(x => new
+                {
+                    x.Id,
+                    x.PageId,
+                    x.CategoryId,
+                    x.ContentType,
+
+                    TagIds = x.ContentItemTags
+                        .Select(t => t.TagId)
+                        .ToList()
+                })
+                .FirstOrDefaultAsync();
+
+            if (currentItem == null)
+            {
+                return new List<ContentItemListDto>();
+            }
+
+            // =========================
+            // 3. BASE QUERY
+            // =========================
+
+            var query = Query()
+                .AsNoTracking()
+                .Where(x =>
+                    x.Id != currentItem.Id &&
+                    x.PageId == currentItem.PageId &&
+                    x.ContentType == currentItem.ContentType &&
+                    x.IsActive &&
+                    x.IsPublished &&
+                    !x.IsDeleted);
+
+            // =========================
+            // 4. RELATED CONTENT SCORE
+            // =========================
+
+            var tagIds = currentItem.TagIds;
+
+            var items = await query
+
+                // Same category first
+                .OrderByDescending(x =>
+                    currentItem.CategoryId != null &&
+                    x.CategoryId == currentItem.CategoryId)
+
+                // Shared tags
+                .ThenByDescending(x =>
+                    x.ContentItemTags.Count(t =>
+                        tagIds.Contains(t.TagId)))
+
+                // Newest content
+                .ThenByDescending(x => x.PublishedAt)
+
+                // Stable ordering
+                .ThenBy(x => x.Id)
+
+                .Take(count)
+
+                .ProjectTo<ContentItemListDto>(
+                    _mapper.ConfigurationProvider)
+
+                .ToListAsync();
+
+            return items;
+        }
+
     }
 }

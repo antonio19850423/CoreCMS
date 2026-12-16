@@ -29,5 +29,8 @@ int pageSize);
         Task<ContentItemCrud?> GetContentItemById(Guid id);
 
         Task<ResultDto<ContentItemCrud>> CreateAdvancedAsync(ContentItemCrud input);
+        Task<List<ContentItemListDto>> GetRelatedAsync(
+            Guid contentItemId,
+            int count = 3);
 }
 }

@@ -112,7 +112,10 @@ public class SectionGqlResolver : ISectionGqlResolver
             Price=x.Price??"",
             SecondaryDescription=x.SecondaryDescription??"",
             SecondaryTitle=x.SecondaryTitle??"",
-            EnglishSubtitle=x.EnglishSubtitle??""
+            EnglishSubtitle=x.EnglishSubtitle??"",
+            ShowCountdown=x.ShowCountdown,
+            FestivalEndDate=x.FestivalEndDate,
+            FestivalStartDate = x.FestivalStartDate
         });
     }
 

@@ -210,4 +210,13 @@
   <data name="ContentItem.IsPublished" xml:space="preserve">
     <value>منتشر شود ؟</value>
   </data>
+  <data name="ContentItem.MetaTitle" xml:space="preserve">
+    <value>عنوان متا</value>
+  </data>
+  <data name="ContentItem.MetaDescription" xml:space="preserve">
+    <value>توضیحات متا</value>
+  </data>
+  <data name="ContentItem.MetaKeywords" xml:space="preserve">
+    <value>کلمات کلیدی متا</value>
+  </data>
 </root>

@@ -80,6 +80,14 @@ namespace Velora.Application.Shared.Dtos
 
         [StringLength(250)]
         public string? ImageDetailAlt { get; set; }
+        [StringLength(200)]
+        public string? MetaTitle { get; set; }
+
+        [StringLength(500)]
+        public string? MetaDescription { get; set; }
+
+        [StringLength(500)]
+        public string? MetaKeywords { get; set; }
 
     }
 }
