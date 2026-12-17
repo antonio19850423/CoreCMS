@@ -7120,6 +7120,1038 @@
         "showCountdown": true
       }
     }
+  },
+  "averaHero": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "englishTitle": true,
+      "link1Text": true,
+      "link1Url": true,
+      "link1OpenInNewTab": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "description": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "name": true,
+        "subtitle": true,
+        "icon": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#A87B5A",
+        "headerColor": "#FFF9F4",
+        "subtitleColor": "#FFE0C8",
+        "descriptionColor": "#FFF1E3",
+        "textColor": "#FFF8F0",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,rgba(255,250,245,.16) 0%,rgba(255,250,245,0) 40%),linear-gradient(135deg,#856049 0%,#A87B5A 32%,#C99266 62%,#E7D4C0 100%)",
+        "title": "آورا",
+        "subtitle": "SPATIAL STORIES / THE AVERA EDIT",
+        "description": "گالری فضاهای زندگی",
+        "englishTitle": "avera.",
+        "link1Text": "کشف مجموعه آورا",
+        "link1Url": "#avera-categories",
+        "link1OpenInNewTab": false,
+        "items": [
+          {
+            "title": "خانه، فراتر از یک فضاست.",
+            "description": "مبلمانی برای زندگی؛ جایی میان هنر، آسایش و زیبایی طبیعی.",
+            "isActive": true,
+            "sortOrder": 1,
+            "name": "نشیمن گرم",
+            "subtitle": "THE ART OF LIVING",
+            "icon": "living",
+            "imageAlt": "Warm living",
+            "imageUrl": "/uploads/sections/avera/hero-01.webp"
+          },
+          {
+            "title": "آرامش در فرم، زیبایی در جزئیات.",
+            "description": "خطوط نرم، رنگ‌های گرم و بافت‌هایی که به خانه شخصیت می‌بخشند.",
+            "isActive": true,
+            "sortOrder": 2,
+            "name": "فرم‌های نرم",
+            "subtitle": "SOFT FORMS / NATURAL LIVING",
+            "icon": "soft",
+            "imageAlt": "Soft forms",
+            "imageUrl": "/uploads/sections/avera/hero-02.webp"
+          },
+          {
+            "title": "لحظه‌هایی برای با هم بودن.",
+            "description": "طراحی برای لحظه‌های کوچک و خاطره‌های بزرگ زندگی.",
+            "isActive": true,
+            "sortOrder": 3,
+            "name": "دورهمی",
+            "subtitle": "SPACES TO SHARE",
+            "icon": "dining",
+            "imageAlt": "Gathering",
+            "imageUrl": "/uploads/sections/avera/hero-03.webp"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#A87B5A",
+        "headerColor": "#FFF9F4",
+        "subtitleColor": "#FFE0C8",
+        "descriptionColor": "#FFF1E3",
+        "textColor": "#FFF8F0",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,rgba(255,250,245,.16) 0%,rgba(255,250,245,0) 40%),linear-gradient(135deg,#856049 0%,#A87B5A 32%,#C99266 62%,#E7D4C0 100%)",
+        "title": "Avera",
+        "subtitle": "SPATIAL STORIES / THE AVERA EDIT",
+        "description": "Gallery of living spaces",
+        "englishTitle": "avera.",
+        "link1Text": "Explore Avera",
+        "link1Url": "#avera-categories",
+        "link1OpenInNewTab": false,
+        "items": [
+          {
+            "title": "Home is more than a space.",
+            "description": "Furniture for living, where art, comfort and natural beauty meet.",
+            "isActive": true,
+            "sortOrder": 1,
+            "name": "Warm living",
+            "subtitle": "THE ART OF LIVING",
+            "icon": "living",
+            "imageAlt": "نشیمن معاصر با مبل نارنجی و متریال طبیعی",
+            "imageUrl": "/uploads/sections/avera/hero-01.webp"
+          },
+          {
+            "title": "Calm in form, beauty in detail.",
+            "description": "Soft lines, warm colors and textures that give a home character.",
+            "isActive": true,
+            "sortOrder": 2,
+            "name": "Soft forms",
+            "subtitle": "SOFT FORMS / NATURAL LIVING",
+            "icon": "soft",
+            "imageAlt": "نشیمن روشن با مبل‌های منحنی کرم و صندلی نارنجی",
+            "imageUrl": "/uploads/sections/avera/hero-02.webp"
+          },
+          {
+            "title": "Moments to share.",
+            "description": "Design for small moments and lasting memories.",
+            "isActive": true,
+            "sortOrder": 3,
+            "name": "Gathering",
+            "subtitle": "SPACES TO SHARE",
+            "icon": "dining",
+            "imageAlt": "میز ناهارخوری سنگی در فضای معاصر گرم",
+            "imageUrl": "/uploads/sections/avera/hero-03.webp"
+          }
+        ]
+      }
+    }
+  },
+  "averaIntro": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "englishTitle": true,
+      "imageUrl": true,
+      "imageAlt": true
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#FBF6F1",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(135deg,#FBF6F1 0%,#F1E6D8 100%)",
+        "title": "زیبایی، در سادگی است",
+        "subtitle": "01 / THE AVERA PHILOSOPHY",
+        "description": "آورا نگاهی تازه به مبلمان و زندگی معاصر است؛ مجموعه‌ای از فرم‌های سنجیده، متریال طبیعی و رنگ‌های گرم. نه فقط برای پر کردن یک فضا، بلکه برای ساختن احساسی که در آن زندگی می‌کنیم.",
+        "englishTitle": "DESIGNED FOR EVERYDAY LIFE.",
+        "imageUrl": "/uploads/sections/avera/logo-avera.png",
+        "imageAlt": "آورا"
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#FBF6F1",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(135deg,#FBF6F1 0%,#F1E6D8 100%)",
+        "title": "Beauty in simplicity",
+        "subtitle": "01 / THE AVERA PHILOSOPHY",
+        "description": "Avera brings a fresh perspective to contemporary furniture: considered forms, natural materials and warm colors. Not merely to fill a space, but to shape how it feels.",
+        "englishTitle": "DESIGNED FOR EVERYDAY LIFE.",
+        "imageUrl": "/uploads/sections/avera/logo-avera.png",
+        "imageAlt": "Avera"
+      }
+    }
+  },
+  "averaCategories": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "description": true,
+        "subtitle": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Url": true,
+        "link1OpenInNewTab": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#F6EEE4",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#F6EEE4 0%,#FBF8F3 100%)",
+        "title": "هر فضا، یک داستان",
+        "subtitle": "02 / EXPLORE BY SPACE",
+        "description": "خانه خود را از زاویه‌ای تازه ببینید. چهار جهان، برای چهار شیوه زندگی.",
+        "items": [
+          {
+            "title": "نشیمن",
+            "description": "مبل‌ها و صندلی‌های راحتی",
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "LIVING",
+            "link1Url": "/products?page=1&categorySlug=avera-living",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-living.webp",
+            "imageAlt": "نشیمن"
+          },
+          {
+            "title": "ناهارخوری",
+            "description": "میز و صندلی برای دورهمی‌ها",
+            "isActive": true,
+            "sortOrder": 2,
+            "subtitle": "DINING",
+            "link1Url": "/products?page=1&categorySlug=avera-dining",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-dining.webp",
+            "imageAlt": "ناهارخوری"
+          },
+          {
+            "title": "اتاق خواب",
+            "description": "فضایی برای آرامش",
+            "isActive": true,
+            "sortOrder": 3,
+            "subtitle": "BEDROOM",
+            "link1Url": "/products?page=1&categorySlug=avera-bedroom",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-bedroom.webp",
+            "imageAlt": "اتاق خواب"
+          },
+          {
+            "title": "دکوراسیون",
+            "description": "جزئیاتی که فضا را کامل می‌کنند",
+            "isActive": true,
+            "sortOrder": 4,
+            "subtitle": "OBJECTS",
+            "link1Url": "/products?page=1&categorySlug=avera-decor",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-decor.webp",
+            "imageAlt": "دکوراسیون"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#F6EEE4",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#F6EEE4 0%,#FBF8F3 100%)",
+        "title": "Every space tells a story",
+        "subtitle": "02 / EXPLORE BY SPACE",
+        "description": "See your home from a fresh perspective. Four spaces for four ways of living.",
+        "items": [
+          {
+            "title": "Living",
+            "description": "Sofas and lounge chairs",
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "LIVING",
+            "link1Url": "/products?page=1&categorySlug=avera-living",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-living.webp",
+            "imageAlt": "Living"
+          },
+          {
+            "title": "Dining",
+            "description": "Tables and chairs for gatherings",
+            "isActive": true,
+            "sortOrder": 2,
+            "subtitle": "DINING",
+            "link1Url": "/products?page=1&categorySlug=avera-dining",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-dining.webp",
+            "imageAlt": "Dining"
+          },
+          {
+            "title": "Bedroom",
+            "description": "A space for rest",
+            "isActive": true,
+            "sortOrder": 3,
+            "subtitle": "BEDROOM",
+            "link1Url": "/products?page=1&categorySlug=avera-bedroom",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-bedroom.webp",
+            "imageAlt": "Bedroom"
+          },
+          {
+            "title": "Decor",
+            "description": "Details that complete a room",
+            "isActive": true,
+            "sortOrder": 4,
+            "subtitle": "OBJECTS",
+            "link1Url": "/products?page=1&categorySlug=avera-decor",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/category-decor.webp",
+            "imageAlt": "Decor"
+          }
+        ]
+      }
+    }
+  },
+  "averaProductGallery": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActive": true,
+      "backgroundColor": true,
+      "backgroundGradient": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "link1Text": true,
+      "link1Url": true,
+      "link1OpenInNewTab": true,
+      "isLatestProducts": true,
+      "items": {
+        "productId": true,
+        "productName": true,
+        "isActive": true,
+        "sortOrder": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "title": "منتخب آورا",
+        "subtitle": "04 / THE CURATED GALLERY",
+        "description": "قطعاتی برای زندگی امروز؛ با شخصیت مستقل و هماهنگ با یکدیگر.",
+        "isActive": true,
+        "backgroundColor": "#FCF8F4",
+        "backgroundGradient": "linear-gradient(180deg,#FCF8F4 0%,#F2E6DA 100%)",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "link1Text": "مشاهده همه محصولات",
+        "link1Url": "/products",
+        "link1OpenInNewTab": false,
+        "isLatestProducts": false,
+        "items": [
+          {
+            "productSlug": "avera-terra-chair",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "productSlug": "avera-luna-sofa",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "productSlug": "avera-arta-stone-table",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "productSlug": "avera-eliza-sofa",
+            "isActive": true,
+            "sortOrder": 4
+          },
+          {
+            "productSlug": "avera-verona-dining-table",
+            "isActive": true,
+            "sortOrder": 5
+          },
+          {
+            "productSlug": "avera-venice-console",
+            "isActive": true,
+            "sortOrder": 6
+          },
+          {
+            "productSlug": "avera-milano-chair",
+            "isActive": true,
+            "sortOrder": 7
+          },
+          {
+            "productSlug": "avera-side-table",
+            "isActive": true,
+            "sortOrder": 8
+          }
+        ]
+      },
+      "ltr": {
+        "title": "The Avera edit",
+        "subtitle": "04 / THE CURATED GALLERY",
+        "description": "Pieces for life today, each with a distinct character and a shared harmony.",
+        "isActive": true,
+        "backgroundColor": "#FCF8F4",
+        "backgroundGradient": "linear-gradient(180deg,#FCF8F4 0%,#F2E6DA 100%)",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "link1Text": "View all products",
+        "link1Url": "/products",
+        "link1OpenInNewTab": false,
+        "isLatestProducts": false,
+        "items": [
+          {
+            "productSlug": "avera-terra-chair",
+            "isActive": true,
+            "sortOrder": 1
+          },
+          {
+            "productSlug": "avera-luna-sofa",
+            "isActive": true,
+            "sortOrder": 2
+          },
+          {
+            "productSlug": "avera-arta-stone-table",
+            "isActive": true,
+            "sortOrder": 3
+          },
+          {
+            "productSlug": "avera-eliza-sofa",
+            "isActive": true,
+            "sortOrder": 4
+          },
+          {
+            "productSlug": "avera-verona-dining-table",
+            "isActive": true,
+            "sortOrder": 5
+          },
+          {
+            "productSlug": "avera-venice-console",
+            "isActive": true,
+            "sortOrder": 6
+          },
+          {
+            "productSlug": "avera-milano-chair",
+            "isActive": true,
+            "sortOrder": 7
+          },
+          {
+            "productSlug": "avera-side-table",
+            "isActive": true,
+            "sortOrder": 8
+          }
+        ]
+      }
+    }
+  },
+  "averaTerraCollection": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "englishTitle": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "imageUrl2": true,
+      "imageAlt2": true,
+      "link1Text": true,
+      "link1Url": true,
+      "link1OpenInNewTab": true
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#EDE1D4",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(135deg,#EDE1D4 0%,#F6EEE7 100%)",
+        "title": "ترا؛ بازگشت به طبیعت",
+        "subtitle": "05 / SIGNATURE COLLECTION",
+        "description": "الهام‌گرفته از زمین، بافت سنگ و گرمای چوب. کالکشنی که فرم‌های نرم را در کنار رنگ‌های خاکی قرار می‌دهد تا فضایی صمیمی و در عین حال معاصر بسازد.",
+        "englishTitle": "TERRA.",
+        "imageUrl": "/uploads/sections/avera/collection-terra.webp",
+        "imageAlt": "فضای نشیمن کالکشن ترا",
+        "imageUrl2": "/uploads/sections/avera/collection-detail.webp",
+        "imageAlt2": "نمای نزدیک پارچه و چوب کالکشن ترا",
+        "link1Text": "کشف کالکشن ترا",
+        "link1Url": "/products?page=1&brandSlug=avera-terra",
+        "link1OpenInNewTab": false
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#EDE1D4",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(135deg,#EDE1D4 0%,#F6EEE7 100%)",
+        "title": "Terra; back to nature",
+        "subtitle": "05 / SIGNATURE COLLECTION",
+        "description": "Inspired by the earth, the texture of stone and the warmth of wood. Soft forms meet earthy colors to create an intimate, contemporary space.",
+        "englishTitle": "TERRA.",
+        "imageUrl": "/uploads/sections/avera/collection-terra.webp",
+        "imageAlt": "Terra living space",
+        "imageUrl2": "/uploads/sections/avera/collection-detail.webp",
+        "imageAlt2": "Close-up of Terra fabric and wood",
+        "link1Text": "Explore Terra",
+        "link1Url": "/products?page=1&brandSlug=avera-terra",
+        "link1OpenInNewTab": false
+      }
+    }
+  },
+  "averaMaterials": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "description": true,
+        "subtitle": true,
+        "imageUrl": true,
+        "imageAlt": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#FAF5EF",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#FAF5EF 0%,#F0E4D7 100%)",
+        "title": "زیبایی را لمس کنید",
+        "subtitle": "06 / A SENSE OF MATERIAL",
+        "description": "سه متریال، سه احساس؛ جزئیاتی که تفاوت را می‌سازند.",
+        "items": [
+          {
+            "title": "سنگ",
+            "description": "رگه‌ها و بافت‌هایی که هر قطعه را منحصربه‌فرد می‌کنند.",
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "STONE",
+            "imageUrl": "/uploads/sections/avera/material-stone.webp",
+            "imageAlt": "سنگ"
+          },
+          {
+            "title": "پارچه",
+            "description": "نرمی، عمق و لمس خوشایند؛ زیبایی که احساس می‌شود.",
+            "isActive": true,
+            "sortOrder": 2,
+            "subtitle": "TEXTILE",
+            "imageUrl": "/uploads/sections/avera/material-fabric.webp",
+            "imageAlt": "پارچه"
+          },
+          {
+            "title": "چوب",
+            "description": "گرمای طبیعی و خطوط زنده، در هر جزئیات.",
+            "isActive": true,
+            "sortOrder": 3,
+            "subtitle": "WOOD",
+            "imageUrl": "/uploads/sections/avera/material-wood.webp",
+            "imageAlt": "چوب"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#FAF5EF",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#FAF5EF 0%,#F0E4D7 100%)",
+        "title": "Touch the beauty",
+        "subtitle": "06 / A SENSE OF MATERIAL",
+        "description": "Three materials, three sensations; details that make the difference.",
+        "items": [
+          {
+            "title": "Stone",
+            "description": "Veins and textures that make every piece unique.",
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "STONE",
+            "imageUrl": "/uploads/sections/avera/material-stone.webp",
+            "imageAlt": "Stone"
+          },
+          {
+            "title": "Textile",
+            "description": "Softness, depth and a pleasant touch; beauty you can feel.",
+            "isActive": true,
+            "sortOrder": 2,
+            "subtitle": "TEXTILE",
+            "imageUrl": "/uploads/sections/avera/material-fabric.webp",
+            "imageAlt": "Textile"
+          },
+          {
+            "title": "Wood",
+            "description": "Natural warmth and living grain in every detail.",
+            "isActive": true,
+            "sortOrder": 3,
+            "subtitle": "WOOD",
+            "imageUrl": "/uploads/sections/avera/material-wood.webp",
+            "imageAlt": "Wood"
+          }
+        ]
+      }
+    }
+  },
+  "averaBrands": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "isActiveBrands": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "description": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Url": true,
+        "link1OpenInNewTab": true,
+        "brandId": true,
+        "brandName": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#F2E8DE",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#F2E8DE 0%,#FBF7F2 100%)",
+        "title": "جهان طراحان آورا",
+        "subtitle": "07 / THE AVERA EDIT",
+        "description": "نام‌هایی با هویت و نگاه متفاوت به طراحی. لوگوها و نام‌های برند در این پیش‌نمایش صرفاً نمونه هستند و ادعای همکاری یا نمایندگی رسمی نیستند.",
+        "isActiveBrands": false,
+        "items": [
+          {
+            "title": "AVERA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 1,
+            "link1Url": "/products?page=1&brandSlug=avera-avera",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-avera.png",
+            "imageAlt": "AVERA"
+          },
+          {
+            "title": "TERRA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 2,
+            "link1Url": "/products?page=1&brandSlug=avera-terra",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-terra.png",
+            "imageAlt": "TERRA"
+          },
+          {
+            "title": "LUNA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 3,
+            "link1Url": "/products?page=1&brandSlug=avera-luna",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-luna.png",
+            "imageAlt": "LUNA"
+          },
+          {
+            "title": "VERONA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 4,
+            "link1Url": "/products?page=1&brandSlug=avera-verona",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-verona.png",
+            "imageAlt": "VERONA"
+          },
+          {
+            "title": "MILANO",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 5,
+            "link1Url": "/products?page=1&brandSlug=avera-milano",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-milano.png",
+            "imageAlt": "MILANO"
+          },
+          {
+            "title": "ARTA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 6,
+            "link1Url": "/products?page=1&brandSlug=avera-arta",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-arta.png",
+            "imageAlt": "ARTA"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#F2E8DE",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#F2E8DE 0%,#FBF7F2 100%)",
+        "title": "The world of Avera designers",
+        "subtitle": "07 / THE AVERA EDIT",
+        "description": "Names with distinct design perspectives. Demo brands and logos do not imply any official partnership or representation.",
+        "isActiveBrands": false,
+        "items": [
+          {
+            "title": "AVERA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 1,
+            "link1Url": "/products?page=1&brandSlug=avera-avera",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-avera.png",
+            "imageAlt": "AVERA"
+          },
+          {
+            "title": "TERRA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 2,
+            "link1Url": "/products?page=1&brandSlug=avera-terra",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-terra.png",
+            "imageAlt": "TERRA"
+          },
+          {
+            "title": "LUNA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 3,
+            "link1Url": "/products?page=1&brandSlug=avera-luna",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-luna.png",
+            "imageAlt": "LUNA"
+          },
+          {
+            "title": "VERONA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 4,
+            "link1Url": "/products?page=1&brandSlug=avera-verona",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-verona.png",
+            "imageAlt": "VERONA"
+          },
+          {
+            "title": "MILANO",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 5,
+            "link1Url": "/products?page=1&brandSlug=avera-milano",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-milano.png",
+            "imageAlt": "MILANO"
+          },
+          {
+            "title": "ARTA",
+            "description": "",
+            "isActive": true,
+            "sortOrder": 6,
+            "link1Url": "/products?page=1&brandSlug=avera-arta",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/brand-arta.png",
+            "imageAlt": "ARTA"
+          }
+        ]
+      }
+    }
+  },
+  "averaJournal": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "description": true,
+        "subtitle": true,
+        "imageUrl": true,
+        "imageAlt": true,
+        "link1Text": true,
+        "link1Url": true,
+        "link1OpenInNewTab": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#FBF7F2",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#FBF7F2 0%,#F3E6DA 100%)",
+        "title": "مجله آورا",
+        "subtitle": "08 / AVERA JOURNAL",
+        "description": "ایده‌هایی برای زندگی زیباتر.",
+        "items": [
+          {
+            "title": "خانه، یک اثر هنری است",
+            "description": "خانه فقط مجموعه‌ای از اشیا نیست. نسبت میان نور، فرم، رنگ و خاطره است؛ فضایی که هر روز بخشی از زندگی ما را بازتاب می‌دهد. برای ساختن چنین فضایی، همیشه به تغییرات بزرگ نیاز نداریم. گاهی یک بافت تازه، جابه‌جایی یک صندلی یا انتخاب رنگی گرم، تمام احساس اتاق را عوض می‌کند.",
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "DESIGN & EVERYDAY LIFE",
+            "link1Text": "خواندن مقاله",
+            "link1Url": "/articles",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/journal-01.webp",
+            "imageAlt": "خانه، یک اثر هنری است"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#FBF7F2",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#FBF7F2 0%,#F3E6DA 100%)",
+        "title": "Avera journal",
+        "subtitle": "08 / AVERA JOURNAL",
+        "description": "Ideas for a more beautiful everyday life.",
+        "items": [
+          {
+            "title": "Home is a work of art",
+            "description": "Home is not merely a collection of objects. It is the relationship between light, form, color and memory. Sometimes a new texture, a moved chair or a warm color changes the feeling of an entire room.",
+            "isActive": true,
+            "sortOrder": 1,
+            "subtitle": "DESIGN & EVERYDAY LIFE",
+            "link1Text": "Read the article",
+            "link1Url": "/articles",
+            "link1OpenInNewTab": false,
+            "imageUrl": "/uploads/sections/avera/journal-01.webp",
+            "imageAlt": "Home is a work of art"
+          }
+        ]
+      }
+    }
+  },
+  "averaBenefits": {
+    "rules": {
+      "isActive": true,
+      "backgroundColor": true,
+      "headerColor": true,
+      "subtitleColor": true,
+      "descriptionColor": true,
+      "textColor": true,
+      "buttonColor": true,
+      "backgroundGradient": true,
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "items": {
+        "isActive": true,
+        "sortOrder": true,
+        "title": true,
+        "description": true,
+        "icon": true
+      }
+    },
+    "defaultData": {
+      "rtl": {
+        "isActive": true,
+        "backgroundColor": "#FFFDFB",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#FFFDFB 0%,#F4EADF 100%)",
+        "title": "راهنمای تجربه خرید آورا",
+        "subtitle": "",
+        "description": "",
+        "items": [
+          {
+            "title": "انتخاب آگاهانه",
+            "description": "آشنایی با فرم، متریال و کاربرد هر محصول.",
+            "isActive": true,
+            "sortOrder": 1,
+            "icon": "01"
+          },
+          {
+            "title": "مشاوره چیدمان",
+            "description": "راهنمای انتخاب متناسب با فضای زندگی.",
+            "isActive": true,
+            "sortOrder": 2,
+            "icon": "02"
+          },
+          {
+            "title": "هماهنگی ارسال",
+            "description": "بررسی شرایط تحویل پیش از ثبت سفارش.",
+            "isActive": true,
+            "sortOrder": 3,
+            "icon": "03"
+          },
+          {
+            "title": "همراهی در خرید",
+            "description": "پاسخ به پرسش‌ها در مسیر انتخاب محصول.",
+            "isActive": true,
+            "sortOrder": 4,
+            "icon": "04"
+          }
+        ]
+      },
+      "ltr": {
+        "isActive": true,
+        "backgroundColor": "#FFFDFB",
+        "headerColor": "#222220",
+        "subtitleColor": "#965331",
+        "descriptionColor": "#6E655B",
+        "textColor": "#222220",
+        "buttonColor": "#D67645",
+        "backgroundGradient": "linear-gradient(180deg,#FFFDFB 0%,#F4EADF 100%)",
+        "title": "The Avera shopping experience",
+        "subtitle": "",
+        "description": "",
+        "items": [
+          {
+            "title": "Informed choices",
+            "description": "Learn about form, materials and purpose.",
+            "isActive": true,
+            "sortOrder": 1,
+            "icon": "01"
+          },
+          {
+            "title": "Layout advice",
+            "description": "Guidance suited to your living space.",
+            "isActive": true,
+            "sortOrder": 2,
+            "icon": "02"
+          },
+          {
+            "title": "Delivery coordination",
+            "description": "Review delivery conditions before ordering.",
+            "isActive": true,
+            "sortOrder": 3,
+            "icon": "03"
+          },
+          {
+            "title": "Shopping guidance",
+            "description": "Answers to questions while choosing products.",
+            "isActive": true,
+            "sortOrder": 4,
+            "icon": "04"
+          }
+        ]
+      }
+    }
   }
+
 
 }

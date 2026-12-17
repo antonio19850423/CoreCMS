@@ -163,5 +163,28 @@ namespace Velora.Application.Shared.Dtos
 
         public string? TextColor { get; set; }
 
+        [ResourceColumn(FieldType = FieldTypes.Text, FormOrder = 54, GridOrder = 54, ShowInGrid = false, ShowInForm = true, MaxLength = 50)]
+
+        public string? PrimaryColor { get; set; }
+
+        [ResourceColumn(FieldType = FieldTypes.Text, FormOrder = 55, GridOrder = 55, ShowInGrid = false, ShowInForm = true, MaxLength = 50)]
+
+        public string? OnPrimaryColor { get; set; }
+
+        [ResourceColumn(FieldType = FieldTypes.Text, FormOrder = 56, GridOrder = 56, ShowInGrid = false, ShowInForm = true, MaxLength = 50)]
+
+        public string? SurfaceColor { get; set; }
+
+        [ResourceColumn(FieldType = FieldTypes.Text, FormOrder = 57, GridOrder = 57, ShowInGrid = false, ShowInForm = true, MaxLength = 50)]
+
+        public string? SurfaceTextColor { get; set; }
+
+        [ResourceColumn(FieldType = FieldTypes.Text, FormOrder = 58, GridOrder = 58, ShowInGrid = false, ShowInForm = true, MaxLength = 50)]
+
+        public string? MutedTextColor { get; set; }
+        [ResourceColumn(FieldType = FieldTypes.Text, FormOrder = 59, GridOrder = 59, ShowInGrid = false, ShowInForm = true, MaxLength = 50)]
+
+        public string? BorderColor { get; set; }
+
     }
 }

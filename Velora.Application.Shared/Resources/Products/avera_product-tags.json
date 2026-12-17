@@ -1,0 +1,164 @@
+{
+  "ProductTags": [
+    {
+      "ProductSlug": "avera-terra-chair",
+      "Tags": [
+        {
+          "Name": "نشیمن",
+          "Slug": "avera-living",
+          "SortOrder": 1
+        },
+        {
+          "Name": "صندلی تک‌نفره",
+          "Slug": "avera-tag-armchair",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-luna-sofa",
+      "Tags": [
+        {
+          "Name": "نشیمن",
+          "Slug": "avera-living",
+          "SortOrder": 1
+        },
+        {
+          "Name": "مبل",
+          "Slug": "avera-tag-sofa",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-arta-stone-table",
+      "Tags": [
+        {
+          "Name": "نشیمن",
+          "Slug": "avera-living",
+          "SortOrder": 1
+        },
+        {
+          "Name": "میز جلو مبلی",
+          "Slug": "avera-tag-coffee-table",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-eliza-sofa",
+      "Tags": [
+        {
+          "Name": "نشیمن",
+          "Slug": "avera-living",
+          "SortOrder": 1
+        },
+        {
+          "Name": "مبل",
+          "Slug": "avera-tag-sofa",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-verona-dining-table",
+      "Tags": [
+        {
+          "Name": "ناهارخوری",
+          "Slug": "avera-dining",
+          "SortOrder": 1
+        },
+        {
+          "Name": "میز ناهارخوری",
+          "Slug": "avera-tag-dining-table",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-venice-console",
+      "Tags": [
+        {
+          "Name": "دکوراسیون",
+          "Slug": "avera-decor",
+          "SortOrder": 1
+        },
+        {
+          "Name": "کنسول",
+          "Slug": "avera-tag-console",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-milano-chair",
+      "Tags": [
+        {
+          "Name": "ناهارخوری",
+          "Slug": "avera-dining",
+          "SortOrder": 1
+        },
+        {
+          "Name": "صندلی ناهارخوری",
+          "Slug": "avera-tag-dining-chair",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-side-table",
+      "Tags": [
+        {
+          "Name": "دکوراسیون",
+          "Slug": "avera-decor",
+          "SortOrder": 1
+        },
+        {
+          "Name": "میز عسلی",
+          "Slug": "avera-tag-side-table",
+          "SortOrder": 2
+        },
+        {
+          "Name": "طراحی معاصر",
+          "Slug": "avera-contemporary",
+          "SortOrder": 3
+        }
+      ]
+    }
+  ]
+}

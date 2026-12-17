@@ -1,0 +1,198 @@
+{
+  "templates": [
+    {
+      "templateName": "Avera_Template",
+      "pages": [
+        {
+          "pageName": "خانه",
+          "slug": "home",
+          "isPublished": false,
+          "metaTitle": "آورا | فروشگاه مبلمان و دکوراسیون معاصر",
+          "metaDescription": "کشف مجموعه مبلمان، میز و صندلی، دکوراسیون و متریال طبیعی آورا.",
+          "metaKeywords": "آورا، مبلمان، دکوراسیون، مبلمان مدرن، میز و صندلی",
+          "components": [
+            {
+              "code": "averaHero",
+              "type": "hero"
+            },
+            {
+              "code": "averaIntro",
+              "type": "intro"
+            },
+            {
+              "code": "averaCategories",
+              "type": "categoryGrid"
+            },
+            {
+              "code": "festival",
+              "type": "festival",
+              "title": "پیشنهاد ویژه آورا",
+              "subtitle": "03 / SEASONAL EDIT",
+              "description": "فرصتی برای نو کردن خانه؛ ۱۰٪ تخفیف نمونه روی محصولات منتخب آورا.",
+              "backgroundColor": "#FFF8F1",
+              "backgroundGradient": "linear-gradient(135deg,#FFF8F1 0%,#F3E4D4 52%,#ECD8C5 100%)",
+              "headerColor": "#222220",
+              "subtitleColor": "#A63E16",
+              "descriptionColor": "#6E655B",
+              "textColor": "#222220",
+              "buttonColor": "#B7471E",
+              "imageUrl": "/uploads/sections/avera/festival.webp",
+              "imageAlt": "مبلمان در فضای گرم جشنواره آورا",
+              "link1Text": "مشاهده پیشنهادهای ویژه",
+              "link1Color": "#FFFFFF",
+              "link1TypeCode": "DISCOUNT",
+              "link1DiscountName": "تخفیف نمونه آورا",
+              "link1OpenInNewTab": false,
+              "showCountdown": true
+            },
+            {
+              "code": "averaProductGallery",
+              "type": "productGrid"
+            },
+            {
+              "code": "averaTerraCollection",
+              "type": "promoBanner"
+            },
+            {
+              "code": "averaMaterials",
+              "type": "promoBanner"
+            },
+            {
+              "code": "averaBrands",
+              "type": "brandGrid"
+            },
+            {
+              "code": "averaJournal",
+              "type": "newsGrid"
+            },
+            {
+              "code": "averaBenefits",
+              "type": "benefits"
+            }
+          ]
+        },
+        {
+          "pageName": "درباره ما",
+          "slug": "about",
+          "isPublished": false,
+          "metaTitle": "درباره ما | آورا",
+          "metaDescription": "اطلاعات درباره ما فروشگاه مبلمان آورا",
+          "metaKeywords": "آورا، مبلمان، درباره ما",
+          "components": [
+            {
+              "code": "about",
+              "type": "about",
+              "headerColor": "#493327",
+              "subtitleColor": "#965331",
+              "descriptionColor": "#705440",
+              "textColor": "#493327",
+              "backgroundColor": "#FFF9F3",
+              "backgroundGradient": "linear-gradient(135deg,#FFF9F3 0%,#F7EBDD 55%,#EED9C4 100%)",
+              "imageUrl": "/uploads/sections/avera/about-01.webp",
+              "imageAlt": "فضای نمایش مبلمان معاصر آورا با ترکیب چوب و سنگ طبیعی",
+              "imageUrl2": "/uploads/sections/avera/about-02.webp",
+              "imageAlt2": "نمونه‌های پارچه، چوب و سنگ در فرایند طراحی مبلمان",
+              "imageUrl3": "/uploads/sections/avera/about-03.webp",
+              "imageAlt3": "صندلی راحتی و فضای مطالعه با طراحی گرم و معاصر"
+            }
+          ]
+        },
+        {
+          "pageName": "تماس با ما",
+          "slug": "contact",
+          "isPublished": false,
+          "metaTitle": "تماس با ما | آورا",
+          "metaDescription": "اطلاعات تماس با ما فروشگاه مبلمان آورا",
+          "metaKeywords": "آورا، مبلمان، تماس با ما",
+          "components": [
+            {
+              "code": "contact",
+              "type": "contact",
+              "buttonColor": "#D67645"
+            }
+          ]
+        },
+        {
+          "pageName": "سوالات متداول",
+          "slug": "faq",
+          "isPublished": false,
+          "metaTitle": "سوالات متداول | آورا",
+          "metaDescription": "اطلاعات سوالات متداول فروشگاه مبلمان آورا",
+          "metaKeywords": "آورا، مبلمان، سوالات متداول",
+          "components": [
+            {
+              "code": "faq",
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "pageName": "طرح‌بندی",
+          "slug": "layout",
+          "isPublished": false,
+          "components": [
+            {
+              "code": "footer",
+              "type": "footer",
+              "backgroundColor": "#FBF7F2",
+              "headerColor": "#222220",
+              "descriptionColor": "#6E655B",
+              "textColor": "#222220"
+            }
+          ]
+        },
+        {
+          "pageName": "مقالات",
+          "slug": "articles",
+          "isPublished": false,
+          "metaTitle": "مقالات | آورا",
+          "metaDescription": "ایده‌های دکوراسیون، انتخاب مبلمان و شناخت متریال در مجله آورا.",
+          "metaKeywords": "آورا، مبلمان، مقالات",
+          "components": [
+            {
+              "code": "dynamicHero",
+              "type": "hero",
+              "title": "مجله آورا"
+            },
+            {
+              "code": "articleHero",
+              "type": "hero"
+            }
+          ]
+        },
+        {
+          "pageName": "حریم خصوصی",
+          "slug": "privacy-policy",
+          "isPublished": false,
+          "isDynamic": false,
+          "metaTitle": "حریم خصوصی | آورا",
+          "metaDescription": "اطلاعات حریم خصوصی فروشگاه مبلمان آورا",
+          "metaKeywords": "آورا، مبلمان، حریم خصوصی",
+          "components": [
+            {
+              "code": "defaultPrivacyHero",
+              "type": "hero"
+            },
+            {
+              "code": "defaultPrivacyFaq",
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "pageName": "اخبار آورا",
+          "slug": "news",
+          "isPublished": false,
+          "metaTitle": "اخبار آورا",
+          "metaDescription": "تازه‌های آورا و مجموعه‌های مبلمان معاصر.",
+          "components": [
+            {
+              "code": "newsHero",
+              "type": "hero"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

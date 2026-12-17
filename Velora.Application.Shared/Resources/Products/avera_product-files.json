@@ -1,0 +1,116 @@
+{
+  "ProductFiles": [
+    {
+      "ProductSlug": "avera-terra-chair",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-01.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-01.webp",
+          "Title": "صندلی ترا",
+          "Alt": "صندلی ترا",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-luna-sofa",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-02.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-02.webp",
+          "Title": "مبل لونا",
+          "Alt": "مبل لونا",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-arta-stone-table",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-03.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-03.webp",
+          "Title": "میز سنگی آرتا",
+          "Alt": "میز سنگی آرتا",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-eliza-sofa",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-04.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-04.webp",
+          "Title": "مبل الیزا",
+          "Alt": "مبل الیزا",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-verona-dining-table",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-05.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-05.webp",
+          "Title": "میز ورونا",
+          "Alt": "میز ورونا",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-venice-console",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-06.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-06.webp",
+          "Title": "کنسول ونیز",
+          "Alt": "کنسول ونیز",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-milano-chair",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-07.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-07.webp",
+          "Title": "صندلی میلان",
+          "Alt": "صندلی میلان",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-side-table",
+      "Files": [
+        {
+          "FileUrl": "/uploads/sections/avera/product-08.webp",
+          "ThumbnailUrl": "/uploads/sections/avera/product-08.webp",
+          "Title": "میز عسلی",
+          "Alt": "میز عسلی",
+          "MediaType": "Image",
+          "IsMain": true,
+          "SortOrder": 1
+        }
+      ]
+    }
+  ]
+}

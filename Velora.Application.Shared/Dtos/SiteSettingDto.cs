@@ -154,5 +154,23 @@ namespace Velora.Application.Shared.Dtos
 
         [StringLength(50)]
         public string? TextColor { get; set; }
+
+        [StringLength(50)]
+        public string? PrimaryColor { get; set; }
+
+        [StringLength(50)]
+        public string? OnPrimaryColor { get; set; }
+
+        [StringLength(50)]
+        public string? SurfaceColor { get; set; }
+
+        [StringLength(50)]
+        public string? SurfaceTextColor { get; set; }
+
+        [StringLength(50)]
+        public string? MutedTextColor { get; set; }
+
+        [StringLength(50)]
+        public string? BorderColor { get; set; }
     }
 }

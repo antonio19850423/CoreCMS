@@ -1,0 +1,236 @@
+{
+  "ProductAttributes": [
+    {
+      "ProductSlug": "avera-terra-chair",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "پارچه بافت‌دار، چوب",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "صندلی تک‌نفره",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "نشیمن",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-luna-sofa",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "پارچه کرم، فرم منحنی",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "مبل",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "نشیمن",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-arta-stone-table",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "سنگ روشن",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "میز جلو مبلی",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "نشیمن",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-eliza-sofa",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "پارچه، فرم کشیده",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "مبل",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "نشیمن",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-verona-dining-table",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "چوب با رنگ گرم",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "میز ناهارخوری",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "ناهارخوری",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-venice-console",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "چوب، جزئیات شیاردار",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "کنسول",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "دکوراسیون",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-milano-chair",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "چوب، رویه گرم",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "صندلی ناهارخوری",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "ناهارخوری",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-side-table",
+      "Attributes": [
+        {
+          "Code": "avera-material",
+          "Name": "متریال",
+          "Value": "فرم مجسمه‌وار",
+          "SortOrder": 1
+        },
+        {
+          "Code": "avera-furniture-type",
+          "Name": "نوع مبلمان",
+          "Value": "میز عسلی",
+          "SortOrder": 2
+        },
+        {
+          "Code": "avera-space",
+          "Name": "فضای پیشنهادی",
+          "Value": "دکوراسیون",
+          "SortOrder": 3
+        },
+        {
+          "Code": "avera-design-style",
+          "Name": "سبک طراحی",
+          "Value": "معاصر",
+          "SortOrder": 4
+        }
+      ]
+    }
+  ]
+}

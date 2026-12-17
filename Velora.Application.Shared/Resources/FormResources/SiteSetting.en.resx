@@ -279,4 +279,22 @@
   <data name="SiteSetting.TextColor" xml:space="preserve">
     <value>TextColor</value>
   </data>
+  <data name="SiteSetting.PrimaryColor" xml:space="preserve">
+    <value>PrimaryColor</value>
+  </data>
+  <data name="SiteSetting.OnPrimaryColor" xml:space="preserve">
+    <value>OnPrimaryColor</value>
+  </data>
+  <data name="SiteSetting.SurfaceColor" xml:space="preserve">
+    <value>SurfaceColor</value>
+  </data>
+  <data name="SiteSetting.SurfaceTextColor" xml:space="preserve">
+    <value>SurfaceTextColor</value>
+  </data>
+  <data name="SiteSetting.MutedTextColor" xml:space="preserve">
+    <value>MutedTextColor</value>
+  </data>
+  <data name="SiteSetting.BorderColor" xml:space="preserve">
+    <value>BorderColor</value>
+  </data>
 </root>

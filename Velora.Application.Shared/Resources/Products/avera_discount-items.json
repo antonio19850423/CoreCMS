@@ -1,0 +1,19 @@
+{
+  "DiscountItems": [
+    {
+      "DiscountName": "تخفیف نمونه آورا",
+      "ProductSlug": "avera-terra-chair",
+      "SortOrder": 1
+    },
+    {
+      "DiscountName": "تخفیف نمونه آورا",
+      "ProductSlug": "avera-arta-stone-table",
+      "SortOrder": 2
+    },
+    {
+      "DiscountName": "تخفیف نمونه آورا",
+      "ProductSlug": "avera-side-table",
+      "SortOrder": 3
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "Inventory": [
+    {
+      "ProductSlug": "avera-terra-chair",
+      "Variants": [
+        {
+          "Sku": "AVE-001-STD",
+          "InitialStock": 6
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-luna-sofa",
+      "Variants": [
+        {
+          "Sku": "AVE-002-STD",
+          "InitialStock": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-arta-stone-table",
+      "Variants": [
+        {
+          "Sku": "AVE-003-STD",
+          "InitialStock": 4
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-eliza-sofa",
+      "Variants": [
+        {
+          "Sku": "AVE-004-STD",
+          "InitialStock": 3
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-verona-dining-table",
+      "Variants": [
+        {
+          "Sku": "AVE-005-180",
+          "InitialStock": 4
+        },
+        {
+          "Sku": "AVE-005-220",
+          "InitialStock": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-venice-console",
+      "Variants": [
+        {
+          "Sku": "AVE-006-120",
+          "InitialStock": 3
+        },
+        {
+          "Sku": "AVE-006-160",
+          "InitialStock": 2
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-milano-chair",
+      "Variants": [
+        {
+          "Sku": "AVE-007-STD",
+          "InitialStock": 8
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-side-table",
+      "Variants": [
+        {
+          "Sku": "AVE-008-STD",
+          "InitialStock": 7
+        }
+      ]
+    }
+  ]
+}

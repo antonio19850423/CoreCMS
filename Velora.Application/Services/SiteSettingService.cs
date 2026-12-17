@@ -113,6 +113,13 @@ namespace Velora.Application.Services
                     HeaderTextColor = input.HeaderTextColor,
                     FooterTextColor = input.FooterTextColor,
                     TextColor = input.TextColor,
+                    BorderColor = input.BorderColor,
+                    MutedTextColor = input.MutedTextColor,
+                    OnPrimaryColor = input.OnPrimaryColor,
+                    PrimaryColor = input.PrimaryColor,
+                    SurfaceColor = input.SurfaceColor,
+                    SurfaceTextColor = input.SurfaceTextColor,
+                    
                 };
                 var result = await CreateAsync(SiteSetting);
                 if (!result.Success)
@@ -189,7 +196,14 @@ namespace Velora.Application.Services
                     HeaderBackgroundColor = input.HeaderBackgroundColor,
                     HeaderTextColor = input.HeaderTextColor,
                     FooterTextColor = input.FooterTextColor,
-                    TextColor = input.TextColor
+                    TextColor = input.TextColor,
+                    BorderColor = input.BorderColor,
+                    MutedTextColor = input.MutedTextColor,
+                    OnPrimaryColor = input.OnPrimaryColor,
+                    PrimaryColor = input.PrimaryColor,
+                    SurfaceColor = input.SurfaceColor,
+                    SurfaceTextColor = input.SurfaceTextColor,
+
                 };
                 var result = await CreateWithViewAsync(siteSetting, GetSiteSettingById, x => x.Id);
                 if (result.Success)
@@ -286,6 +300,13 @@ namespace Velora.Application.Services
                     HeaderTextColor = input.HeaderTextColor,
                     FooterTextColor = input.FooterTextColor,
                     TextColor = input.TextColor,
+                    BorderColor = input.BorderColor,
+                    MutedTextColor = input.MutedTextColor,
+                    OnPrimaryColor = input.OnPrimaryColor,
+                    PrimaryColor = input.PrimaryColor,
+                    SurfaceColor = input.SurfaceColor,
+                    SurfaceTextColor = input.SurfaceTextColor,
+
                 };
                 var result = await UpdateAsync(userUpdateDto, input.Id);
                 if (!result.Success)

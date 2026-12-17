@@ -90,7 +90,13 @@ public class SiteSettingGqlResolver : ISiteSettingGqlResolver
             FooterTextColor= x.FooterTextColor??"",
             HeaderBackgroundColor= x.HeaderBackgroundColor??"",
             HeaderTextColor= x.HeaderTextColor??"",
-            TextColor = x.TextColor ?? ""
+            TextColor = x.TextColor ?? "",
+            BorderColor=x.BorderColor??"",
+            MutedTextColor= x.MutedTextColor??"",
+            OnPrimaryColor= x.OnPrimaryColor??"",
+            PrimaryColor= x.PrimaryColor??"",
+            SurfaceColor= x.SurfaceColor??"",
+            SurfaceTextColor = x.SurfaceTextColor ?? ""
         });
     }
 

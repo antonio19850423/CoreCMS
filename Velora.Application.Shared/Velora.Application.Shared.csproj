@@ -59,10 +59,22 @@
 	  <None Remove="Resources\Brands.json" />
 	  <None Remove="Resources\Categories.json" />
 	  <None Remove="Resources\CmsConfigurationSeed.json" />
+	  <None Remove="Resources\ContentItems\avera_ContentItemRules.json" />
 	  <None Remove="Resources\ContentItems\lumera_ContentItemRules.json" />
 	  <None Remove="Resources\ContentItems\mahan_ContentItemRules.json" />
 	  <None Remove="Resources\ContentItems\nivora_ContentItemRules.json" />
 	  <None Remove="Resources\Products.json" />
+	  <None Remove="Resources\Products\avera_Brands.json" />
+	  <None Remove="Resources\Products\avera_Categories.json" />
+	  <None Remove="Resources\Products\avera_discount-items.json" />
+	  <None Remove="Resources\Products\avera_discounts.json" />
+	  <None Remove="Resources\Products\avera_inventory.json" />
+	  <None Remove="Resources\Products\avera_product-attributes.json" />
+	  <None Remove="Resources\Products\avera_product-files.json" />
+	  <None Remove="Resources\Products\avera_product-tags.json" />
+	  <None Remove="Resources\Products\avera_product-variants.json" />
+	  <None Remove="Resources\Products\avera_Products.json" />
+	  <None Remove="Resources\Products\avera_ProductTypes.json" />
 	  <None Remove="Resources\Products\discount-items.json" />
 	  <None Remove="Resources\Products\discounts.json" />
 	  <None Remove="Resources\Products\inventory.json" />
@@ -110,9 +122,11 @@
 	  <None Remove="Resources\ProductTypes.json" />
 	  <None Remove="Resources\SeedData.json" />
 	  <None Remove="Resources\SiteSettings.json" />
+	  <None Remove="Resources\SiteSettings\Avera_SiteSettings.json" />
 	  <None Remove="Resources\SiteSettings\LumeraBeauty_SiteSettings.json" />
 	  <None Remove="Resources\SiteSettings\MahanFashion_SiteSettings.json" />
 	  <None Remove="Resources\SiteSettings\Nivora_SiteSettings.json" />
+	  <None Remove="Resources\Templates\Avera_Template.json" />
 	  <None Remove="Resources\Templates\LumeraBeauty_Template.json" />
 	  <None Remove="Resources\Templates\LuxuryJewelry_Template.json" />
 	  <None Remove="Resources\Templates\MahanFashion_Template.json" />
@@ -123,9 +137,21 @@
 
 	<ItemGroup>
 	  <EmbeddedResource Include="Resources\CmsConfigurationSeed.json" />
+	  <EmbeddedResource Include="Resources\ContentItems\avera_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\ContentItems\lumera_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\ContentItems\mahan_ContentItemRules.json" />
 	  <EmbeddedResource Include="Resources\ContentItems\nivora_ContentItemRules.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_Brands.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_Categories.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_discount-items.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_discounts.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_inventory.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_product-attributes.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_product-files.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_product-tags.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_product-variants.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_Products.json" />
+	  <EmbeddedResource Include="Resources\Products\avera_ProductTypes.json" />
 	  <EmbeddedResource Include="Resources\Products\Brands.json" />
 	  <EmbeddedResource Include="Resources\Products\Categories.json" />
 	  <EmbeddedResource Include="Resources\ContentItemRules.json" />
@@ -179,6 +205,7 @@
 	  <EmbeddedResource Include="Resources\SeedData.json">
 	    <CopyToOutputDirectory>Never</CopyToOutputDirectory>
 	  </EmbeddedResource>
+	  <EmbeddedResource Include="Resources\SiteSettings\Avera_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\DadMehr_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\LumeraBeauty_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\Nivora_SiteSettings.json" />
@@ -187,6 +214,7 @@
 	  <EmbeddedResource Include="Resources\SiteSettings\ParsaLink_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\SiteSettings\LuxuryJewelry_SiteSettings.json" />
 	  <EmbeddedResource Include="Resources\Templates.json" />
+	  <EmbeddedResource Include="Resources\Templates\Avera_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\LumeraBeauty_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\LuxuryJewelry_Template.json" />
 	  <EmbeddedResource Include="Resources\Templates\MahanFashion_Template.json" />

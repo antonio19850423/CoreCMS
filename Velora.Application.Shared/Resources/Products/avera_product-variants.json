@@ -1,0 +1,164 @@
+{
+  "ProductVariants": [
+    {
+      "ProductSlug": "avera-terra-chair",
+      "Variants": [
+        {
+          "Name": "مدل استاندارد",
+          "Price": 18900000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-01.webp",
+          "Sku": "AVE-001-STD",
+          "Barcode": null,
+          "InitialStock": 6,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-luna-sofa",
+      "Variants": [
+        {
+          "Name": "مدل استاندارد",
+          "Price": 68500000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-02.webp",
+          "Sku": "AVE-002-STD",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-arta-stone-table",
+      "Variants": [
+        {
+          "Name": "مدل استاندارد",
+          "Price": 24800000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-03.webp",
+          "Sku": "AVE-003-STD",
+          "Barcode": null,
+          "InitialStock": 4,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-eliza-sofa",
+      "Variants": [
+        {
+          "Name": "مدل استاندارد",
+          "Price": 57900000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-04.webp",
+          "Sku": "AVE-004-STD",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-verona-dining-table",
+      "Variants": [
+        {
+          "Name": "طول ۱۸۰ سانتی‌متر (نمونه)",
+          "Price": 39600000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-05.webp",
+          "Sku": "AVE-005-180",
+          "Barcode": null,
+          "InitialStock": 4,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "طول ۲۲۰ سانتی‌متر (نمونه)",
+          "Price": 45900000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-05.webp",
+          "Sku": "AVE-005-220",
+          "Barcode": null,
+          "InitialStock": 2,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-venice-console",
+      "Variants": [
+        {
+          "Name": "عرض ۱۲۰ سانتی‌متر (نمونه)",
+          "Price": 29500000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-06.webp",
+          "Sku": "AVE-006-120",
+          "Barcode": null,
+          "InitialStock": 3,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        },
+        {
+          "Name": "عرض ۱۶۰ سانتی‌متر (نمونه)",
+          "Price": 34900000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-06.webp",
+          "Sku": "AVE-006-160",
+          "Barcode": null,
+          "InitialStock": 2,
+          "IsDefault": false,
+          "SortOrder": 2,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-milano-chair",
+      "Variants": [
+        {
+          "Name": "مدل استاندارد",
+          "Price": 12700000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-07.webp",
+          "Sku": "AVE-007-STD",
+          "Barcode": null,
+          "InitialStock": 8,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    },
+    {
+      "ProductSlug": "avera-side-table",
+      "Variants": [
+        {
+          "Name": "مدل استاندارد",
+          "Price": 8900000,
+          "ComparePrice": null,
+          "Image": "/uploads/sections/avera/product-08.webp",
+          "Sku": "AVE-008-STD",
+          "Barcode": null,
+          "InitialStock": 7,
+          "IsDefault": true,
+          "SortOrder": 1,
+          "IsActive": true
+        }
+      ]
+    }
+  ]
+}

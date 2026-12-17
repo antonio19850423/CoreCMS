@@ -1,0 +1,144 @@
+{
+  "articleHero": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "categoryName": true,
+      "authorName": true,
+      "authorTitle": true,
+      "authorAvatarUrl": true,
+      "publishedAt": true,
+      "tags": true
+    },
+    "defaultData": {
+      "rtl": {
+        "contentType": "1",
+        "title": "خانه، یک اثر هنری است.",
+        "summary": "با شناخت فرم، نور و متریال طبیعی، فضایی گرم و هماهنگ بسازید؛ راهنمای مجله آورا برای انتخاب آگاهانه مبلمان و چیدمان خانه.",
+        "content": "<p>خانه فقط مجموعه‌ای از اشیا نیست. نسبت میان نور، فرم، رنگ و خاطره است؛ فضایی که هر روز بخشی از زندگی ما را بازتاب می‌دهد.</p><p>برای ساختن چنین فضایی، همیشه به تغییرات بزرگ نیاز نداریم. گاهی یک بافت تازه، جابه‌جایی یک صندلی یا انتخاب رنگی گرم، تمام احساس اتاق را عوض می‌کند.</p><h2>از فرم و تناسب شروع کنید</h2><p>پیش از انتخاب مبلمان، مسیر رفت‌وآمد و اندازه‌های اتاق را در نظر بگیرید. قطعه‌ای که به تنهایی زیباست، زمانی در خانه جلوه پیدا می‌کند که با دیگر اجزا نسبت درستی داشته باشد. به فضای خالی میان اشیا نیز به اندازه خود اشیا اهمیت بدهید.</p><h2>نور و متریال را کنار هم ببینید</h2><p>رنگ چوب در نور صبح با نور شب متفاوت دیده می‌شود. پارچه، سنگ و چوب را در کنار هم و در نور واقعی اتاق بررسی کنید. ترکیب چند بافت طبیعی با یک پالت محدود، عمق بصری ایجاد می‌کند بدون آنکه فضا شلوغ شود.</p><h2>به خانه فرصت زندگی بدهید</h2><p>قرار نیست تمام گوشه‌ها از روز اول کامل باشند. یک صندلی راحت کنار پنجره، کتابی روی میز یا ظرفی که برایتان خاطره دارد، به تدریج شخصیت فضا را شکل می‌دهد. خانه زیبا خانه‌ای است که به شیوه زندگی ساکنانش پاسخ دهد.</p><p>در نهایت، طراحی خوب میان زیبایی و کاربرد تعادل برقرار می‌کند. انتخاب‌هایی انجام دهید که نه فقط در عکس، بلکه در زندگی روزمره نیز برای شما معنا داشته باشند.</p><p>برای دیدن نمونه فرم‌ها و متریال‌ها، <a href=\"/products\">مجموعه مبلمان آورا</a> را مرور کنید.</p>",
+        "imageUrl": "/uploads/sections/avera/journal-01.webp",
+        "imageAlt": "نشیمن معاصر با رنگ‌های گرم و نور طبیعی",
+        "categoryName": "مجله آورا",
+        "authorName": "تحریریه آورا",
+        "authorTitle": "تحریریه آورا",
+        "publishedAt": "2026-12-17T00:00:00",
+        "slug": "avera-home-is-art",
+        "imageDetailUrl": "/uploads/sections/avera/journal-01.webp",
+        "imageDetailAlt": "نشیمن معاصر با رنگ‌های گرم و نور طبیعی",
+        "tags": [
+          {
+            "name": "دکوراسیون داخلی",
+            "slug": "avera-interior-design"
+          },
+          {
+            "name": "مبلمان معاصر",
+            "slug": "avera-contemporary-furniture"
+          },
+          {
+            "name": "متریال طبیعی",
+            "slug": "avera-natural-materials"
+          }
+        ]
+      },
+      "ltr": {
+        "contentType": "1",
+        "title": "Home is a work of art",
+        "summary": "Discover how proportion, light and natural materials can shape a warm, coherent home.",
+        "content": "<p>Home is not merely a collection of objects. It is the relationship between light, form, color and memory, a space that reflects our lives every day.</p><p>Creating such a space does not always require major changes. A new texture, a repositioned chair or a warmer color can transform the atmosphere of a room.</p><h2>Begin with form and proportion</h2><p>Before choosing furniture, consider circulation and room dimensions. A beautiful piece comes into its own when it relates well to its surroundings. Give empty space as much attention as the objects themselves.</p><h2>Consider light and materials together</h2><p>Wood looks different in morning and evening light. Compare textiles, stone and wood in the room’s actual lighting. A limited palette of natural textures adds depth without visual clutter.</p><h2>Give your home time to evolve</h2><p>Not every corner needs to be complete on day one. A chair beside a window, a book or a treasured bowl gradually gives a room its character. A beautiful home responds to the lives of its inhabitants.</p><p>Good design balances beauty and usefulness. Choose pieces that have meaning in daily life, not only in photographs.</p><p>Explore the <a href=\"/products\">Avera furniture collection</a> for examples of forms and materials.</p>",
+        "imageUrl": "/uploads/sections/avera/journal-01.webp",
+        "imageAlt": "Contemporary living room with warm colors and natural light",
+        "categoryName": "Avera journal",
+        "authorName": "Avera editorial",
+        "authorTitle": "Avera editorial",
+        "publishedAt": "2026-12-17T00:00:00",
+        "slug": "avera-home-is-art",
+        "imageDetailUrl": "/uploads/sections/avera/journal-01.webp",
+        "imageDetailAlt": "Contemporary living room with warm colors and natural light",
+        "tags": [
+          {
+            "name": "Interior design",
+            "slug": "avera-interior-design"
+          },
+          {
+            "name": "Contemporary furniture",
+            "slug": "avera-contemporary-furniture"
+          },
+          {
+            "name": "Natural materials",
+            "slug": "avera-natural-materials"
+          }
+        ]
+      }
+    }
+  },
+  "newsHero": {
+    "rules": {
+      "title": true,
+      "subtitle": true,
+      "description": true,
+      "imageUrl": true,
+      "imageAlt": true,
+      "categoryName": true,
+      "authorName": true,
+      "authorTitle": true,
+      "authorAvatarUrl": true,
+      "publishedAt": true,
+      "tags": true
+    },
+    "defaultData": {
+      "rtl": {
+        "contentType": "0",
+        "title": "معرفی کالکشن نمایشی ترا در آورا",
+        "summary": "نگاهی به مجموعه نمونه ترا و ترکیب چوب، سنگ و پارچه در طراحی مبلمان معاصر.",
+        "content": "<p>در نسخه نمایشی فروشگاه مبلمان آورا، کالکشن ترا با الهام از گرمای چوب، بافت سنگ و خطوط نرم معرفی می‌شود. این مجموعه نمونه‌ای از ترکیب رنگ‌های خاکی با طراحی معاصر است.</p><h2>متریال، نقطه آغاز طراحی</h2><p>در این نمایش، پارچه‌های بافت‌دار، چوب و سنگ روشن در کنار هم قرار گرفته‌اند تا امکان مشاهده هماهنگی رنگ‌ها و فرم‌ها فراهم شود.</p><h2>کشف مجموعه آورا</h2><p>در گالری محصولات نمونه می‌توانید مدل‌های نشیمن، ناهارخوری و دکوراسیون را مرور کنید. تصاویر، مشخصات تجاری و قیمت‌ها صرفاً برای نمایش قابلیت‌های قالب هستند و به معنای عرضه واقعی کالا نیستند.</p><p><a href=\"/products\">مشاهده محصولات نمونه آورا</a></p>",
+        "imageUrl": "/uploads/sections/avera/collection-terra.webp",
+        "imageAlt": "فضای نشیمن کالکشن ترا با فرم‌های منحنی",
+        "categoryName": "مجله آورا",
+        "authorName": "تحریریه آورا",
+        "authorTitle": "تحریریه آورا",
+        "publishedAt": "2026-12-17T00:00:00",
+        "slug": "avera-terra-collection-intro",
+        "imageDetailUrl": "/uploads/sections/avera/collection-terra.webp",
+        "imageDetailAlt": "فضای نشیمن کالکشن ترا با فرم‌های منحنی",
+        "tags": [
+          {
+            "name": "کالکشن ترا",
+            "slug": "avera-terra-collection"
+          },
+          {
+            "name": "متریال طبیعی",
+            "slug": "avera-natural-materials"
+          }
+        ]
+      },
+      "ltr": {
+        "contentType": "0",
+        "title": "Introducing the Terra demo collection",
+        "summary": "Explore how wood, stone and textiles come together in Avera’s sample Terra collection.",
+        "content": "<p>The Avera furniture demo introduces the Terra collection, inspired by warm wood, stone textures and soft lines. The collection illustrates a contemporary approach to earthy colors.</p><h2>Materials as a starting point</h2><p>Textured fabrics, wood and pale stone are presented together to demonstrate how colors and forms can complement one another.</p><h2>Explore the Avera collection</h2><p>The sample gallery presents living, dining and decorative pieces. Images, commercial details and prices are illustrative and do not imply actual product availability.</p><p><a href=\"/products\">View sample Avera products</a></p>",
+        "imageUrl": "/uploads/sections/avera/collection-terra.webp",
+        "imageAlt": "Terra collection living room with curved furniture",
+        "categoryName": "Avera journal",
+        "authorName": "Avera editorial",
+        "authorTitle": "Avera editorial",
+        "publishedAt": "2026-12-17T00:00:00",
+        "slug": "avera-terra-collection-intro",
+        "imageDetailUrl": "/uploads/sections/avera/collection-terra.webp",
+        "imageDetailAlt": "Terra collection living room with curved furniture",
+        "tags": [
+          {
+            "name": "Terra collection",
+            "slug": "avera-terra-collection"
+          },
+          {
+            "name": "Natural materials",
+            "slug": "avera-natural-materials"
+          }
+        ]
+      }
+    }
+  }
+}

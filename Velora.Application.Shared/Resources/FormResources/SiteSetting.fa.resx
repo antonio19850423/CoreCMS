@@ -160,7 +160,7 @@
     <value>شماره تلفن</value>
   </data>
   <data name="SiteSetting.Phone2Title" xml:space="preserve">
-    <value>Phone2Title</value>
+    <value>شماره تلفن دوم</value>
   </data>
   <data name="SiteSetting.Phone2" xml:space="preserve">
     <value>شماره تلفن دوم</value>
@@ -278,5 +278,23 @@
   </data>
   <data name="SiteSetting.TextColor" xml:space="preserve">
     <value>رنگ متن عمومی</value>
+  </data>
+  <data name="SiteSetting.PrimaryColor" xml:space="preserve">
+    <value>رنگ اصلی دکمه‌ها و لینک‌ها</value>
+  </data>
+  <data name="SiteSetting.OnPrimaryColor" xml:space="preserve">
+    <value>رنگ متن و آیکن دکمه‌ها</value>
+  </data>
+  <data name="SiteSetting.SurfaceColor" xml:space="preserve">
+    <value>رنگ پس‌زمینه کارت‌ها و فرم‌ها</value>
+  </data>
+  <data name="SiteSetting.SurfaceTextColor" xml:space="preserve">
+    <value>رنگ متن کارت‌ها و فرم‌ها</value>
+  </data>
+  <data name="SiteSetting.MutedTextColor" xml:space="preserve">
+    <value>رنگ متن‌های فرعی و توضیحات</value>
+  </data>
+  <data name="SiteSetting.BorderColor" xml:space="preserve">
+    <value>رنگ حاشیه‌ها و جداکننده‌ها</value>
   </data>
 </root>

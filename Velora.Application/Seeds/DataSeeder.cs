@@ -2014,6 +2014,15 @@ namespace Velora.Application.Seeds
                         FooterTextColor = siteSettings.FooterTextColor,
                         HeaderTextColor = siteSettings.HeaderTextColor,
                         HeaderBackgroundColor = siteSettings.HeaderBackgroundColor,
+
+                        // Global Theme Colors
+                        PrimaryColor = siteSettings.PrimaryColor,
+                        OnPrimaryColor = siteSettings.OnPrimaryColor,
+                        SurfaceColor = siteSettings.SurfaceColor,
+                        SurfaceTextColor = siteSettings.SurfaceTextColor,
+                        MutedTextColor = siteSettings.MutedTextColor,
+                        BorderColor = siteSettings.BorderColor,
+
                         IsActive = siteSettings.IsActive
                     };
 
